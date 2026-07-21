@@ -1,7 +1,0 @@
-ruta,motivo,detalle
-archivos_configuracion_local,configuracion_local,Archivos de configuracion local quedan fuera del paquete publico.
-plantillas_configuracion_local,configuracion_local,Plantillas de configuracion local no son evidencia CORFO.
-fuentes_reservadas_no_publicadas,fuente_reservada,Documentos fuente no forman parte del paquete publico.
-documentos_borrador,borradores,Los borradores de trabajo quedan fuera por instruccion de entrega.
-cache_python,cache_python,Archivos compilados no son evidencia metodologica.
-10_evaluacion_comparativa/salidas/,salidas_no_saneadas,Contienen respuestas completas y trazabilidad interna; se reemplazan por metricas agregadas.
