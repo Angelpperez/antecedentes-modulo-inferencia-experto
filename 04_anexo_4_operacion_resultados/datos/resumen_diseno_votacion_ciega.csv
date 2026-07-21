@@ -1,0 +1,8 @@
+indicador,valor
+votos_validos,9
+evaluadores_anonimos,2
+casos_eval_anonimos,8
+alternativas_evaluadas,18
+comparaciones_humano_vs_modelo,9
+comparaciones_con_modelo_base,2
+comparaciones_con_modelo_ajustado,7

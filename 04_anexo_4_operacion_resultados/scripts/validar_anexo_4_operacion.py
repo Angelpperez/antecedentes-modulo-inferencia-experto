@@ -25,6 +25,11 @@ class LectorOperacion:
         with ruta.open(encoding="utf-8", newline="") as archivo:
             return list(csv.DictReader(archivo))
 
+    def contar_filas(self, ruta_relativa: str) -> int:
+        ruta = self.raiz_anexo / ruta_relativa
+        with ruta.open(encoding="utf-8", newline="") as archivo:
+            return sum(1 for _ in csv.DictReader(archivo))
+
 
 class ValidadorOperacion:
     def __init__(self, raiz_anexo: Path) -> None:
@@ -32,14 +37,22 @@ class ValidadorOperacion:
 
     def construir_resumen(self) -> dict[str, Any]:
         tiempos = self.lector.leer_indicadores("datos/tiempos_redaccion_vs_generacion.csv")
-        preferencias = self.lector.leer_preferencias("datos/preferencia_ciega_modelos.csv")
+        diseno = self.lector.leer_indicadores("datos/resumen_diseno_votacion_ciega.csv")
+        preferencias = self.lector.leer_preferencias("datos/resumen_preferencia_modelo_vs_estrategia_real.csv")
+        resultado_modelos = self.lector.leer_preferencias("datos/resumen_resultado_por_tipo_modelo.csv")
         return {
             "tiempo_medio_manual_segundos": tiempos["tiempo_medio_manual_segundos"],
             "tiempo_medio_modelo_segundos": tiempos["tiempo_medio_modelo_segundos"],
             "reduccion_media_porcentaje": tiempos["reduccion_media_porcentaje"],
             "n_estrategias_manual": int(tiempos["n_estrategias_manual"]),
             "n_generaciones_modelo": int(tiempos["n_generaciones_modelo"]),
+            "votos_validos": int(diseno["votos_validos"]),
+            "evaluadores_anonimos": int(diseno["evaluadores_anonimos"]),
+            "casos_eval_anonimos": int(diseno["casos_eval_anonimos"]),
+            "filas_votos_anonimizados": self.lector.contar_filas("datos/votos_preferencia_ciega_anonimizados.csv"),
+            "filas_rubrica_anonimizada": self.lector.contar_filas("datos/rubrica_preferencia_ciega_anonimizada.csv"),
             "preferencias": preferencias,
+            "resultado_por_tipo_modelo": resultado_modelos,
         }
 
     def ejecutar(self) -> None:

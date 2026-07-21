@@ -1,0 +1,10 @@
+voto_id,caso_eval_id,evaluador_id,fecha_voto,comparacion,opcion_preferida,tipo_preferido,preferencia_modelo
+voto_001,caso_eval_001,evaluador_01,2026-07-16,human_vs_model,B,Modelo base,si
+voto_002,caso_eval_002,evaluador_01,2026-07-16,human_vs_model,B,Modelo base,si
+voto_003,caso_eval_003,evaluador_02,2026-07-17,human_vs_model,B,Modelo ajustado,si
+voto_004,caso_eval_004,evaluador_02,2026-07-17,human_vs_model,B,Modelo ajustado,si
+voto_005,caso_eval_005,evaluador_02,2026-07-21,human_vs_model,B,Modelo ajustado,si
+voto_006,caso_eval_006,evaluador_02,2026-07-21,human_vs_model,A,Modelo ajustado,si
+voto_007,caso_eval_007,evaluador_02,2026-07-21,human_vs_model,B,Modelo ajustado,si
+voto_008,caso_eval_001,evaluador_01,2026-07-21,human_vs_model,A,Modelo ajustado,si
+voto_009,caso_eval_008,evaluador_01,2026-07-21,human_vs_model,A,Modelo ajustado,si

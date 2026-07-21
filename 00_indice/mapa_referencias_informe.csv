@@ -45,5 +45,10 @@ Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_
 Anexo 3,3.7,03_anexo_3_entrenamiento_validacion/metricas/evaluacion/metricas_comparativas_retencion.json,json,"Metricas F1, ROUGE, DCS e inferencia estadistica sobre retencion externa."
 Anexo 3,"3.4, 3.6, 3.7",03_anexo_3_entrenamiento_validacion/scripts/validar_anexo_3_entrenamiento.py,python,"Script de validacion de particiones, metricas OpenAI y evaluacion externa."
 Anexo 4,4.3,04_anexo_4_operacion_resultados/datos/tiempos_redaccion_vs_generacion.csv,csv,Datos agregados de tiempos de redaccion manual y generacion automatizada.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/preferencia_ciega_modelos.csv,csv,Preferencia agregada en comparacion ciega.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/votos_preferencia_ciega_anonimizados.csv,csv,Votos anonimizados de la comparacion ciega humano contra modelo.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/rubrica_preferencia_ciega_anonimizada.csv,csv,Puntajes anonimizados de rubrica por alternativa evaluada.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_preferencia_modelo_vs_estrategia_real.csv,csv,Resumen de preferencia entre modelo y estrategia real.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_resultado_por_tipo_modelo.csv,csv,Resultado separado por tipo de modelo comparado contra estrategia real.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_rubrica_preferencia_ciega.csv,csv,Promedios y dispersion de la rubrica por tipo de respuesta.
+Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_diseno_votacion_ciega.csv,csv,Conteos de diseno de la votacion ciega anonimizados.
 Anexo 4,"4.3, 4.5",04_anexo_4_operacion_resultados/scripts/validar_anexo_4_operacion.py,python,Script de validacion de tiempos y preferencia ciega.

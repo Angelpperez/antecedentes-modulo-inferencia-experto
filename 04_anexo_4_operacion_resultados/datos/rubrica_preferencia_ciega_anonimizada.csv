@@ -1,0 +1,19 @@
+voto_id,caso_eval_id,evaluador_id,fecha_voto,comparacion,opcion,opcion_preferida,tipo_respuesta,es_modelo,coherencia,ortografia,personalizacion,calidad_abordaje,puntaje_promedio
+voto_001,caso_eval_001,evaluador_01,2026-07-16,human_vs_model,A,B,Estrategia real,no,5,5,5,5,5
+voto_001,caso_eval_001,evaluador_01,2026-07-16,human_vs_model,B,B,Modelo base,si,5,5,5,5,5
+voto_002,caso_eval_002,evaluador_01,2026-07-16,human_vs_model,A,B,Estrategia real,no,5,5,5,5,5
+voto_002,caso_eval_002,evaluador_01,2026-07-16,human_vs_model,B,B,Modelo base,si,5,5,5,5,5
+voto_003,caso_eval_003,evaluador_02,2026-07-17,human_vs_model,A,B,Estrategia real,no,5,5,5,5,5
+voto_003,caso_eval_003,evaluador_02,2026-07-17,human_vs_model,B,B,Modelo ajustado,si,5,5,5,5,5
+voto_004,caso_eval_004,evaluador_02,2026-07-17,human_vs_model,A,B,Estrategia real,no,5,5,5,5,5
+voto_004,caso_eval_004,evaluador_02,2026-07-17,human_vs_model,B,B,Modelo ajustado,si,5,4,5,5,4.75
+voto_005,caso_eval_005,evaluador_02,2026-07-21,human_vs_model,A,B,Estrategia real,no,5,4,5,5,4.75
+voto_005,caso_eval_005,evaluador_02,2026-07-21,human_vs_model,B,B,Modelo ajustado,si,5,4,5,5,4.75
+voto_006,caso_eval_006,evaluador_02,2026-07-21,human_vs_model,A,A,Modelo ajustado,si,5,5,5,5,5
+voto_006,caso_eval_006,evaluador_02,2026-07-21,human_vs_model,B,A,Estrategia real,no,5,5,5,5,5
+voto_007,caso_eval_007,evaluador_02,2026-07-21,human_vs_model,A,B,Estrategia real,no,5,5,5,5,5
+voto_007,caso_eval_007,evaluador_02,2026-07-21,human_vs_model,B,B,Modelo ajustado,si,5,5,5,5,5
+voto_008,caso_eval_001,evaluador_01,2026-07-21,human_vs_model,A,A,Modelo ajustado,si,5,5,5,5,5
+voto_008,caso_eval_001,evaluador_01,2026-07-21,human_vs_model,B,A,Estrategia real,no,5,5,5,5,5
+voto_009,caso_eval_008,evaluador_01,2026-07-21,human_vs_model,A,A,Modelo ajustado,si,5,5,5,5,5
+voto_009,caso_eval_008,evaluador_01,2026-07-21,human_vs_model,B,A,Estrategia real,no,5,5,5,5,5
