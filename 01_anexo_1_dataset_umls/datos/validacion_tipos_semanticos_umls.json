@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-06-16T17:56:54.039971+00:00",
+  "source": "UMLS Semantic Network REST API",
+  "items": [
+    {
+      "tui": "T041",
+      "status_code": 200,
+      "name": "Mental Process",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T041"
+    },
+    {
+      "tui": "T048",
+      "status_code": 200,
+      "name": "Mental or Behavioral Dysfunction",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T048"
+    },
+    {
+      "tui": "T033",
+      "status_code": 200,
+      "name": "Finding",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T033"
+    },
+    {
+      "tui": "T184",
+      "status_code": 200,
+      "name": "Sign or Symptom",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T184"
+    },
+    {
+      "tui": "T100",
+      "status_code": 200,
+      "name": "Age Group",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T100"
+    },
+    {
+      "tui": "T061",
+      "status_code": 200,
+      "name": "Therapeutic or Preventive Procedure",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T061"
+    },
+    {
+      "tui": "T004",
+      "status_code": 200,
+      "name": "Fungus",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T004"
+    },
+    {
+      "tui": "T015",
+      "status_code": 200,
+      "name": "Mammal",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T015"
+    },
+    {
+      "tui": "T109",
+      "status_code": 200,
+      "name": "Organic Chemical",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T109"
+    },
+    {
+      "tui": "T121",
+      "status_code": 200,
+      "name": "Pharmacologic Substance",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T121"
+    },
+    {
+      "tui": "T011",
+      "status_code": 200,
+      "name": "Amphibian",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T011"
+    },
+    {
+      "tui": "T005",
+      "status_code": 200,
+      "name": "Virus",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T005"
+    },
+    {
+      "tui": "T007",
+      "status_code": 200,
+      "name": "Bacterium",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T007"
+    },
+    {
+      "tui": "T070",
+      "status_code": 200,
+      "name": "Natural Phenomenon or Process",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T070"
+    },
+    {
+      "tui": "T068",
+      "status_code": 200,
+      "name": "Human-caused Phenomenon or Process",
+      "uri": "https://uts-ws.nlm.nih.gov/rest/semantic-network/current/TUI/T068"
+    }
+  ]
+}

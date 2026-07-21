@@ -1,0 +1,966 @@
+{
+  "created_at": "2026-07-20T09:34:53.748769+00:00",
+  "input_text": "El caso presenta ansiedad en el jardin, separacion de la familia al iniciar la jornada y dificultad para sostener la rutina escolar.",
+  "detected_concepts": [
+    {
+      "termino_detectado": "ansiedad",
+      "query_term": "ansiedad",
+      "cui": "C0231397",
+      "termino_preferido": "Anticipatory anxiety",
+      "tipo_semantico": "Finding",
+      "categoria_mie": "regulacion_emocional",
+      "frecuencia": 1,
+      "support_frequency_in_kb": 103
+    },
+    {
+      "termino_detectado": "familia",
+      "query_term": "familia",
+      "cui": "C0015576",
+      "termino_preferido": "Family",
+      "tipo_semantico": "Family Group",
+      "categoria_mie": "vinculo_y_apoyo",
+      "frecuencia": 1,
+      "support_frequency_in_kb": 431
+    },
+    {
+      "termino_detectado": "rutina",
+      "query_term": "rutina",
+      "cui": "C0205547",
+      "termino_preferido": "Routine",
+      "tipo_semantico": "Qualitative Concept",
+      "categoria_mie": "transiciones_y_rutinas",
+      "frecuencia": 1,
+      "support_frequency_in_kb": 73
+    },
+    {
+      "termino_detectado": "separación",
+      "query_term": "separation anxiety",
+      "cui": "C4305298",
+      "termino_preferido": "RCADS (Revised Children's Anxiety and Depression Scale) separation anxiety score",
+      "tipo_semantico": "Finding",
+      "categoria_mie": "transiciones_y_rutinas",
+      "frecuencia": 1,
+      "support_frequency_in_kb": 32
+    }
+  ],
+  "context_hints": [
+    {
+      "termino_detectado": "jardin/colegio",
+      "categoria_mie": "transiciones_y_rutinas",
+      "tipo": "context_hint"
+    },
+    {
+      "termino_detectado": "separacion/llegada",
+      "categoria_mie": "transiciones_y_rutinas",
+      "tipo": "context_hint"
+    }
+  ],
+  "categories": [
+    {
+      "categoria": "transiciones_y_rutinas",
+      "frecuencia_total": 4,
+      "cuis": [
+        "C0205547",
+        "C4305298"
+      ],
+      "terminos_detectados": [
+        "rutina",
+        "separación"
+      ]
+    },
+    {
+      "categoria": "regulacion_emocional",
+      "frecuencia_total": 1,
+      "cuis": [
+        "C0231397"
+      ],
+      "terminos_detectados": [
+        "ansiedad"
+      ]
+    },
+    {
+      "categoria": "vinculo_y_apoyo",
+      "frecuencia_total": 1,
+      "cuis": [
+        "C0015576"
+      ],
+      "terminos_detectados": [
+        "familia"
+      ]
+    }
+  ],
+  "runtime_feature_dict": {
+    "profile::runtime_case": 0.5,
+    "mie::transiciones_y_rutinas": 8,
+    "mie::regulacion_emocional": 2,
+    "mie::vinculo_y_apoyo": 2,
+    "term::ansiedad": 1,
+    "query::ansiedad": 1,
+    "cui::C0231397": 1,
+    "semantic::Finding": 2,
+    "term::familia": 1,
+    "query::familia": 1,
+    "cui::C0015576": 1,
+    "semantic::Family Group": 1,
+    "term::rutina": 1,
+    "query::rutina": 1,
+    "cui::C0205547": 1,
+    "semantic::Qualitative Concept": 1,
+    "term::separacion": 1,
+    "query::separation anxiety": 1,
+    "cui::C4305298": 1,
+    "context::jardin colegio": 1,
+    "context::separacion llegada": 1
+  },
+  "runtime_embedding": [
+    0.46898596,
+    -0.46183476,
+    -0.26714523,
+    -0.05798524,
+    -0.0908947,
+    -0.03520909,
+    -0.14948897,
+    0.03277076,
+    0.02284784,
+    -0.12953798,
+    -0.13943055,
+    -0.05321005,
+    -0.14568619,
+    -0.02552354,
+    -0.12656168,
+    0.01969977
+  ],
+  "top_similar_cases": [
+    {
+      "source_case_id": "psicologos2_014",
+      "similarity": 0.866709,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niño",
+          16
+        ],
+        [
+          "familia",
+          9
+        ],
+        [
+          "separación",
+          9
+        ],
+        [
+          "miedo",
+          6
+        ],
+        [
+          "ansiedad",
+          5
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          16
+        ],
+        [
+          "C0015576",
+          9
+        ],
+        [
+          "C4305298",
+          9
+        ],
+        [
+          "C0015726",
+          6
+        ],
+        [
+          "C0231397",
+          5
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 28,
+        "transiciones_y_rutinas": 32,
+        "vinculo_y_apoyo": 50
+      }
+    },
+    {
+      "source_case_id": "casos_30_022",
+      "similarity": 0.831737,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "ansiedad",
+          11
+        ],
+        [
+          "niña",
+          7
+        ],
+        [
+          "familia",
+          5
+        ],
+        [
+          "miedo",
+          2
+        ],
+        [
+          "regulación emocional",
+          1
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0231397",
+          11
+        ],
+        [
+          "C0008059",
+          7
+        ],
+        [
+          "C0015576",
+          5
+        ],
+        [
+          "C0015726",
+          2
+        ],
+        [
+          "C2370884",
+          1
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 28,
+        "transiciones_y_rutinas": 6,
+        "vinculo_y_apoyo": 24
+      }
+    },
+    {
+      "source_case_id": "psicologos2_007",
+      "similarity": 0.796667,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niño",
+          10
+        ],
+        [
+          "ansiedad",
+          6
+        ],
+        [
+          "familia",
+          4
+        ],
+        [
+          "miedo",
+          2
+        ],
+        [
+          "obsesiones",
+          2
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          10
+        ],
+        [
+          "C0231397",
+          6
+        ],
+        [
+          "C0015576",
+          4
+        ],
+        [
+          "C0015726",
+          2
+        ],
+        [
+          "C0028765",
+          2
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 20,
+        "transiciones_y_rutinas": 2,
+        "vinculo_y_apoyo": 30
+      }
+    },
+    {
+      "source_case_id": "psicologos_012",
+      "similarity": 0.769673,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "familia",
+          8
+        ],
+        [
+          "niño",
+          7
+        ],
+        [
+          "juego",
+          5
+        ],
+        [
+          "ansiedad",
+          4
+        ],
+        [
+          "miedo",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0015576",
+          8
+        ],
+        [
+          "C0008059",
+          7
+        ],
+        [
+          "C0032214",
+          5
+        ],
+        [
+          "C0231397",
+          4
+        ],
+        [
+          "C0015726",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "recursos_simbolicos": 10,
+        "regulacion_emocional": 14,
+        "transiciones_y_rutinas": 12,
+        "vinculo_y_apoyo": 38
+      }
+    },
+    {
+      "source_case_id": "casos_30_020",
+      "similarity": 0.748103,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niña",
+          18
+        ],
+        [
+          "miedo",
+          8
+        ],
+        [
+          "familia",
+          7
+        ],
+        [
+          "ansiedad",
+          6
+        ],
+        [
+          "separación",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          18
+        ],
+        [
+          "C0015726",
+          8
+        ],
+        [
+          "C0015576",
+          7
+        ],
+        [
+          "C0231397",
+          6
+        ],
+        [
+          "C4305298",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "regulacion_emocional": 34,
+        "transiciones_y_rutinas": 10,
+        "vinculo_y_apoyo": 52
+      }
+    },
+    {
+      "source_case_id": "casos_30_011",
+      "similarity": 0.723866,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "niño",
+          35
+        ],
+        [
+          "ritual",
+          13
+        ],
+        [
+          "ansiedad",
+          11
+        ],
+        [
+          "familia",
+          10
+        ],
+        [
+          "separación",
+          6
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          35
+        ],
+        [
+          "C2945764",
+          13
+        ],
+        [
+          "C0231397",
+          11
+        ],
+        [
+          "C0015576",
+          10
+        ],
+        [
+          "C4305298",
+          6
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "recursos_simbolicos": 2,
+        "regulacion_emocional": 24,
+        "transiciones_y_rutinas": 46,
+        "vinculo_y_apoyo": 104
+      }
+    },
+    {
+      "source_case_id": "psicologos2_017",
+      "similarity": 0.707486,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "familia",
+          11
+        ],
+        [
+          "ansiedad",
+          10
+        ],
+        [
+          "niña",
+          8
+        ],
+        [
+          "miedo",
+          4
+        ],
+        [
+          "ritual",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0015576",
+          11
+        ],
+        [
+          "C0231397",
+          10
+        ],
+        [
+          "C0008059",
+          8
+        ],
+        [
+          "C0015726",
+          4
+        ],
+        [
+          "C2945764",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 4,
+        "regulacion_emocional": 30,
+        "transiciones_y_rutinas": 12,
+        "vinculo_y_apoyo": 38
+      }
+    },
+    {
+      "source_case_id": "casos_30_023",
+      "similarity": 0.667386,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "niña",
+          18
+        ],
+        [
+          "vínculo",
+          9
+        ],
+        [
+          "rutina",
+          8
+        ],
+        [
+          "familia",
+          7
+        ],
+        [
+          "ritual",
+          6
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          18
+        ],
+        [
+          "C0185023",
+          9
+        ],
+        [
+          "C0205547",
+          8
+        ],
+        [
+          "C0015576",
+          7
+        ],
+        [
+          "C2945764",
+          6
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 8,
+        "recursos_simbolicos": 2,
+        "regulacion_emocional": 12,
+        "transiciones_y_rutinas": 38,
+        "vinculo_y_apoyo": 68
+      }
+    }
+  ],
+  "runtime_graph": {
+    "nodes": [
+      {
+        "id": "runtime_case",
+        "type": "case",
+        "label": "Caso nuevo: ansiedad en jardin"
+      },
+      {
+        "id": "runtime_term:ansiedad",
+        "type": "detected_term",
+        "label": "ansiedad"
+      },
+      {
+        "id": "runtime_cui:C0231397",
+        "type": "umls_cui",
+        "label": "C0231397 | Anticipatory anxiety"
+      },
+      {
+        "id": "runtime_semantic:Finding",
+        "type": "semantic_type",
+        "label": "Finding"
+      },
+      {
+        "id": "runtime_mie:regulacion_emocional",
+        "type": "mie_category",
+        "label": "regulacion_emocional"
+      },
+      {
+        "id": "runtime_related:630dd49086aa",
+        "type": "related_concept",
+        "label": "Feeling anxious"
+      },
+      {
+        "id": "runtime_related:403069b043b6",
+        "type": "related_concept",
+        "label": "ánimo ansioso (hallazgo)"
+      },
+      {
+        "id": "runtime_related:ec10c7a8a512",
+        "type": "related_concept",
+        "label": "Self perception, self concept pattern"
+      },
+      {
+        "id": "runtime_related:0e7757917493",
+        "type": "related_concept",
+        "label": "patrón de autopercepción - hallazgo"
+      },
+      {
+        "id": "runtime_term:familia",
+        "type": "detected_term",
+        "label": "familia"
+      },
+      {
+        "id": "runtime_cui:C0015576",
+        "type": "umls_cui",
+        "label": "C0015576 | Family"
+      },
+      {
+        "id": "runtime_semantic:fb575326faa2",
+        "type": "semantic_type",
+        "label": "Family Group"
+      },
+      {
+        "id": "runtime_mie:vinculo_y_apoyo",
+        "type": "mie_category",
+        "label": "vinculo_y_apoyo"
+      },
+      {
+        "id": "runtime_related:c2d616ac0d23",
+        "type": "related_concept",
+        "label": "Social context"
+      },
+      {
+        "id": "runtime_related:758cc715bc54",
+        "type": "related_concept",
+        "label": "contexto social"
+      },
+      {
+        "id": "runtime_term:rutina",
+        "type": "detected_term",
+        "label": "rutina"
+      },
+      {
+        "id": "runtime_cui:C0205547",
+        "type": "umls_cui",
+        "label": "C0205547 | Routine"
+      },
+      {
+        "id": "runtime_semantic:ab4fb404e35b",
+        "type": "semantic_type",
+        "label": "Qualitative Concept"
+      },
+      {
+        "id": "runtime_mie:transiciones_y_rutinas",
+        "type": "mie_category",
+        "label": "transiciones_y_rutinas"
+      },
+      {
+        "id": "runtime_related:8e59ce7b699f",
+        "type": "related_concept",
+        "label": "Priorities"
+      },
+      {
+        "id": "runtime_related:e60b20e962b8",
+        "type": "related_concept",
+        "label": "prioridades"
+      },
+      {
+        "id": "runtime_related:ba2f0f6b930a",
+        "type": "related_concept",
+        "label": "Modifier mainly for procedure"
+      },
+      {
+        "id": "runtime_related:3be7150f880c",
+        "type": "related_concept",
+        "label": "modificador que se utiliza principalmente para procedimientos"
+      },
+      {
+        "id": "runtime_term:separacion",
+        "type": "detected_term",
+        "label": "separación"
+      },
+      {
+        "id": "runtime_cui:C4305298",
+        "type": "umls_cui",
+        "label": "C4305298 | RCADS (Revised Children's Anxiety and Depression Scale) separation anxiety score"
+      },
+      {
+        "id": "runtime_related:6ea10da8b1fa",
+        "type": "related_concept",
+        "label": "Assessment score"
+      },
+      {
+        "id": "runtime_related:ab9c2da8552f",
+        "type": "related_concept",
+        "label": "puntaje de evaluación"
+      },
+      {
+        "id": "runtime_related:e947e2f3c3bc",
+        "type": "related_concept",
+        "label": "RCADS (Revised Children's Anxiety and Depression Scale) observable"
+      },
+      {
+        "id": "runtime_related:926a94a3289e",
+        "type": "related_concept",
+        "label": "característica observable de la Escala de Ansiedad y Depresión para Niños Revisada"
+      },
+      {
+        "id": "runtime_hint:17f0f921c643",
+        "type": "context_hint",
+        "label": "jardin/colegio"
+      },
+      {
+        "id": "runtime_hint:09504a0db4b7",
+        "type": "context_hint",
+        "label": "separacion/llegada"
+      },
+      {
+        "id": "similar:psicologos2_014",
+        "type": "similar_case",
+        "label": "psicologos2_014",
+        "similarity": 0.866709
+      },
+      {
+        "id": "similar:casos_30_022",
+        "type": "similar_case",
+        "label": "casos_30_022",
+        "similarity": 0.831737
+      },
+      {
+        "id": "similar:psicologos2_007",
+        "type": "similar_case",
+        "label": "psicologos2_007",
+        "similarity": 0.796667
+      },
+      {
+        "id": "similar:psicologos_012",
+        "type": "similar_case",
+        "label": "psicologos_012",
+        "similarity": 0.769673
+      },
+      {
+        "id": "similar:casos_30_020",
+        "type": "similar_case",
+        "label": "casos_30_020",
+        "similarity": 0.748103
+      }
+    ],
+    "edges": [
+      {
+        "source": "runtime_case",
+        "target": "runtime_term:ansiedad",
+        "label": "mentions"
+      },
+      {
+        "source": "runtime_term:ansiedad",
+        "target": "runtime_cui:C0231397",
+        "label": "maps_to"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_semantic:Finding",
+        "label": "has_type"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_mie:regulacion_emocional",
+        "label": "supports"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_related:630dd49086aa",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_related:403069b043b6",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_related:ec10c7a8a512",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0231397",
+        "target": "runtime_related:0e7757917493",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_case",
+        "target": "runtime_term:familia",
+        "label": "mentions"
+      },
+      {
+        "source": "runtime_term:familia",
+        "target": "runtime_cui:C0015576",
+        "label": "maps_to"
+      },
+      {
+        "source": "runtime_cui:C0015576",
+        "target": "runtime_semantic:fb575326faa2",
+        "label": "has_type"
+      },
+      {
+        "source": "runtime_cui:C0015576",
+        "target": "runtime_mie:vinculo_y_apoyo",
+        "label": "supports"
+      },
+      {
+        "source": "runtime_cui:C0015576",
+        "target": "runtime_related:c2d616ac0d23",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0015576",
+        "target": "runtime_related:758cc715bc54",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_case",
+        "target": "runtime_term:rutina",
+        "label": "mentions"
+      },
+      {
+        "source": "runtime_term:rutina",
+        "target": "runtime_cui:C0205547",
+        "label": "maps_to"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_semantic:ab4fb404e35b",
+        "label": "has_type"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_mie:transiciones_y_rutinas",
+        "label": "supports"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_related:8e59ce7b699f",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_related:e60b20e962b8",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_related:ba2f0f6b930a",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C0205547",
+        "target": "runtime_related:3be7150f880c",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_case",
+        "target": "runtime_term:separacion",
+        "label": "mentions"
+      },
+      {
+        "source": "runtime_term:separacion",
+        "target": "runtime_cui:C4305298",
+        "label": "maps_to"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_semantic:Finding",
+        "label": "has_type"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_mie:transiciones_y_rutinas",
+        "label": "supports"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_related:6ea10da8b1fa",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_related:ab9c2da8552f",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_related:e947e2f3c3bc",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_cui:C4305298",
+        "target": "runtime_related:926a94a3289e",
+        "label": "isa"
+      },
+      {
+        "source": "runtime_case",
+        "target": "runtime_hint:17f0f921c643",
+        "label": "context"
+      },
+      {
+        "source": "runtime_hint:17f0f921c643",
+        "target": "runtime_mie:transiciones_y_rutinas",
+        "label": "activates"
+      },
+      {
+        "source": "runtime_case",
+        "target": "runtime_hint:09504a0db4b7",
+        "label": "context"
+      },
+      {
+        "source": "runtime_hint:09504a0db4b7",
+        "target": "runtime_mie:transiciones_y_rutinas",
+        "label": "activates"
+      },
+      {
+        "source": "runtime_case",
+        "target": "similar:psicologos2_014",
+        "label": "similar_to",
+        "weight": 0.866709
+      },
+      {
+        "source": "runtime_case",
+        "target": "similar:casos_30_022",
+        "label": "similar_to",
+        "weight": 0.831737
+      },
+      {
+        "source": "runtime_case",
+        "target": "similar:psicologos2_007",
+        "label": "similar_to",
+        "weight": 0.796667
+      },
+      {
+        "source": "runtime_case",
+        "target": "similar:psicologos_012",
+        "label": "similar_to",
+        "weight": 0.769673
+      },
+      {
+        "source": "runtime_case",
+        "target": "similar:casos_30_020",
+        "label": "similar_to",
+        "weight": 0.748103
+      }
+    ]
+  }
+}

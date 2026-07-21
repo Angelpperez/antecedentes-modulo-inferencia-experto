@@ -1,0 +1,65 @@
+{
+  "created_for": "Descarga de result_files de ajuste supervisado OpenAI para evidencia CORFO",
+  "jobs": [
+    {
+      "label": "v2",
+      "job_id": "ftjob-rWh9NgUuyjAdLccGmTr8uNFd",
+      "role": "historico_comparativo",
+      "enabled": true
+    },
+    {
+      "label": "v3",
+      "job_id": "ftjob-U0P71CN80wZS0LnfT363AwpT",
+      "role": "mejor_entrenamiento_pre_kfold",
+      "enabled": true
+    },
+    {
+      "label": "kfold-a",
+      "job_id": "ftjob-VPykogl85LSqdMQIHVVOPzEz",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-a-v4:E3lXX2wj",
+      "role": "validacion_cruzada_fold_01",
+      "enabled": true
+    },
+    {
+      "label": "kfold-b",
+      "job_id": "ftjob-qrvzpKFQnhk71XWuPA1aqnJm",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-b-v4:E3lpek1q",
+      "role": "validacion_cruzada_fold_02",
+      "enabled": true
+    },
+    {
+      "label": "kfold-c",
+      "job_id": "ftjob-NRtb5VMytOpwKcDd59wqFy7w",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-c-v4:E3lanYVX",
+      "role": "validacion_cruzada_fold_03",
+      "enabled": true
+    },
+    {
+      "label": "kfold-d",
+      "job_id": "ftjob-fKMqgZ0PimzJF7kdZEqBZiss",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-d-v4:E3m0uMoS",
+      "role": "validacion_cruzada_fold_04",
+      "enabled": true
+    },
+    {
+      "label": "kfold-e",
+      "job_id": "ftjob-mrrS3f2L4aJxymZqgG6pufzb",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-e-v4:E3mHhE5M",
+      "role": "validacion_cruzada_fold_05",
+      "enabled": true
+    },
+    {
+      "label": "final-eval",
+      "job_id": "ftjob-Fuim0igR71pYNWF78LBgJo0o",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-final-eval-v4:E3lWJdMF",
+      "role": "modelo_final_entrenado_sobre_desarrollo_para_retencion",
+      "enabled": true
+    },
+    {
+      "label": "final-prod",
+      "job_id": "",
+      "role": "modelo_productivo_post_evaluacion_retencion",
+      "enabled": false
+    }
+  ]
+}

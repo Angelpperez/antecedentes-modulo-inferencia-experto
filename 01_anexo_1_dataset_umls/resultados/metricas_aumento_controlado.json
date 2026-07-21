@@ -1,0 +1,355 @@
+{
+  "created_at": "2026-06-25T14:50:59.098748+00:00",
+  "manifest_file": "05_dataset_jsonl_openai/04_augmentation/augmentation_manifest.json",
+  "manifest": {
+    "created_at": "2026-06-25T14:50:48.423958+00:00",
+    "source_files": [
+      "05_dataset_jsonl_openai/01_base_real/casos30_tool_calls.jsonl",
+      "05_dataset_jsonl_openai/01_base_real/psicologos_tool_calls.jsonl",
+      "05_dataset_jsonl_openai/01_base_real/psicologos2_tool_calls.jsonl"
+    ],
+    "umls_mappings_file": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_mappings.json",
+    "outputs": {
+      "train": "05_dataset_jsonl_openai/04_augmentation/train_tool_calls_umls_augmented.jsonl",
+      "validation": "05_dataset_jsonl_openai/04_augmentation/validation_tool_calls_umls_real.jsonl",
+      "test": "05_dataset_jsonl_openai/04_augmentation/test_retencion_tool_calls_umls_real.jsonl",
+      "all": "05_dataset_jsonl_openai/04_augmentation/all_tool_calls_umls_augmented.jsonl"
+    },
+    "rows": {
+      "train": 135,
+      "validation": 9,
+      "test": 12
+    },
+    "case_groups": {
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation": [
+        4,
+        12,
+        19,
+        24
+      ],
+      "test": [
+        9,
+        11,
+        15,
+        22,
+        23
+      ]
+    },
+    "profiles": {
+      "train": {
+        "real_enriquecido": 45,
+        "umls_sinonimos_controlados": 45,
+        "mie_balanceado": 45
+      },
+      "validation": {
+        "real_enriquecido": 9
+      },
+      "test": {
+        "real_enriquecido": 12
+      }
+    },
+    "augmentation_policy": {
+      "train_profiles": [
+        "real_enriquecido",
+        "umls_sinonimos_controlados",
+        "mie_balanceado"
+      ],
+      "validation_profiles": [
+        "real_enriquecido"
+      ],
+      "test_profiles": [
+        "real_enriquecido"
+      ],
+      "synthetic_to_real_train_ratio_target": 2.0,
+      "no_text_rewrite": true,
+      "group_split_key": "case_number",
+      "random_state": [
+        2026,
+        2027
+      ]
+    },
+    "missing_umls": []
+  },
+  "structural_metrics": {
+    "rows_total": 156,
+    "parse_errors": 0,
+    "by_split": {
+      "train": 135,
+      "validation": 9,
+      "test": 12
+    },
+    "by_profile": {
+      "real_enriquecido": 66,
+      "umls_sinonimos_controlados": 45,
+      "mie_balanceado": 45
+    },
+    "by_split_profile": {
+      "train::real_enriquecido": 45,
+      "train::umls_sinonimos_controlados": 45,
+      "train::mie_balanceado": 45,
+      "validation::real_enriquecido": 9,
+      "test::real_enriquecido": 12
+    },
+    "train_real": 45,
+    "train_synthetic": 90,
+    "synthetic_to_real_train_ratio": 2.0,
+    "retencion_synthetic_rows": 0,
+    "retencion_synthetic_rate": 0.0,
+    "literal_preservation_rate": 1.0,
+    "tool_name_valid_rate": 1.0,
+    "six_strategies_rate": 1.0,
+    "concept_coverage_rate": 1.0,
+    "category_coverage_rate": 1.0,
+    "schema_error_rows": [],
+    "schema_valid_rate": 1.0,
+    "case_groups_by_split": {
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation": [
+        4,
+        12,
+        19,
+        24
+      ],
+      "test": [
+        9,
+        11,
+        15,
+        22,
+        23
+      ]
+    },
+    "group_leakage": [],
+    "no_group_leakage": true
+  },
+  "umls_metrics": {
+    "concepts_total": 1422,
+    "concepts_per_example": {
+      "mean": 9.115384615384615,
+      "median": 9.0,
+      "min": 4,
+      "max": 14
+    },
+    "unique_cuis": 57,
+    "category_occurrences": {
+      "vinculo_y_apoyo": 3625,
+      "recursos_simbolicos": 342,
+      "regulacion_emocional": 1227,
+      "transiciones_y_rutinas": 699,
+      "desarrollo_y_autonomia": 607
+    },
+    "category_entropy": 1.8128073315804862,
+    "semantic_types": {
+      "Age Group": 179,
+      "Daily or Recreational Activity": 66,
+      "Mental Process": 384,
+      "Family Group": 156,
+      "Health Care Activity": 60,
+      "Finding": 296,
+      "Social Behavior": 68,
+      "Therapeutic or Preventive Procedure": 48,
+      "Qualitative Concept": 62,
+      "Idea or Concept": 33,
+      "Behavior": 27,
+      "Individual Behavior": 21,
+      "Mental or Behavioral Dysfunction": 11,
+      "Sign or Symptom": 11
+    },
+    "blocked_semantic_types_present": {},
+    "blocked_type_clear": true,
+    "pathology_without_anchor": [],
+    "pathology_anchor_valid": true,
+    "synonyms_per_concept": {
+      "mean": 0.8579465541490858,
+      "median": 0.0,
+      "max": 3
+    },
+    "top_cuis": [
+      [
+        "C0008059",
+        179
+      ],
+      [
+        "C0015576",
+        156
+      ],
+      [
+        "C0015726",
+        87
+      ],
+      [
+        "C0004268",
+        77
+      ],
+      [
+        "C0231397",
+        76
+      ],
+      [
+        "C0032214",
+        66
+      ],
+      [
+        "C0205547",
+        62
+      ],
+      [
+        "C0005891",
+        54
+      ],
+      [
+        "C0037400",
+        52
+      ],
+      [
+        "C0185023",
+        48
+      ],
+      [
+        "C0016770",
+        39
+      ],
+      [
+        "C0312418",
+        34
+      ],
+      [
+        "C0949760",
+        33
+      ],
+      [
+        "C0036938",
+        29
+      ],
+      [
+        "C0554997",
+        29
+      ],
+      [
+        "C2945764",
+        27
+      ],
+      [
+        "C0600138",
+        26
+      ],
+      [
+        "C4305298",
+        22
+      ],
+      [
+        "C1262477",
+        21
+      ],
+      [
+        "C0600015",
+        21
+      ]
+    ]
+  },
+  "sklearn_nlp_metrics": {
+    "unique_source_texts": 60,
+    "vocabulary_size": 23105,
+    "token_total": 35990,
+    "unique_token_total": 4149,
+    "lexical_diversity": 0.1152820227841067,
+    "same_source_augmented_to_real_similarity": {
+      "mean": 0.9975712045523697,
+      "min": 0.9895832258706881,
+      "max": 0.999511285854449
+    },
+    "retencion_to_train_max_similarity": {
+      "mean": 0.15439868332520137,
+      "median": 0.13427040340052754,
+      "max": 0.34725207988746487,
+      "exact_duplicate_rate": 0.0
+    },
+    "train_cross_case_max_similarity": {
+      "mean": 0.1383428564724045,
+      "median": 0.130166883872117,
+      "max": 0.18526148886782418
+    },
+    "kmeans": {
+      "n_clusters": 5,
+      "silhouette_score": 0.015624370557354057,
+      "cluster_sizes": {
+        "3": 21,
+        "0": 8,
+        "4": 11,
+        "2": 10,
+        "1": 10
+      }
+    }
+  },
+  "acceptance": {
+    "checks": {
+      "parse_errors_clear": true,
+      "no_group_leakage": true,
+      "train_ratio_not_above_2": true,
+      "retencion_real_only": true,
+      "literal_preservation_complete": true,
+      "tool_valid_complete": true,
+      "schema_valid_complete": true,
+      "six_strategies_complete": true,
+      "concept_coverage_complete": true,
+      "blocked_umls_clear": true,
+      "pathology_anchor_valid": true,
+      "retencion_no_exact_duplicates": true
+    },
+    "passed": true,
+    "passed_count": 12,
+    "total_count": 12
+  },
+  "parse_errors": [],
+  "charts": {
+    "split": "08_evidencia_corfo/graficos/03_augmentation/grafico_augmentation_split.svg",
+    "mie": "08_evidencia_corfo/graficos/03_augmentation/grafico_augmentation_mie.svg",
+    "semantic": "08_evidencia_corfo/graficos/03_augmentation/grafico_augmentation_umls_semantic.svg",
+    "similarity": "08_evidencia_corfo/graficos/03_augmentation/grafico_augmentation_similarity.svg",
+    "quality": "08_evidencia_corfo/graficos/03_augmentation/grafico_augmentation_quality.svg"
+  }
+}

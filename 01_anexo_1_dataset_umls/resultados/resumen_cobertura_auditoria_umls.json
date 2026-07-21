@@ -1,0 +1,190 @@
+{
+  "generado_en": "2026-07-21T19:33:46.910663+00:00",
+  "fuentes": {
+    "mapeos_umls": {
+      "ruta": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_mappings.json",
+      "bytes": 11738238,
+      "sha256": "de0f4f9afff13c3073c57737c3f4656c8a1977d833b1954b252f25f1177b860f"
+    },
+    "catalogo_terminos": {
+      "ruta": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_term_catalog.json",
+      "bytes": 8655421,
+      "sha256": "549387ccb3aa835e264e00264fbd8dc4d885e2b461d8da03eb8df1484046ce54"
+    },
+    "manifiesto_api": {
+      "ruta": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_manifest.json",
+      "bytes": 4411,
+      "sha256": "c91e3ac422939756233666a8e4eabc91ae421b48d00e5f3401c363e4ece426bc"
+    },
+    "auditoria_descartes": {
+      "ruta": "03_mapeo_umls_cuis_sinonimos/03_auditoria/audit_descartados.json",
+      "bytes": 37032449,
+      "sha256": "343f01b86975ebebc22ece3d68b6f4611ecbceac9e5fe4f396372c581a97896f"
+    }
+  },
+  "unidad_metodologica": "par caso-término detectado desde vocabulario de dominio",
+  "advertencia_metodologica": "La cobertura no representa el porcentaje de palabras, frases o diálogos mapeados a UMLS. Representa pares caso-término con al menos un CUI aceptado después del saneamiento.",
+  "terminos_unicos_consultados": 60,
+  "terminos_unicos_reportados_en_manifiesto": 60,
+  "cobertura": {
+    "ejemplos_procesados": 66,
+    "pares_caso_termino_evaluados": 711,
+    "pares_caso_termino_con_cui_aceptado": 704,
+    "pares_caso_termino_sin_cui_aceptado": 7,
+    "cobertura_cui_aceptado": 0.9901547116736991,
+    "terminos_mas_frecuentes": [
+      {
+        "termino": "familia",
+        "pares_caso_termino": 66,
+        "pares_con_cui_aceptado": 66
+      },
+      {
+        "termino": "niño",
+        "pares_caso_termino": 48,
+        "pares_con_cui_aceptado": 48
+      },
+      {
+        "termino": "juego",
+        "pares_caso_termino": 42,
+        "pares_con_cui_aceptado": 42
+      },
+      {
+        "termino": "niños",
+        "pares_caso_termino": 41,
+        "pares_con_cui_aceptado": 41
+      },
+      {
+        "termino": "miedo",
+        "pares_caso_termino": 35,
+        "pares_con_cui_aceptado": 35
+      },
+      {
+        "termino": "cambio",
+        "pares_caso_termino": 33,
+        "pares_con_cui_aceptado": 33
+      },
+      {
+        "termino": "atención",
+        "pares_caso_termino": 32,
+        "pares_con_cui_aceptado": 32
+      },
+      {
+        "termino": "vínculo",
+        "pares_caso_termino": 30,
+        "pares_con_cui_aceptado": 30
+      },
+      {
+        "termino": "rutina",
+        "pares_caso_termino": 30,
+        "pares_con_cui_aceptado": 30
+      },
+      {
+        "termino": "ansiedad",
+        "pares_caso_termino": 28,
+        "pares_con_cui_aceptado": 28
+      },
+      {
+        "termino": "niña",
+        "pares_caso_termino": 24,
+        "pares_con_cui_aceptado": 24
+      },
+      {
+        "termino": "identidad",
+        "pares_caso_termino": 23,
+        "pares_con_cui_aceptado": 23
+      },
+      {
+        "termino": "frustración",
+        "pares_caso_termino": 17,
+        "pares_con_cui_aceptado": 17
+      },
+      {
+        "termino": "autonomía",
+        "pares_caso_termino": 17,
+        "pares_con_cui_aceptado": 17
+      },
+      {
+        "termino": "sensibilidad",
+        "pares_caso_termino": 16,
+        "pares_con_cui_aceptado": 16
+      },
+      {
+        "termino": "vergüenza",
+        "pares_caso_termino": 15,
+        "pares_con_cui_aceptado": 15
+      },
+      {
+        "termino": "angustia",
+        "pares_caso_termino": 14,
+        "pares_con_cui_aceptado": 14
+      },
+      {
+        "termino": "ritual",
+        "pares_caso_termino": 13,
+        "pares_con_cui_aceptado": 13
+      },
+      {
+        "termino": "separación",
+        "pares_caso_termino": 12,
+        "pares_con_cui_aceptado": 12
+      },
+      {
+        "termino": "pertenencia",
+        "pares_caso_termino": 12,
+        "pares_con_cui_aceptado": 12
+      }
+    ],
+    "pares_no_mapeados": [
+      {
+        "case_id": "casos_30_007",
+        "termino": "conducta desafiante",
+        "consulta_umls": "oppositional behavior"
+      },
+      {
+        "case_id": "casos_30_014",
+        "termino": "conducta desafiante",
+        "consulta_umls": "oppositional behavior"
+      },
+      {
+        "case_id": "casos_30_021",
+        "termino": "validación emocional",
+        "consulta_umls": "emotional validation"
+      },
+      {
+        "case_id": "psicologos_001",
+        "termino": "validación emocional",
+        "consulta_umls": "emotional validation"
+      },
+      {
+        "case_id": "psicologos2_012",
+        "termino": "hábitos de estudio",
+        "consulta_umls": "study habits"
+      },
+      {
+        "case_id": "psicologos2_015",
+        "termino": "validación emocional",
+        "consulta_umls": "emotional validation"
+      },
+      {
+        "case_id": "psicologos2_020",
+        "termino": "conducta desafiante",
+        "consulta_umls": "oppositional behavior"
+      }
+    ]
+  },
+  "auditoria_descartes": {
+    "registros_descartados": 9624,
+    "conteo_por_regla": {
+      "rerank_not_selected": 3007,
+      "rerank_pathology_deprioritized": 1262,
+      "source_filter": 3530,
+      "source_or_semantic_query_filter": 1495,
+      "semantic_blocklist": 327,
+      "sin_candidato": 3
+    },
+    "suma_observaciones_en_casos": 157491,
+    "candidatos_con_mas_de_una_regla": [],
+    "registros_sin_cui": 3
+  },
+  "lectura_para_informe": "De 711 pares caso-término evaluados, 704 conservaron al menos un CUI aceptado. La cobertura UMLS del 99,0% se refiere solo a términos clínico-educativos seleccionados, no al texto completo de las sesiones."
+}

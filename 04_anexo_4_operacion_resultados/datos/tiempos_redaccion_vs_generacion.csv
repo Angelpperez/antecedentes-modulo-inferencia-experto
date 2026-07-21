@@ -1,0 +1,9 @@
+indicador,valor
+tiempo_medio_manual_segundos,606.0
+tiempo_medio_modelo_segundos,35.5
+tiempo_mediano_manual_segundos,528.0
+tiempo_mediano_modelo_segundos,33.1
+reduccion_media_porcentaje,94.14191419141915
+umbral_corfo_segundos,600.0
+n_estrategias_manual,9.0
+n_generaciones_modelo,32.0

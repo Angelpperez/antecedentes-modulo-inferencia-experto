@@ -1,0 +1,445 @@
+{
+  "created_at": "2026-07-20T09:34:53.782235+00:00",
+  "top_similar_cases": [
+    {
+      "source_case_id": "psicologos2_014",
+      "similarity": 0.866709,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niño",
+          16
+        ],
+        [
+          "familia",
+          9
+        ],
+        [
+          "separación",
+          9
+        ],
+        [
+          "miedo",
+          6
+        ],
+        [
+          "ansiedad",
+          5
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          16
+        ],
+        [
+          "C0015576",
+          9
+        ],
+        [
+          "C4305298",
+          9
+        ],
+        [
+          "C0015726",
+          6
+        ],
+        [
+          "C0231397",
+          5
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 28,
+        "transiciones_y_rutinas": 32,
+        "vinculo_y_apoyo": 50
+      }
+    },
+    {
+      "source_case_id": "casos_30_022",
+      "similarity": 0.831737,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "ansiedad",
+          11
+        ],
+        [
+          "niña",
+          7
+        ],
+        [
+          "familia",
+          5
+        ],
+        [
+          "miedo",
+          2
+        ],
+        [
+          "regulación emocional",
+          1
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0231397",
+          11
+        ],
+        [
+          "C0008059",
+          7
+        ],
+        [
+          "C0015576",
+          5
+        ],
+        [
+          "C0015726",
+          2
+        ],
+        [
+          "C2370884",
+          1
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 28,
+        "transiciones_y_rutinas": 6,
+        "vinculo_y_apoyo": 24
+      }
+    },
+    {
+      "source_case_id": "psicologos2_007",
+      "similarity": 0.796667,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niño",
+          10
+        ],
+        [
+          "ansiedad",
+          6
+        ],
+        [
+          "familia",
+          4
+        ],
+        [
+          "miedo",
+          2
+        ],
+        [
+          "obsesiones",
+          2
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          10
+        ],
+        [
+          "C0231397",
+          6
+        ],
+        [
+          "C0015576",
+          4
+        ],
+        [
+          "C0015726",
+          2
+        ],
+        [
+          "C0028765",
+          2
+        ]
+      ],
+      "mie_category_counts": {
+        "regulacion_emocional": 20,
+        "transiciones_y_rutinas": 2,
+        "vinculo_y_apoyo": 30
+      }
+    },
+    {
+      "source_case_id": "psicologos_012",
+      "similarity": 0.769673,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "familia",
+          8
+        ],
+        [
+          "niño",
+          7
+        ],
+        [
+          "juego",
+          5
+        ],
+        [
+          "ansiedad",
+          4
+        ],
+        [
+          "miedo",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0015576",
+          8
+        ],
+        [
+          "C0008059",
+          7
+        ],
+        [
+          "C0032214",
+          5
+        ],
+        [
+          "C0231397",
+          4
+        ],
+        [
+          "C0015726",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "recursos_simbolicos": 10,
+        "regulacion_emocional": 14,
+        "transiciones_y_rutinas": 12,
+        "vinculo_y_apoyo": 38
+      }
+    },
+    {
+      "source_case_id": "casos_30_020",
+      "similarity": 0.748103,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "niña",
+          18
+        ],
+        [
+          "miedo",
+          8
+        ],
+        [
+          "familia",
+          7
+        ],
+        [
+          "ansiedad",
+          6
+        ],
+        [
+          "separación",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          18
+        ],
+        [
+          "C0015726",
+          8
+        ],
+        [
+          "C0015576",
+          7
+        ],
+        [
+          "C0231397",
+          6
+        ],
+        [
+          "C4305298",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "regulacion_emocional": 34,
+        "transiciones_y_rutinas": 10,
+        "vinculo_y_apoyo": 52
+      }
+    },
+    {
+      "source_case_id": "casos_30_011",
+      "similarity": 0.723866,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "niño",
+          35
+        ],
+        [
+          "ritual",
+          13
+        ],
+        [
+          "ansiedad",
+          11
+        ],
+        [
+          "familia",
+          10
+        ],
+        [
+          "separación",
+          6
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          35
+        ],
+        [
+          "C2945764",
+          13
+        ],
+        [
+          "C0231397",
+          11
+        ],
+        [
+          "C0015576",
+          10
+        ],
+        [
+          "C4305298",
+          6
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 2,
+        "recursos_simbolicos": 2,
+        "regulacion_emocional": 24,
+        "transiciones_y_rutinas": 46,
+        "vinculo_y_apoyo": 104
+      }
+    },
+    {
+      "source_case_id": "psicologos2_017",
+      "similarity": 0.707486,
+      "experimental_role": "development_144",
+      "top_terms": [
+        [
+          "familia",
+          11
+        ],
+        [
+          "ansiedad",
+          10
+        ],
+        [
+          "niña",
+          8
+        ],
+        [
+          "miedo",
+          4
+        ],
+        [
+          "ritual",
+          3
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0015576",
+          11
+        ],
+        [
+          "C0231397",
+          10
+        ],
+        [
+          "C0008059",
+          8
+        ],
+        [
+          "C0015726",
+          4
+        ],
+        [
+          "C2945764",
+          3
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 4,
+        "regulacion_emocional": 30,
+        "transiciones_y_rutinas": 12,
+        "vinculo_y_apoyo": 38
+      }
+    },
+    {
+      "source_case_id": "casos_30_023",
+      "similarity": 0.667386,
+      "experimental_role": "retencion_externa",
+      "top_terms": [
+        [
+          "niña",
+          18
+        ],
+        [
+          "vínculo",
+          9
+        ],
+        [
+          "rutina",
+          8
+        ],
+        [
+          "familia",
+          7
+        ],
+        [
+          "ritual",
+          6
+        ]
+      ],
+      "top_cuis": [
+        [
+          "C0008059",
+          18
+        ],
+        [
+          "C0185023",
+          9
+        ],
+        [
+          "C0205547",
+          8
+        ],
+        [
+          "C0015576",
+          7
+        ],
+        [
+          "C2945764",
+          6
+        ]
+      ],
+      "mie_category_counts": {
+        "desarrollo_y_autonomia": 8,
+        "recursos_simbolicos": 2,
+        "regulacion_emocional": 12,
+        "transiciones_y_rutinas": 38,
+        "vinculo_y_apoyo": 68
+      }
+    }
+  ]
+}

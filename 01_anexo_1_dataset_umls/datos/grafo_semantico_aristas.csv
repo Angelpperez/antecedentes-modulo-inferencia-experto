@@ -1,0 +1,1818 @@
+source,target,type,label,weight,evidence,metadata
+case:casos_30_001:07dbdf591c,cui:C0002957,activates_cui,activates,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C0008059,activates_cui,activates,27,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C0015576,activates_cui,activates,4,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C0015726,activates_cui,activates,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C0016770,activates_cui,activates,13,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C0032214,activates_cui,activates,23,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C3536794,activates_cui,activates,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,cui:C4019079,activates_cui,activates,1,casos_30_001,{}
+case:casos_30_002:bd891e405f,cui:C0004268,activates_cui,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0008059,activates_cui,activates,17,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0015576,activates_cui,activates,7,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0015726,activates_cui,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0032214,activates_cui,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0036938,activates_cui,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0037400,activates_cui,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0185023,activates_cui,activates,1,casos_30_002,{}
+case:casos_30_002:bd891e405f,cui:C0231397,activates_cui,activates,1,casos_30_002,{}
+case:casos_30_003:6c3598f88a,cui:C0002957,activates_cui,activates,1,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0004268,activates_cui,activates,1,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0005891,activates_cui,activates,5,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0008059,activates_cui,activates,24,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0015576,activates_cui,activates,10,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0016770,activates_cui,activates,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0032214,activates_cui,activates,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0037400,activates_cui,activates,3,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0185023,activates_cui,activates,6,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C0312418,activates_cui,activates,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,cui:C3536794,activates_cui,activates,3,casos_30_003,{}
+case:casos_30_004:03c1158c90,cui:C0004268,activates_cui,activates,2,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0005891,activates_cui,activates,3,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0008059,activates_cui,activates,18,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0015576,activates_cui,activates,6,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0032214,activates_cui,activates,10,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0036938,activates_cui,activates,13,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0037400,activates_cui,activates,4,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0185023,activates_cui,activates,1,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0231397,activates_cui,activates,3,casos_30_004,{}
+case:casos_30_004:03c1158c90,cui:C0679112,activates_cui,activates,1,casos_30_004,{}
+case:casos_30_005:dd374e733f,cui:C0005891,activates_cui,activates,2,casos_30_005,{}
+case:casos_30_005:dd374e733f,cui:C0008059,activates_cui,activates,28,casos_30_005,{}
+case:casos_30_005:dd374e733f,cui:C0015576,activates_cui,activates,5,casos_30_005,{}
+case:casos_30_005:dd374e733f,cui:C0032214,activates_cui,activates,10,casos_30_005,{}
+case:casos_30_005:dd374e733f,cui:C0037400,activates_cui,activates,3,casos_30_005,{}
+case:casos_30_005:dd374e733f,cui:C0185023,activates_cui,activates,3,casos_30_005,{}
+case:casos_30_006:9f4d144701,cui:C0004268,activates_cui,activates,2,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0008059,activates_cui,activates,20,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0015576,activates_cui,activates,6,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0015726,activates_cui,activates,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0016770,activates_cui,activates,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0032214,activates_cui,activates,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0037400,activates_cui,activates,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0185023,activates_cui,activates,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,cui:C0231397,activates_cui,activates,1,casos_30_006,{}
+case:casos_30_007:bee87b60f8,cui:C0004268,activates_cui,activates,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0005891,activates_cui,activates,1,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0008059,activates_cui,activates,18,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0015576,activates_cui,activates,5,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0032214,activates_cui,activates,4,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0037400,activates_cui,activates,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0185023,activates_cui,activates,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C0600015,activates_cui,activates,1,casos_30_007,{}
+case:casos_30_007:bee87b60f8,cui:C1262477,activates_cui,activates,3,casos_30_007,{}
+case:casos_30_009:4179a85f94,cui:C0008059,activates_cui,activates,30,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0010399,activates_cui,activates,3,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0015576,activates_cui,activates,4,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0036938,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0037400,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0231397,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0312418,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0474450,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C0684274,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C2945764,activates_cui,activates,6,casos_30_009,{}
+case:casos_30_009:4179a85f94,cui:C4019079,activates_cui,activates,1,casos_30_009,{}
+case:casos_30_010:d03f8b91e3,cui:C0008059,activates_cui,activates,20,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C0015576,activates_cui,activates,5,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C0016770,activates_cui,activates,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C0032214,activates_cui,activates,4,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C0037400,activates_cui,activates,5,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C0312418,activates_cui,activates,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C1262477,activates_cui,activates,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C3536794,activates_cui,activates,9,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,cui:C4019079,activates_cui,activates,2,casos_30_010,{}
+case:casos_30_011:b6283ff83f,cui:C0008059,activates_cui,activates,35,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0010399,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0015576,activates_cui,activates,10,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0032214,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0037400,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0185023,activates_cui,activates,6,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0205547,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0231397,activates_cui,activates,11,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0337782,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C0582766,activates_cui,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C2945764,activates_cui,activates,13,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C4019079,activates_cui,activates,2,casos_30_011,{}
+case:casos_30_011:b6283ff83f,cui:C4305298,activates_cui,activates,6,casos_30_011,{}
+case:casos_30_012:2f089e7f3a,cui:C0005891,activates_cui,activates,4,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0008059,activates_cui,activates,23,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0015576,activates_cui,activates,8,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0015726,activates_cui,activates,10,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0016770,activates_cui,activates,2,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0312418,activates_cui,activates,1,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0337782,activates_cui,activates,1,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C0949760,activates_cui,activates,1,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,cui:C2945764,activates_cui,activates,5,casos_30_012,{}
+case:casos_30_013:047fc019c1,cui:C0005891,activates_cui,activates,5,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0008059,activates_cui,activates,23,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0015576,activates_cui,activates,8,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0015726,activates_cui,activates,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0032214,activates_cui,activates,3,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0036938,activates_cui,activates,2,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0185023,activates_cui,activates,4,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0231397,activates_cui,activates,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0312418,activates_cui,activates,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0554997,activates_cui,activates,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,cui:C0679005,activates_cui,activates,1,casos_30_013,{}
+case:casos_30_014:a872f738c9,cui:C0004268,activates_cui,activates,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0005891,activates_cui,activates,2,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0008059,activates_cui,activates,19,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0015576,activates_cui,activates,11,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0015726,activates_cui,activates,27,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0205547,activates_cui,activates,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C0312418,activates_cui,activates,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C2370884,activates_cui,activates,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,cui:C3164968,activates_cui,activates,1,casos_30_014,{}
+case:casos_30_015:b0e4ec4c70,cui:C0005891,activates_cui,activates,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0008059,activates_cui,activates,14,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0015576,activates_cui,activates,8,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0015726,activates_cui,activates,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0032214,activates_cui,activates,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0036938,activates_cui,activates,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0037400,activates_cui,activates,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0037438,activates_cui,activates,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0205547,activates_cui,activates,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C0554997,activates_cui,activates,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C1277340,activates_cui,activates,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C2945764,activates_cui,activates,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C3536794,activates_cui,activates,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,cui:C4019079,activates_cui,activates,7,casos_30_015,{}
+case:casos_30_016:5295e88e1a,cui:C0004268,activates_cui,activates,2,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C0005891,activates_cui,activates,3,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C0008059,activates_cui,activates,17,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C0015576,activates_cui,activates,8,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C0015726,activates_cui,activates,2,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C0032214,activates_cui,activates,1,casos_30_016,{}
+case:casos_30_016:5295e88e1a,cui:C2370884,activates_cui,activates,1,casos_30_016,{}
+case:casos_30_017:cf6d47ac83,cui:C0004268,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0005891,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0008059,activates_cui,activates,19,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0015576,activates_cui,activates,5,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0015726,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0032214,activates_cui,activates,2,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0037400,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0185023,activates_cui,activates,8,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0312418,activates_cui,activates,3,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0554997,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C0949760,activates_cui,activates,3,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,cui:C2945764,activates_cui,activates,1,casos_30_017,{}
+case:casos_30_018:84ec839954,cui:C0004268,activates_cui,activates,1,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0005891,activates_cui,activates,6,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0008059,activates_cui,activates,22,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0015576,activates_cui,activates,9,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0037400,activates_cui,activates,1,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0312418,activates_cui,activates,3,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0554997,activates_cui,activates,5,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C0949760,activates_cui,activates,2,casos_30_018,{}
+case:casos_30_018:84ec839954,cui:C2945764,activates_cui,activates,6,casos_30_018,{}
+case:casos_30_019:a7d4e569bb,cui:C0004268,activates_cui,activates,2,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0005891,activates_cui,activates,7,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0008059,activates_cui,activates,18,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0015576,activates_cui,activates,5,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0032214,activates_cui,activates,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0185023,activates_cui,activates,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0312418,activates_cui,activates,4,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,cui:C0949760,activates_cui,activates,1,casos_30_019,{}
+case:casos_30_020:9b0950a075,cui:C0005891,activates_cui,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0008059,activates_cui,activates,18,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0015576,activates_cui,activates,7,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0015726,activates_cui,activates,8,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0185023,activates_cui,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0205547,activates_cui,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0231397,activates_cui,activates,6,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C0312418,activates_cui,activates,2,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C2370884,activates_cui,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C2945764,activates_cui,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,cui:C4305298,activates_cui,activates,3,casos_30_020,{}
+case:casos_30_021:213452f206,cui:C0004268,activates_cui,activates,1,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0005119,activates_cui,activates,3,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0008059,activates_cui,activates,16,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0015576,activates_cui,activates,6,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0015726,activates_cui,activates,2,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0037400,activates_cui,activates,5,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0205547,activates_cui,activates,2,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0231397,activates_cui,activates,4,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C0554997,activates_cui,activates,2,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C1262477,activates_cui,activates,2,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C3536794,activates_cui,activates,4,casos_30_021,{}
+case:casos_30_021:213452f206,cui:C4019079,activates_cui,activates,2,casos_30_021,{}
+case:casos_30_022:806d308336,cui:C0008059,activates_cui,activates,7,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C0015576,activates_cui,activates,5,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C0015726,activates_cui,activates,2,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C0205547,activates_cui,activates,1,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C0231397,activates_cui,activates,11,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C2370884,activates_cui,activates,1,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C2945764,activates_cui,activates,1,casos_30_022,{}
+case:casos_30_022:806d308336,cui:C4305298,activates_cui,activates,1,casos_30_022,{}
+case:casos_30_023:d091254094,cui:C0004268,activates_cui,activates,2,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0008059,activates_cui,activates,18,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0015576,activates_cui,activates,7,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0032214,activates_cui,activates,1,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0036938,activates_cui,activates,1,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0037316,activates_cui,activates,4,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0185023,activates_cui,activates,9,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0205547,activates_cui,activates,8,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0231397,activates_cui,activates,4,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C0949760,activates_cui,activates,2,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C2370884,activates_cui,activates,1,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C2945764,activates_cui,activates,6,casos_30_023,{}
+case:casos_30_023:d091254094,cui:C4305298,activates_cui,activates,1,casos_30_023,{}
+case:casos_30_024:bfcd53767b,cui:C0004268,activates_cui,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0005119,activates_cui,activates,2,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0008059,activates_cui,activates,26,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0010399,activates_cui,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0015576,activates_cui,activates,6,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0032214,activates_cui,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0037400,activates_cui,activates,12,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0185023,activates_cui,activates,2,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0231397,activates_cui,activates,4,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C0312418,activates_cui,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C2370884,activates_cui,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,cui:C4019079,activates_cui,activates,3,casos_30_024,{}
+case:casos_30_025:933b9f8f8e,cui:C0008059,activates_cui,activates,10,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0010399,activates_cui,activates,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0015576,activates_cui,activates,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0015726,activates_cui,activates,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0032214,activates_cui,activates,7,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0036938,activates_cui,activates,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0037400,activates_cui,activates,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0205547,activates_cui,activates,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0231397,activates_cui,activates,2,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,cui:C0337782,activates_cui,activates,1,casos_30_025,{}
+case:casos_30_026:9bb3e96c03,cui:C0004268,activates_cui,activates,2,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0008059,activates_cui,activates,18,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0015576,activates_cui,activates,11,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0015726,activates_cui,activates,4,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0022371,activates_cui,activates,5,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0231397,activates_cui,activates,4,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,cui:C0554997,activates_cui,activates,1,casos_30_026,{}
+case:casos_30_027:85fb681d92,cui:C0008059,activates_cui,activates,16,casos_30_027,{}
+case:casos_30_027:85fb681d92,cui:C0015576,activates_cui,activates,4,casos_30_027,{}
+case:casos_30_027:85fb681d92,cui:C0015726,activates_cui,activates,11,casos_30_027,{}
+case:casos_30_027:85fb681d92,cui:C0032214,activates_cui,activates,10,casos_30_027,{}
+case:casos_30_027:85fb681d92,cui:C0231397,activates_cui,activates,3,casos_30_027,{}
+case:casos_30_028:bde9acf454,cui:C0005891,activates_cui,activates,8,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0008059,activates_cui,activates,20,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0015576,activates_cui,activates,6,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0016770,activates_cui,activates,2,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0032214,activates_cui,activates,10,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0037400,activates_cui,activates,1,casos_30_028,{}
+case:casos_30_028:bde9acf454,cui:C0312418,activates_cui,activates,1,casos_30_028,{}
+case:casos_30_029:131d91dbad,cui:C0005891,activates_cui,activates,4,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0008059,activates_cui,activates,13,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0015576,activates_cui,activates,8,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0015726,activates_cui,activates,1,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0032214,activates_cui,activates,3,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0037400,activates_cui,activates,1,casos_30_029,{}
+case:casos_30_029:131d91dbad,cui:C0312418,activates_cui,activates,2,casos_30_029,{}
+case:casos_30_030:136f1c18f0,cui:C0004268,activates_cui,activates,2,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C0005891,activates_cui,activates,7,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C0008059,activates_cui,activates,12,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C0015576,activates_cui,activates,5,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C0016770,activates_cui,activates,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C0185023,activates_cui,activates,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C2945764,activates_cui,activates,2,casos_30_030,{}
+case:casos_30_030:136f1c18f0,cui:C3164968,activates_cui,activates,1,casos_30_030,{}
+case:psicologos2_001:9b8caae2e8,cui:C0008059,activates_cui,activates,12,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,cui:C0015576,activates_cui,activates,5,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,cui:C0015726,activates_cui,activates,9,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,cui:C0032214,activates_cui,activates,2,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,cui:C0205547,activates_cui,activates,2,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,cui:C0233558,activates_cui,activates,1,psicologos2_001,{}
+case:psicologos2_002:88b16b0b7c,cui:C0008059,activates_cui,activates,18,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,cui:C0015576,activates_cui,activates,5,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,cui:C0015726,activates_cui,activates,8,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,cui:C0032214,activates_cui,activates,2,psicologos2_002,{}
+case:psicologos2_003:a76d95970b,cui:C0004268,activates_cui,activates,9,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C0008059,activates_cui,activates,12,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C0010399,activates_cui,activates,3,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C0015576,activates_cui,activates,2,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C0016770,activates_cui,activates,4,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C0233558,activates_cui,activates,4,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,cui:C3536794,activates_cui,activates,1,psicologos2_003,{}
+case:psicologos2_004:6bbadc8324,cui:C0001807,activates_cui,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0004268,activates_cui,activates,4,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0008059,activates_cui,activates,18,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0015576,activates_cui,activates,2,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0016770,activates_cui,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0032214,activates_cui,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0205547,activates_cui,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,cui:C0556368,activates_cui,activates,1,psicologos2_004,{}
+case:psicologos2_005:f27bc08745,cui:C0004268,activates_cui,activates,8,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,cui:C0008059,activates_cui,activates,12,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,cui:C0015576,activates_cui,activates,4,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,cui:C0016770,activates_cui,activates,2,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,cui:C0679005,activates_cui,activates,3,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,cui:C1321018,activates_cui,activates,1,psicologos2_005,{}
+case:psicologos2_006:bfd76b343e,cui:C0008059,activates_cui,activates,16,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0015576,activates_cui,activates,2,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0016770,activates_cui,activates,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0032214,activates_cui,activates,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0036938,activates_cui,activates,2,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0037316,activates_cui,activates,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0038435,activates_cui,activates,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C0270328,activates_cui,activates,4,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,cui:C2945606,activates_cui,activates,2,psicologos2_006,{}
+case:psicologos2_007:f1b64c8835,cui:C0008059,activates_cui,activates,10,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0015576,activates_cui,activates,4,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0015726,activates_cui,activates,2,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0028765,activates_cui,activates,2,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0205547,activates_cui,activates,1,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0231397,activates_cui,activates,6,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,cui:C0556368,activates_cui,activates,1,psicologos2_007,{}
+case:psicologos2_008:19258cd007,cui:C0004268,activates_cui,activates,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0008059,activates_cui,activates,11,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0015576,activates_cui,activates,5,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0026516,activates_cui,activates,5,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0037316,activates_cui,activates,3,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0037400,activates_cui,activates,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0204695,activates_cui,activates,2,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C0233558,activates_cui,activates,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C1262477,activates_cui,activates,2,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C1277340,activates_cui,activates,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,cui:C3536794,activates_cui,activates,1,psicologos2_008,{}
+case:psicologos2_009:f011750c9c,cui:C0008059,activates_cui,activates,15,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C0015576,activates_cui,activates,6,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C0032214,activates_cui,activates,10,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C0036938,activates_cui,activates,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C0037400,activates_cui,activates,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C0679005,activates_cui,activates,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,cui:C1262477,activates_cui,activates,1,psicologos2_009,{}
+case:psicologos2_010:a4092a295c,cui:C0004268,activates_cui,activates,3,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0008059,activates_cui,activates,10,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0015576,activates_cui,activates,8,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0015726,activates_cui,activates,2,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0016488,activates_cui,activates,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0037400,activates_cui,activates,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0205547,activates_cui,activates,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,cui:C0231397,activates_cui,activates,1,psicologos2_010,{}
+case:psicologos2_011:09e90495c4,cui:C0008059,activates_cui,activates,17,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0010399,activates_cui,activates,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0015576,activates_cui,activates,7,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0015726,activates_cui,activates,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0032214,activates_cui,activates,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0037316,activates_cui,activates,6,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0037400,activates_cui,activates,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C0205547,activates_cui,activates,9,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,cui:C4019079,activates_cui,activates,1,psicologos2_011,{}
+case:psicologos2_012:4f4e30e80a,cui:C0004268,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0008059,activates_cui,activates,15,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0015576,activates_cui,activates,4,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0032214,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0036938,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0205547,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0231397,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C0949760,activates_cui,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,cui:C1277340,activates_cui,activates,2,psicologos2_012,{}
+case:psicologos2_013:35ac48cef7,cui:C0004268,activates_cui,activates,3,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0008059,activates_cui,activates,16,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0015576,activates_cui,activates,9,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0036938,activates_cui,activates,3,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0037316,activates_cui,activates,2,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0038435,activates_cui,activates,1,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0232199,activates_cui,activates,2,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,cui:C0751901,activates_cui,activates,18,psicologos2_013,{}
+case:psicologos2_014:5474aeac4c,cui:C0008059,activates_cui,activates,16,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0010399,activates_cui,activates,3,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0015576,activates_cui,activates,9,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0015726,activates_cui,activates,6,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0037400,activates_cui,activates,3,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0205547,activates_cui,activates,4,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C0231397,activates_cui,activates,5,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,cui:C4305298,activates_cui,activates,9,psicologos2_014,{}
+case:psicologos2_015:fb0723f0fc,cui:C0008059,activates_cui,activates,14,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,cui:C0015576,activates_cui,activates,8,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,cui:C0015726,activates_cui,activates,15,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,cui:C0037316,activates_cui,activates,3,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,cui:C0231397,activates_cui,activates,2,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,cui:C0949760,activates_cui,activates,2,psicologos2_015,{}
+case:psicologos2_016:930151cb1f,cui:C0008059,activates_cui,activates,3,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0015576,activates_cui,activates,5,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0015726,activates_cui,activates,14,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0032214,activates_cui,activates,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0036938,activates_cui,activates,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0037400,activates_cui,activates,2,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0231397,activates_cui,activates,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,cui:C0679112,activates_cui,activates,1,psicologos2_016,{}
+case:psicologos2_017:835ad728c8,cui:C0008059,activates_cui,activates,8,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0015576,activates_cui,activates,11,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0015726,activates_cui,activates,4,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0036938,activates_cui,activates,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0205547,activates_cui,activates,2,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0231397,activates_cui,activates,10,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C0949760,activates_cui,activates,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C1262477,activates_cui,activates,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C1277340,activates_cui,activates,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,cui:C2945764,activates_cui,activates,3,psicologos2_017,{}
+case:psicologos2_018:491c0cb0d2,cui:C0004268,activates_cui,activates,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0008059,activates_cui,activates,18,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0015576,activates_cui,activates,10,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0015726,activates_cui,activates,2,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0032214,activates_cui,activates,3,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0036938,activates_cui,activates,7,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0037400,activates_cui,activates,2,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0204695,activates_cui,activates,3,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0205547,activates_cui,activates,9,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C0231397,activates_cui,activates,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C1262477,activates_cui,activates,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,cui:C2945606,activates_cui,activates,1,psicologos2_018,{}
+case:psicologos2_019:2071713e02,cui:C0002957,activates_cui,activates,2,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0004268,activates_cui,activates,14,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0008059,activates_cui,activates,22,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0015576,activates_cui,activates,9,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0022371,activates_cui,activates,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0032214,activates_cui,activates,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0036938,activates_cui,activates,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0037400,activates_cui,activates,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0185023,activates_cui,activates,2,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0204695,activates_cui,activates,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0205547,activates_cui,activates,2,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0233558,activates_cui,activates,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,cui:C0556368,activates_cui,activates,5,psicologos2_019,{}
+case:psicologos2_020:abddd739b8,cui:C0002957,activates_cui,activates,2,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0004268,activates_cui,activates,4,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0005891,activates_cui,activates,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0008059,activates_cui,activates,14,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0015576,activates_cui,activates,8,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0016770,activates_cui,activates,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0032214,activates_cui,activates,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0185023,activates_cui,activates,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,cui:C0556368,activates_cui,activates,13,psicologos2_020,{}
+case:psicologos_001:d77a31b374,cui:C0004268,activates_cui,activates,8,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0008059,activates_cui,activates,54,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0015576,activates_cui,activates,20,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0015726,activates_cui,activates,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0032214,activates_cui,activates,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0037316,activates_cui,activates,2,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0037400,activates_cui,activates,2,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0037438,activates_cui,activates,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0038435,activates_cui,activates,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0185023,activates_cui,activates,5,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0204695,activates_cui,activates,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0205547,activates_cui,activates,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0231397,activates_cui,activates,5,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0337782,activates_cui,activates,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0582766,activates_cui,activates,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0600015,activates_cui,activates,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0684274,activates_cui,activates,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C0949760,activates_cui,activates,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C3164968,activates_cui,activates,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C4019079,activates_cui,activates,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,cui:C4305298,activates_cui,activates,3,psicologos_001,{}
+case:psicologos_002:962cd80b1d,cui:C0005891,activates_cui,activates,3,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0008059,activates_cui,activates,5,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0015576,activates_cui,activates,7,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0015726,activates_cui,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0032214,activates_cui,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0085092,activates_cui,activates,2,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0185023,activates_cui,activates,9,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0205547,activates_cui,activates,2,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0337782,activates_cui,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0554997,activates_cui,activates,3,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0582766,activates_cui,activates,4,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C0949760,activates_cui,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,cui:C3164968,activates_cui,activates,1,psicologos_002,{}
+case:psicologos_003:0b9f339781,cui:C0008059,activates_cui,activates,11,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0015576,activates_cui,activates,7,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0037400,activates_cui,activates,6,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0085092,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0185023,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0231397,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0554997,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0582766,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0600015,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C0949760,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C1262477,activates_cui,activates,2,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C2370884,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C3536794,activates_cui,activates,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,cui:C4305298,activates_cui,activates,2,psicologos_003,{}
+case:psicologos_004:c23bf8b8e8,cui:C0005891,activates_cui,activates,3,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,cui:C0015576,activates_cui,activates,2,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,cui:C0015726,activates_cui,activates,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,cui:C0037400,activates_cui,activates,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,cui:C0185023,activates_cui,activates,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,cui:C0231397,activates_cui,activates,1,psicologos_004,{}
+case:psicologos_005:b040931865,cui:C0008059,activates_cui,activates,25,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0015576,activates_cui,activates,9,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0015726,activates_cui,activates,10,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0016770,activates_cui,activates,10,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0032214,activates_cui,activates,1,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0085092,activates_cui,activates,4,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0185023,activates_cui,activates,3,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0205547,activates_cui,activates,6,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0231397,activates_cui,activates,13,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0312418,activates_cui,activates,6,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0337782,activates_cui,activates,5,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0582766,activates_cui,activates,1,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0600015,activates_cui,activates,11,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0684274,activates_cui,activates,3,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C0949760,activates_cui,activates,4,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C2370884,activates_cui,activates,3,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C2945764,activates_cui,activates,1,psicologos_005,{}
+case:psicologos_005:b040931865,cui:C4305298,activates_cui,activates,2,psicologos_005,{}
+case:psicologos_006:8792c4a801,cui:C0002957,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0008059,activates_cui,activates,3,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0015576,activates_cui,activates,6,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0016770,activates_cui,activates,2,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0032214,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0037316,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0037400,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0038435,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0185023,activates_cui,activates,2,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0204695,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,cui:C0600015,activates_cui,activates,1,psicologos_006,{}
+case:psicologos_007:638e4d9202,cui:C0005891,activates_cui,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0008059,activates_cui,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0015576,activates_cui,activates,7,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0015726,activates_cui,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0205547,activates_cui,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0231397,activates_cui,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,cui:C0554997,activates_cui,activates,2,psicologos_007,{}
+case:psicologos_009:35b52af61a,cui:C0002957,activates_cui,activates,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0008059,activates_cui,activates,15,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0015576,activates_cui,activates,7,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0016770,activates_cui,activates,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0032214,activates_cui,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0037400,activates_cui,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0085092,activates_cui,activates,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0185023,activates_cui,activates,1,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0205547,activates_cui,activates,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0233558,activates_cui,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0312418,activates_cui,activates,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0556368,activates_cui,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0600015,activates_cui,activates,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C0949760,activates_cui,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C2370884,activates_cui,activates,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,cui:C4305298,activates_cui,activates,2,psicologos_009,{}
+case:psicologos_010:9fb8234b0a,cui:C0004268,activates_cui,activates,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0005891,activates_cui,activates,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0008059,activates_cui,activates,3,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0015576,activates_cui,activates,9,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0185023,activates_cui,activates,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0205547,activates_cui,activates,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C0554997,activates_cui,activates,2,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C2945764,activates_cui,activates,2,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,cui:C3164968,activates_cui,activates,1,psicologos_010,{}
+case:psicologos_011:eb9a9debe3,cui:C0004268,activates_cui,activates,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0005891,activates_cui,activates,24,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0008059,activates_cui,activates,8,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0015576,activates_cui,activates,32,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0015726,activates_cui,activates,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0032214,activates_cui,activates,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0037400,activates_cui,activates,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0185023,activates_cui,activates,11,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0205547,activates_cui,activates,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0231397,activates_cui,activates,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0474450,activates_cui,activates,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0554997,activates_cui,activates,18,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0582766,activates_cui,activates,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0600015,activates_cui,activates,4,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C0949760,activates_cui,activates,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C2370884,activates_cui,activates,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,cui:C3164968,activates_cui,activates,3,psicologos_011,{}
+case:psicologos_012:6b711178c5,cui:C0008059,activates_cui,activates,7,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0015576,activates_cui,activates,8,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0015726,activates_cui,activates,3,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0032214,activates_cui,activates,5,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0037438,activates_cui,activates,2,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0205547,activates_cui,activates,3,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0231397,activates_cui,activates,4,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0474450,activates_cui,activates,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0582766,activates_cui,activates,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C0949760,activates_cui,activates,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,cui:C4305298,activates_cui,activates,3,psicologos_012,{}
+case:casos_30_001:07dbdf591c,mie:recursos_simbolicos,activates_mie_category,activates,23,casos_30_001,{}
+case:casos_30_001:07dbdf591c,mie:regulacion_emocional,activates_mie_category,activates,16,casos_30_001,{}
+case:casos_30_001:07dbdf591c,mie:transiciones_y_rutinas,activates_mie_category,activates,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,mie:vinculo_y_apoyo,activates_mie_category,activates,31,casos_30_001,{}
+case:casos_30_002:bd891e405f,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,mie:recursos_simbolicos,activates_mie_category,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,mie:regulacion_emocional,activates_mie_category,activates,5,casos_30_002,{}
+case:casos_30_002:bd891e405f,mie:transiciones_y_rutinas,activates_mie_category,activates,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,mie:vinculo_y_apoyo,activates_mie_category,activates,25,casos_30_002,{}
+case:casos_30_003:6c3598f88a,mie:desarrollo_y_autonomia,activates_mie_category,activates,6,casos_30_003,{}
+case:casos_30_003:6c3598f88a,mie:recursos_simbolicos,activates_mie_category,activates,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,mie:regulacion_emocional,activates_mie_category,activates,8,casos_30_003,{}
+case:casos_30_003:6c3598f88a,mie:transiciones_y_rutinas,activates_mie_category,activates,3,casos_30_003,{}
+case:casos_30_003:6c3598f88a,mie:vinculo_y_apoyo,activates_mie_category,activates,40,casos_30_003,{}
+case:casos_30_004:03c1158c90,mie:desarrollo_y_autonomia,activates_mie_category,activates,5,casos_30_004,{}
+case:casos_30_004:03c1158c90,mie:recursos_simbolicos,activates_mie_category,activates,10,casos_30_004,{}
+case:casos_30_004:03c1158c90,mie:regulacion_emocional,activates_mie_category,activates,17,casos_30_004,{}
+case:casos_30_004:03c1158c90,mie:transiciones_y_rutinas,activates_mie_category,activates,4,casos_30_004,{}
+case:casos_30_004:03c1158c90,mie:vinculo_y_apoyo,activates_mie_category,activates,25,casos_30_004,{}
+case:casos_30_005:dd374e733f,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,casos_30_005,{}
+case:casos_30_005:dd374e733f,mie:recursos_simbolicos,activates_mie_category,activates,10,casos_30_005,{}
+case:casos_30_005:dd374e733f,mie:transiciones_y_rutinas,activates_mie_category,activates,3,casos_30_005,{}
+case:casos_30_005:dd374e733f,mie:vinculo_y_apoyo,activates_mie_category,activates,36,casos_30_005,{}
+case:casos_30_006:9f4d144701,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,casos_30_006,{}
+case:casos_30_006:9f4d144701,mie:recursos_simbolicos,activates_mie_category,activates,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,mie:regulacion_emocional,activates_mie_category,activates,5,casos_30_006,{}
+case:casos_30_006:9f4d144701,mie:transiciones_y_rutinas,activates_mie_category,activates,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,mie:vinculo_y_apoyo,activates_mie_category,activates,29,casos_30_006,{}
+case:casos_30_007:bee87b60f8,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,casos_30_007,{}
+case:casos_30_007:bee87b60f8,mie:recursos_simbolicos,activates_mie_category,activates,4,casos_30_007,{}
+case:casos_30_007:bee87b60f8,mie:regulacion_emocional,activates_mie_category,activates,1,casos_30_007,{}
+case:casos_30_007:bee87b60f8,mie:transiciones_y_rutinas,activates_mie_category,activates,5,casos_30_007,{}
+case:casos_30_007:bee87b60f8,mie:vinculo_y_apoyo,activates_mie_category,activates,25,casos_30_007,{}
+case:casos_30_009:4179a85f94,mie:regulacion_emocional,activates_mie_category,activates,7,casos_30_009,{}
+case:casos_30_009:4179a85f94,mie:transiciones_y_rutinas,activates_mie_category,activates,8,casos_30_009,{}
+case:casos_30_009:4179a85f94,mie:vinculo_y_apoyo,activates_mie_category,activates,35,casos_30_009,{}
+case:casos_30_010:d03f8b91e3,mie:recursos_simbolicos,activates_mie_category,activates,4,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,mie:regulacion_emocional,activates_mie_category,activates,11,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,mie:transiciones_y_rutinas,activates_mie_category,activates,8,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,mie:vinculo_y_apoyo,activates_mie_category,activates,25,casos_30_010,{}
+case:casos_30_011:b6283ff83f,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,mie:regulacion_emocional,activates_mie_category,activates,12,casos_30_011,{}
+case:casos_30_011:b6283ff83f,mie:transiciones_y_rutinas,activates_mie_category,activates,23,casos_30_011,{}
+case:casos_30_011:b6283ff83f,mie:vinculo_y_apoyo,activates_mie_category,activates,52,casos_30_011,{}
+case:casos_30_012:2f089e7f3a,mie:desarrollo_y_autonomia,activates_mie_category,activates,6,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,mie:regulacion_emocional,activates_mie_category,activates,13,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,mie:transiciones_y_rutinas,activates_mie_category,activates,5,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,mie:vinculo_y_apoyo,activates_mie_category,activates,31,casos_30_012,{}
+case:casos_30_013:047fc019c1,mie:desarrollo_y_autonomia,activates_mie_category,activates,7,casos_30_013,{}
+case:casos_30_013:047fc019c1,mie:recursos_simbolicos,activates_mie_category,activates,3,casos_30_013,{}
+case:casos_30_013:047fc019c1,mie:regulacion_emocional,activates_mie_category,activates,5,casos_30_013,{}
+case:casos_30_013:047fc019c1,mie:vinculo_y_apoyo,activates_mie_category,activates,35,casos_30_013,{}
+case:casos_30_014:a872f738c9,mie:desarrollo_y_autonomia,activates_mie_category,activates,4,casos_30_014,{}
+case:casos_30_014:a872f738c9,mie:regulacion_emocional,activates_mie_category,activates,29,casos_30_014,{}
+case:casos_30_014:a872f738c9,mie:transiciones_y_rutinas,activates_mie_category,activates,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,mie:vinculo_y_apoyo,activates_mie_category,activates,30,casos_30_014,{}
+case:casos_30_015:b0e4ec4c70,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,mie:regulacion_emocional,activates_mie_category,activates,8,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,mie:transiciones_y_rutinas,activates_mie_category,activates,14,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,mie:vinculo_y_apoyo,activates_mie_category,activates,24,casos_30_015,{}
+case:casos_30_016:5295e88e1a,mie:desarrollo_y_autonomia,activates_mie_category,activates,5,casos_30_016,{}
+case:casos_30_016:5295e88e1a,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_016,{}
+case:casos_30_016:5295e88e1a,mie:regulacion_emocional,activates_mie_category,activates,3,casos_30_016,{}
+case:casos_30_016:5295e88e1a,mie:vinculo_y_apoyo,activates_mie_category,activates,25,casos_30_016,{}
+case:casos_30_017:cf6d47ac83,mie:desarrollo_y_autonomia,activates_mie_category,activates,6,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,mie:recursos_simbolicos,activates_mie_category,activates,2,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,mie:regulacion_emocional,activates_mie_category,activates,4,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,mie:transiciones_y_rutinas,activates_mie_category,activates,2,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,mie:vinculo_y_apoyo,activates_mie_category,activates,32,casos_30_017,{}
+case:casos_30_018:84ec839954,mie:desarrollo_y_autonomia,activates_mie_category,activates,14,casos_30_018,{}
+case:casos_30_018:84ec839954,mie:regulacion_emocional,activates_mie_category,activates,3,casos_30_018,{}
+case:casos_30_018:84ec839954,mie:transiciones_y_rutinas,activates_mie_category,activates,7,casos_30_018,{}
+case:casos_30_018:84ec839954,mie:vinculo_y_apoyo,activates_mie_category,activates,31,casos_30_018,{}
+case:casos_30_019:a7d4e569bb,mie:desarrollo_y_autonomia,activates_mie_category,activates,10,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,mie:regulacion_emocional,activates_mie_category,activates,4,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,mie:vinculo_y_apoyo,activates_mie_category,activates,24,casos_30_019,{}
+case:casos_30_020:9b0950a075,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,mie:regulacion_emocional,activates_mie_category,activates,17,casos_30_020,{}
+case:casos_30_020:9b0950a075,mie:transiciones_y_rutinas,activates_mie_category,activates,5,casos_30_020,{}
+case:casos_30_020:9b0950a075,mie:vinculo_y_apoyo,activates_mie_category,activates,26,casos_30_020,{}
+case:casos_30_021:213452f206,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,casos_30_021,{}
+case:casos_30_021:213452f206,mie:regulacion_emocional,activates_mie_category,activates,10,casos_30_021,{}
+case:casos_30_021:213452f206,mie:transiciones_y_rutinas,activates_mie_category,activates,14,casos_30_021,{}
+case:casos_30_021:213452f206,mie:vinculo_y_apoyo,activates_mie_category,activates,22,casos_30_021,{}
+case:casos_30_022:806d308336,mie:regulacion_emocional,activates_mie_category,activates,14,casos_30_022,{}
+case:casos_30_022:806d308336,mie:transiciones_y_rutinas,activates_mie_category,activates,3,casos_30_022,{}
+case:casos_30_022:806d308336,mie:vinculo_y_apoyo,activates_mie_category,activates,12,casos_30_022,{}
+case:casos_30_023:d091254094,mie:desarrollo_y_autonomia,activates_mie_category,activates,4,casos_30_023,{}
+case:casos_30_023:d091254094,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_023,{}
+case:casos_30_023:d091254094,mie:regulacion_emocional,activates_mie_category,activates,6,casos_30_023,{}
+case:casos_30_023:d091254094,mie:transiciones_y_rutinas,activates_mie_category,activates,19,casos_30_023,{}
+case:casos_30_023:d091254094,mie:vinculo_y_apoyo,activates_mie_category,activates,34,casos_30_023,{}
+case:casos_30_024:bfcd53767b,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,mie:recursos_simbolicos,activates_mie_category,activates,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,mie:regulacion_emocional,activates_mie_category,activates,7,casos_30_024,{}
+case:casos_30_024:bfcd53767b,mie:transiciones_y_rutinas,activates_mie_category,activates,17,casos_30_024,{}
+case:casos_30_024:bfcd53767b,mie:vinculo_y_apoyo,activates_mie_category,activates,34,casos_30_024,{}
+case:casos_30_025:933b9f8f8e,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,mie:recursos_simbolicos,activates_mie_category,activates,7,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,mie:regulacion_emocional,activates_mie_category,activates,13,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,mie:transiciones_y_rutinas,activates_mie_category,activates,2,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,mie:vinculo_y_apoyo,activates_mie_category,activates,15,casos_30_025,{}
+case:casos_30_026:9bb3e96c03,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,mie:regulacion_emocional,activates_mie_category,activates,13,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,mie:vinculo_y_apoyo,activates_mie_category,activates,29,casos_30_026,{}
+case:casos_30_027:85fb681d92,mie:recursos_simbolicos,activates_mie_category,activates,10,casos_30_027,{}
+case:casos_30_027:85fb681d92,mie:regulacion_emocional,activates_mie_category,activates,14,casos_30_027,{}
+case:casos_30_027:85fb681d92,mie:vinculo_y_apoyo,activates_mie_category,activates,20,casos_30_027,{}
+case:casos_30_028:bde9acf454,mie:desarrollo_y_autonomia,activates_mie_category,activates,8,casos_30_028,{}
+case:casos_30_028:bde9acf454,mie:recursos_simbolicos,activates_mie_category,activates,10,casos_30_028,{}
+case:casos_30_028:bde9acf454,mie:regulacion_emocional,activates_mie_category,activates,3,casos_30_028,{}
+case:casos_30_028:bde9acf454,mie:transiciones_y_rutinas,activates_mie_category,activates,1,casos_30_028,{}
+case:casos_30_028:bde9acf454,mie:vinculo_y_apoyo,activates_mie_category,activates,26,casos_30_028,{}
+case:casos_30_029:131d91dbad,mie:desarrollo_y_autonomia,activates_mie_category,activates,4,casos_30_029,{}
+case:casos_30_029:131d91dbad,mie:recursos_simbolicos,activates_mie_category,activates,3,casos_30_029,{}
+case:casos_30_029:131d91dbad,mie:regulacion_emocional,activates_mie_category,activates,3,casos_30_029,{}
+case:casos_30_029:131d91dbad,mie:transiciones_y_rutinas,activates_mie_category,activates,1,casos_30_029,{}
+case:casos_30_029:131d91dbad,mie:vinculo_y_apoyo,activates_mie_category,activates,21,casos_30_029,{}
+case:casos_30_030:136f1c18f0,mie:desarrollo_y_autonomia,activates_mie_category,activates,10,casos_30_030,{}
+case:casos_30_030:136f1c18f0,mie:regulacion_emocional,activates_mie_category,activates,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,mie:transiciones_y_rutinas,activates_mie_category,activates,2,casos_30_030,{}
+case:casos_30_030:136f1c18f0,mie:vinculo_y_apoyo,activates_mie_category,activates,18,casos_30_030,{}
+case:psicologos2_001:9b8caae2e8,mie:recursos_simbolicos,activates_mie_category,activates,2,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,mie:regulacion_emocional,activates_mie_category,activates,10,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,mie:transiciones_y_rutinas,activates_mie_category,activates,2,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,mie:vinculo_y_apoyo,activates_mie_category,activates,17,psicologos2_001,{}
+case:psicologos2_002:88b16b0b7c,mie:recursos_simbolicos,activates_mie_category,activates,2,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,mie:regulacion_emocional,activates_mie_category,activates,8,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,mie:vinculo_y_apoyo,activates_mie_category,activates,23,psicologos2_002,{}
+case:psicologos2_003:a76d95970b,mie:desarrollo_y_autonomia,activates_mie_category,activates,9,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,mie:regulacion_emocional,activates_mie_category,activates,12,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,mie:vinculo_y_apoyo,activates_mie_category,activates,14,psicologos2_003,{}
+case:psicologos2_004:6bbadc8324,mie:desarrollo_y_autonomia,activates_mie_category,activates,4,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,mie:transiciones_y_rutinas,activates_mie_category,activates,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,mie:vinculo_y_apoyo,activates_mie_category,activates,21,psicologos2_004,{}
+case:psicologos2_005:f27bc08745,mie:desarrollo_y_autonomia,activates_mie_category,activates,12,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,mie:vinculo_y_apoyo,activates_mie_category,activates,16,psicologos2_005,{}
+case:psicologos2_006:bfd76b343e,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,mie:regulacion_emocional,activates_mie_category,activates,4,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,mie:transiciones_y_rutinas,activates_mie_category,activates,7,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,mie:vinculo_y_apoyo,activates_mie_category,activates,18,psicologos2_006,{}
+case:psicologos2_007:f1b64c8835,mie:regulacion_emocional,activates_mie_category,activates,10,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,mie:transiciones_y_rutinas,activates_mie_category,activates,1,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,mie:vinculo_y_apoyo,activates_mie_category,activates,15,psicologos2_007,{}
+case:psicologos2_008:19258cd007,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,psicologos2_008,{}
+case:psicologos2_008:19258cd007,mie:regulacion_emocional,activates_mie_category,activates,7,psicologos2_008,{}
+case:psicologos2_008:19258cd007,mie:transiciones_y_rutinas,activates_mie_category,activates,8,psicologos2_008,{}
+case:psicologos2_008:19258cd007,mie:vinculo_y_apoyo,activates_mie_category,activates,16,psicologos2_008,{}
+case:psicologos2_009:f011750c9c,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,mie:recursos_simbolicos,activates_mie_category,activates,10,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,mie:transiciones_y_rutinas,activates_mie_category,activates,3,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,mie:vinculo_y_apoyo,activates_mie_category,activates,21,psicologos2_009,{}
+case:psicologos2_010:a4092a295c,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,mie:regulacion_emocional,activates_mie_category,activates,3,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,mie:transiciones_y_rutinas,activates_mie_category,activates,3,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,mie:vinculo_y_apoyo,activates_mie_category,activates,18,psicologos2_010,{}
+case:psicologos2_011:09e90495c4,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,mie:transiciones_y_rutinas,activates_mie_category,activates,17,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,mie:vinculo_y_apoyo,activates_mie_category,activates,24,psicologos2_011,{}
+case:psicologos2_012:4f4e30e80a,mie:desarrollo_y_autonomia,activates_mie_category,activates,4,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,mie:transiciones_y_rutinas,activates_mie_category,activates,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,mie:vinculo_y_apoyo,activates_mie_category,activates,19,psicologos2_012,{}
+case:psicologos2_013:35ac48cef7,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,mie:regulacion_emocional,activates_mie_category,activates,4,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,mie:transiciones_y_rutinas,activates_mie_category,activates,22,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,mie:vinculo_y_apoyo,activates_mie_category,activates,25,psicologos2_013,{}
+case:psicologos2_014:5474aeac4c,mie:regulacion_emocional,activates_mie_category,activates,14,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,mie:transiciones_y_rutinas,activates_mie_category,activates,16,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,mie:vinculo_y_apoyo,activates_mie_category,activates,25,psicologos2_014,{}
+case:psicologos2_015:fb0723f0fc,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,mie:regulacion_emocional,activates_mie_category,activates,17,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,mie:transiciones_y_rutinas,activates_mie_category,activates,3,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,mie:vinculo_y_apoyo,activates_mie_category,activates,22,psicologos2_015,{}
+case:psicologos2_016:930151cb1f,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,mie:regulacion_emocional,activates_mie_category,activates,17,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,mie:transiciones_y_rutinas,activates_mie_category,activates,2,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,mie:vinculo_y_apoyo,activates_mie_category,activates,8,psicologos2_016,{}
+case:psicologos2_017:835ad728c8,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,mie:regulacion_emocional,activates_mie_category,activates,15,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,mie:transiciones_y_rutinas,activates_mie_category,activates,6,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,mie:vinculo_y_apoyo,activates_mie_category,activates,19,psicologos2_017,{}
+case:psicologos2_018:491c0cb0d2,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,mie:recursos_simbolicos,activates_mie_category,activates,3,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,mie:regulacion_emocional,activates_mie_category,activates,10,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,mie:transiciones_y_rutinas,activates_mie_category,activates,16,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,mie:vinculo_y_apoyo,activates_mie_category,activates,28,psicologos2_018,{}
+case:psicologos2_019:2071713e02,mie:desarrollo_y_autonomia,activates_mie_category,activates,14,psicologos2_019,{}
+case:psicologos2_019:2071713e02,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,mie:regulacion_emocional,activates_mie_category,activates,13,psicologos2_019,{}
+case:psicologos2_019:2071713e02,mie:transiciones_y_rutinas,activates_mie_category,activates,8,psicologos2_019,{}
+case:psicologos2_019:2071713e02,mie:vinculo_y_apoyo,activates_mie_category,activates,38,psicologos2_019,{}
+case:psicologos2_020:abddd739b8,mie:desarrollo_y_autonomia,activates_mie_category,activates,5,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,mie:regulacion_emocional,activates_mie_category,activates,3,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,mie:vinculo_y_apoyo,activates_mie_category,activates,36,psicologos2_020,{}
+case:psicologos_001:d77a31b374,mie:desarrollo_y_autonomia,activates_mie_category,activates,21,psicologos_001,{}
+case:psicologos_001:d77a31b374,mie:recursos_simbolicos,activates_mie_category,activates,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,mie:regulacion_emocional,activates_mie_category,activates,14,psicologos_001,{}
+case:psicologos_001:d77a31b374,mie:transiciones_y_rutinas,activates_mie_category,activates,18,psicologos_001,{}
+case:psicologos_001:d77a31b374,mie:vinculo_y_apoyo,activates_mie_category,activates,87,psicologos_001,{}
+case:psicologos_002:962cd80b1d,mie:desarrollo_y_autonomia,activates_mie_category,activates,9,psicologos_002,{}
+case:psicologos_002:962cd80b1d,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,mie:regulacion_emocional,activates_mie_category,activates,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,mie:transiciones_y_rutinas,activates_mie_category,activates,2,psicologos_002,{}
+case:psicologos_002:962cd80b1d,mie:vinculo_y_apoyo,activates_mie_category,activates,27,psicologos_002,{}
+case:psicologos_003:0b9f339781,mie:desarrollo_y_autonomia,activates_mie_category,activates,2,psicologos_003,{}
+case:psicologos_003:0b9f339781,mie:regulacion_emocional,activates_mie_category,activates,4,psicologos_003,{}
+case:psicologos_003:0b9f339781,mie:transiciones_y_rutinas,activates_mie_category,activates,10,psicologos_003,{}
+case:psicologos_003:0b9f339781,mie:vinculo_y_apoyo,activates_mie_category,activates,21,psicologos_003,{}
+case:psicologos_004:c23bf8b8e8,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,mie:transiciones_y_rutinas,activates_mie_category,activates,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,mie:vinculo_y_apoyo,activates_mie_category,activates,3,psicologos_004,{}
+case:psicologos_005:b040931865,mie:desarrollo_y_autonomia,activates_mie_category,activates,9,psicologos_005,{}
+case:psicologos_005:b040931865,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos_005,{}
+case:psicologos_005:b040931865,mie:regulacion_emocional,activates_mie_category,activates,56,psicologos_005,{}
+case:psicologos_005:b040931865,mie:transiciones_y_rutinas,activates_mie_category,activates,9,psicologos_005,{}
+case:psicologos_005:b040931865,mie:vinculo_y_apoyo,activates_mie_category,activates,42,psicologos_005,{}
+case:psicologos_006:8792c4a801,mie:recursos_simbolicos,activates_mie_category,activates,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,mie:regulacion_emocional,activates_mie_category,activates,5,psicologos_006,{}
+case:psicologos_006:8792c4a801,mie:transiciones_y_rutinas,activates_mie_category,activates,3,psicologos_006,{}
+case:psicologos_006:8792c4a801,mie:vinculo_y_apoyo,activates_mie_category,activates,11,psicologos_006,{}
+case:psicologos_007:638e4d9202,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,psicologos_007,{}
+case:psicologos_007:638e4d9202,mie:regulacion_emocional,activates_mie_category,activates,2,psicologos_007,{}
+case:psicologos_007:638e4d9202,mie:transiciones_y_rutinas,activates_mie_category,activates,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,mie:vinculo_y_apoyo,activates_mie_category,activates,8,psicologos_007,{}
+case:psicologos_009:35b52af61a,mie:desarrollo_y_autonomia,activates_mie_category,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,mie:recursos_simbolicos,activates_mie_category,activates,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,mie:regulacion_emocional,activates_mie_category,activates,17,psicologos_009,{}
+case:psicologos_009:35b52af61a,mie:transiciones_y_rutinas,activates_mie_category,activates,9,psicologos_009,{}
+case:psicologos_009:35b52af61a,mie:vinculo_y_apoyo,activates_mie_category,activates,28,psicologos_009,{}
+case:psicologos_010:9fb8234b0a,mie:desarrollo_y_autonomia,activates_mie_category,activates,5,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,mie:transiciones_y_rutinas,activates_mie_category,activates,3,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,mie:vinculo_y_apoyo,activates_mie_category,activates,13,psicologos_010,{}
+case:psicologos_011:eb9a9debe3,mie:desarrollo_y_autonomia,activates_mie_category,activates,49,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,mie:recursos_simbolicos,activates_mie_category,activates,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,mie:regulacion_emocional,activates_mie_category,activates,9,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,mie:transiciones_y_rutinas,activates_mie_category,activates,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,mie:vinculo_y_apoyo,activates_mie_category,activates,56,psicologos_011,{}
+case:psicologos_012:6b711178c5,mie:desarrollo_y_autonomia,activates_mie_category,activates,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,mie:recursos_simbolicos,activates_mie_category,activates,5,psicologos_012,{}
+case:psicologos_012:6b711178c5,mie:regulacion_emocional,activates_mie_category,activates,7,psicologos_012,{}
+case:psicologos_012:6b711178c5,mie:transiciones_y_rutinas,activates_mie_category,activates,6,psicologos_012,{}
+case:psicologos_012:6b711178c5,mie:vinculo_y_apoyo,activates_mie_category,activates,19,psicologos_012,{}
+case:casos_30_001:07dbdf591c,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_002:bd891e405f,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_003:6c3598f88a,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_004:03c1158c90,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_005:dd374e733f,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_006:9f4d144701,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_007:bee87b60f8,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_009:4179a85f94,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:casos_30_010:d03f8b91e3,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_011:b6283ff83f,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:casos_30_012:2f089e7f3a,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_013:047fc019c1,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:casos_30_014:a872f738c9,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:casos_30_015:b0e4ec4c70,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:casos_30_016:5295e88e1a,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:casos_30_017:cf6d47ac83,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_018:84ec839954,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_019:a7d4e569bb,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_020:9b0950a075,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_021:213452f206,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_022:806d308336,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:casos_30_023:d091254094,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:casos_30_024:bfcd53767b,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_025:933b9f8f8e,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_026:9bb3e96c03,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_027:85fb681d92,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_028:bde9acf454,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_029:131d91dbad,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:casos_30_030:136f1c18f0,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_001:9b8caae2e8,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_002:88b16b0b7c,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_003:a76d95970b,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_004:6bbadc8324,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_005:f27bc08745,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_006:bfd76b343e,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_007:f1b64c8835,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_008:19258cd007,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_009:f011750c9c,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:psicologos2_010:a4092a295c,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_011:09e90495c4,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:psicologos2_012:4f4e30e80a,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_013:35ac48cef7,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:psicologos2_014:5474aeac4c,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:psicologos2_015:fb0723f0fc,split:retencion,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:psicologos2_016:930151cb1f,split:validation,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/validation.jsonl,{}
+case:psicologos2_017:835ad728c8,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_018:491c0cb0d2,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_019:2071713e02,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos2_020:abddd739b8,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_001:d77a31b374,split:train,belongs_to_split,belongs_to,4,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_002:962cd80b1d,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_003:0b9f339781,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_004:c23bf8b8e8,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_005:b040931865,split:train,belongs_to_split,belongs_to,2,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_006:8792c4a801,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_007:638e4d9202,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_009:35b52af61a,split:retencion,belongs_to_split,belongs_to,2,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:psicologos_010:9fb8234b0a,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+case:psicologos_011:eb9a9debe3,split:retencion,belongs_to_split,belongs_to,2,05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl,{}
+case:psicologos_012:6b711178c5,split:train,belongs_to_split,belongs_to,1,05_dataset_jsonl_openai/08_corfo_final_finetune/train.jsonl,{}
+cui:C0001807,semantic_type:9a8f2735963b,has_semantic_type,has_type,1,C0001807,{}
+cui:C0002957,semantic_type:366ea55d25c1,has_semantic_type,has_type,7,C0002957,{}
+cui:C0004268,semantic_type:366ea55d25c1,has_semantic_type,has_type,32,C0004268,{}
+cui:C0005119,semantic_type:366ea55d25c1,has_semantic_type,has_type,2,C0005119,{}
+cui:C0005891,semantic_type:366ea55d25c1,has_semantic_type,has_type,23,C0005891,{}
+cui:C0008059,semantic_type:5a7cb7de2999,has_semantic_type,has_type,65,C0008059,{}
+cui:C0010399,semantic_type:9a8f2735963b,has_semantic_type,has_type,7,C0010399,{}
+cui:C0015576,semantic_type:fb575326faa2,has_semantic_type,has_type,66,C0015576,{}
+cui:C0015726,semantic_type:366ea55d25c1,has_semantic_type,has_type,35,C0015726,{}
+cui:C0016488,semantic_type:9a8f2735963b,has_semantic_type,has_type,1,C0016488,{}
+cui:C0016770,semantic_type:366ea55d25c1,has_semantic_type,has_type,16,C0016770,{}
+cui:C0022371,semantic_type:366ea55d25c1,has_semantic_type,has_type,2,C0022371,{}
+cui:C0026516,semantic_type:366ea55d25c1,has_semantic_type,has_type,1,C0026516,{}
+cui:C0028765,semantic_type:9a8f2735963b,has_semantic_type,has_type,1,C0028765,{}
+cui:C0032214,semantic_type:284d533cefc4,has_semantic_type,has_type,41,C0032214,{}
+cui:C0036938,semantic_type:366ea55d25c1,has_semantic_type,has_type,15,C0036938,{}
+cui:C0037316,semantic_type:Finding,has_semantic_type,has_type,8,C0037316,{}
+cui:C0037400,semantic_type:88ac63ce18bf,has_semantic_type,has_type,32,C0037400,{}
+cui:C0037438,semantic_type:88ac63ce18bf,has_semantic_type,has_type,3,C0037438,{}
+cui:C0038435,semantic_type:Finding,has_semantic_type,has_type,4,C0038435,{}
+cui:C0085092,semantic_type:88ac63ce18bf,has_semantic_type,has_type,4,C0085092,{}
+cui:C0185023,semantic_type:fe5eaaaed6b6,has_semantic_type,has_type,29,C0185023,{}
+cui:C0204695,semantic_type:896910ddf3e6,has_semantic_type,has_type,5,C0204695,{}
+cui:C0205547,semantic_type:ab4fb404e35b,has_semantic_type,has_type,29,C0205547,{}
+cui:C0231397,semantic_type:Finding,has_semantic_type,has_type,31,C0231397,{}
+cui:C0232199,semantic_type:af127b66301c,has_semantic_type,has_type,1,C0232199,{}
+cui:C0233558,semantic_type:a66253619493,has_semantic_type,has_type,5,C0233558,{}
+cui:C0270328,semantic_type:Finding,has_semantic_type,has_type,1,C0270328,{}
+cui:C0312418,semantic_type:366ea55d25c1,has_semantic_type,has_type,16,C0312418,{}
+cui:C0337782,semantic_type:Finding,has_semantic_type,has_type,7,C0337782,{}
+cui:C0474450,semantic_type:Finding,has_semantic_type,has_type,3,C0474450,{}
+cui:C0554997,semantic_type:Finding,has_semantic_type,has_type,12,C0554997,{}
+cui:C0556368,semantic_type:Finding,has_semantic_type,has_type,6,C0556368,{}
+cui:C0582766,semantic_type:Finding,has_semantic_type,has_type,8,C0582766,{}
+cui:C0600015,semantic_type:896910ddf3e6,has_semantic_type,has_type,9,C0600015,{}
+cui:C0679005,semantic_type:88ac63ce18bf,has_semantic_type,has_type,3,C0679005,{}
+cui:C0679112,semantic_type:366ea55d25c1,has_semantic_type,has_type,2,C0679112,{}
+cui:C0684274,semantic_type:9a8f2735963b,has_semantic_type,has_type,3,C0684274,{}
+cui:C0751901,semantic_type:af127b66301c,has_semantic_type,has_type,1,C0751901,{}
+cui:C0949760,semantic_type:60d1cb30548f,has_semantic_type,has_type,17,C0949760,{}
+cui:C1262477,semantic_type:Finding,has_semantic_type,has_type,8,C1262477,{}
+cui:C1277340,semantic_type:Finding,has_semantic_type,has_type,4,C1277340,{}
+cui:C1321018,semantic_type:Finding,has_semantic_type,has_type,1,C1321018,{}
+cui:C2370884,semantic_type:366ea55d25c1,has_semantic_type,has_type,10,C2370884,{}
+cui:C2945606,semantic_type:af127b66301c,has_semantic_type,has_type,2,C2945606,{}
+cui:C2945764,semantic_type:Behavior,has_semantic_type,has_type,13,C2945764,{}
+cui:C3164968,semantic_type:896910ddf3e6,has_semantic_type,has_type,6,C3164968,{}
+cui:C3536794,semantic_type:366ea55d25c1,has_semantic_type,has_type,8,C3536794,{}
+cui:C4019079,semantic_type:896910ddf3e6,has_semantic_type,has_type,9,C4019079,{}
+cui:C4305298,semantic_type:Finding,has_semantic_type,has_type,11,C4305298,{}
+term:036a3c00971f,cui:C0016770,maps_to_cui,maps_to,45,casos_30_001;casos_30_003;casos_30_006;casos_30_010;casos_30_012;casos_30_028;casos_30_030;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_020;psicologos_005;psicologos_006;psicologos_009,"{""query_term"": ""frustration""}"
+term:0b923fbbce86,cui:C0004268,maps_to_cui,maps_to,84,casos_30_002;casos_30_003;casos_30_004;casos_30_006;casos_30_007;casos_30_014;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_021;casos_30_023;casos_30_024;casos_30_026;casos_30_030;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_008;psicologos2_010;psicologos2_012;psicologos2_013;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_010;psicologos_011,"{""query_term"": ""attention""}"
+term:0f65a52e00ee,cui:C4305298,maps_to_cui,maps_to,32,casos_30_011;casos_30_020;casos_30_022;casos_30_023;psicologos2_014;psicologos_001;psicologos_003;psicologos_005;psicologos_009;psicologos_012,"{""query_term"": ""separation anxiety""}"
+term:2aaa35b12507,cui:C3164968,maps_to_cui,maps_to,8,casos_30_014;casos_30_030;psicologos_001;psicologos_002;psicologos_010;psicologos_011,"{""query_term"": ""emotional development""}"
+term:36a2baf40df6,cui:C0008059,maps_to_cui,maps_to,638,casos_30_001;casos_30_003;casos_30_005;casos_30_007;casos_30_009;casos_30_011;casos_30_012;casos_30_014;casos_30_016;casos_30_018;casos_30_021;casos_30_025;casos_30_027;casos_30_028;casos_30_030;psicologos2_001;psicologos2_002;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_007;psicologos2_009;psicologos2_011;psicologos2_012;psicologos2_013;psicologos2_014;psicologos2_016;psicologos2_018;psicologos2_020;psicologos_001;psicologos_003;psicologos_005;psicologos_009;psicologos_012,"{""query_term"": ""child""}"
+term:392a637dc8ac,cui:C0026516,maps_to_cui,maps_to,5,psicologos2_008,"{""query_term"": ""mood""}"
+term:415520c3cb3e,cui:C0679005,maps_to_cui,maps_to,6,casos_30_013;psicologos2_005;psicologos2_009,"{""query_term"": ""social skills""}"
+term:42ebb3d2f151,cui:C0008059,maps_to_cui,maps_to,326,casos_30_002;casos_30_004;casos_30_006;casos_30_010;casos_30_013;casos_30_015;casos_30_017;casos_30_019;casos_30_020;casos_30_022;casos_30_023;casos_30_024;casos_30_026;casos_30_029;psicologos2_008;psicologos2_010;psicologos2_015;psicologos2_017;psicologos2_019;psicologos_006;psicologos_007;psicologos_011,"{""query_term"": ""child""}"
+term:5c1700df885a,cui:C0600015,maps_to_cui,maps_to,23,casos_30_007;psicologos_001;psicologos_003;psicologos_005;psicologos_006;psicologos_009;psicologos_011,"{""query_term"": ""emotional support""}"
+term:7e1ff539d2e3,cui:C0204695,maps_to_cui,maps_to,8,psicologos2_008;psicologos2_018;psicologos2_019;psicologos_001;psicologos_006,"{""query_term"": ""feeding""}"
+term:81863f59d948,cui:C0037438,maps_to_cui,maps_to,8,casos_30_015;psicologos_001;psicologos_012,"{""query_term"": ""social support""}"
+term:8e8cc16090d7,cui:C0008059,maps_to_cui,maps_to,11,psicologos_002;psicologos_005;psicologos_010,"{""query_term"": ""child""}"
+term:920cb267f81b,cui:C1262477,maps_to_cui,maps_to,13,casos_30_007;casos_30_010;casos_30_021;psicologos2_008;psicologos2_009;psicologos2_017;psicologos2_018;psicologos_003,"{""query_term"": ""loss""}"
+term:991fb6c59dcf,cui:C0036938,maps_to_cui,maps_to,45,casos_30_002;casos_30_004;casos_30_009;casos_30_013;casos_30_015;casos_30_023;casos_30_025;psicologos2_006;psicologos2_009;psicologos2_012;psicologos2_013;psicologos2_016;psicologos2_017;psicologos2_018;psicologos2_019,"{""query_term"": ""shame""}"
+term:9c1f4e8af0ba,cui:C0185023,maps_to_cui,maps_to,83,casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_011;casos_30_013;casos_30_017;casos_30_019;casos_30_020;casos_30_023;casos_30_024;casos_30_030;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_003;psicologos_004;psicologos_005;psicologos_006;psicologos_009;psicologos_011,"{""query_term"": ""attachment""}"
+term:agresividad,cui:C0001807,maps_to_cui,maps_to,1,psicologos2_004,"{""query_term"": ""aggression""}"
+term:angustia,cui:C0231397,maps_to_cui,maps_to,6,casos_30_006;casos_30_009;casos_30_013;psicologos2_016;psicologos_003;psicologos_007,"{""query_term"": ""angustia""}"
+term:ansiedad,cui:C0231397,maps_to_cui,maps_to,103,casos_30_002;casos_30_004;casos_30_011;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_024;casos_30_025;casos_30_026;casos_30_027;psicologos2_007;psicologos2_010;psicologos2_012;psicologos2_014;psicologos2_015;psicologos2_017;psicologos2_018;psicologos_001;psicologos_004;psicologos_005;psicologos_011;psicologos_012,"{""query_term"": ""ansiedad""}"
+term:apego,cui:C0582766,maps_to_cui,maps_to,14,casos_30_011;psicologos_001;psicologos_002;psicologos_003;psicologos_005;psicologos_011;psicologos_012,"{""query_term"": ""apego""}"
+term:b05f8bb9b144,cui:C0037316,maps_to_cui,maps_to,22,casos_30_023;psicologos2_006;psicologos2_008;psicologos2_011;psicologos2_013;psicologos2_015;psicologos_001;psicologos_006,"{""query_term"": ""sleep""}"
+term:baed9fb2b002,cui:C1277340,maps_to_cui,maps_to,5,casos_30_015;psicologos2_008;psicologos2_012;psicologos2_017,"{""query_term"": ""school performance""}"
+term:c0a6a9ac69c8,cui:C4019079,maps_to_cui,maps_to,23,casos_30_001;casos_30_009;casos_30_010;casos_30_011;casos_30_015;casos_30_021;casos_30_024;psicologos2_011;psicologos_001,"{""query_term"": ""transition""}"
+term:c139a9ce958a,cui:C2370884,maps_to_cui,maps_to,14,casos_30_014;casos_30_016;casos_30_020;casos_30_022;casos_30_023;casos_30_024;psicologos_003;psicologos_005;psicologos_009;psicologos_011,"{""query_term"": ""emotional regulation""}"
+term:cambio,cui:C0037400,maps_to_cui,maps_to,77,casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_009;casos_30_010;casos_30_011;casos_30_015;casos_30_017;casos_30_018;casos_30_021;casos_30_024;casos_30_025;casos_30_028;casos_30_029;psicologos2_008;psicologos2_009;psicologos2_010;psicologos2_011;psicologos2_014;psicologos2_016;psicologos2_018;psicologos2_019;psicologos_001;psicologos_003;psicologos_004;psicologos_006;psicologos_009;psicologos_011,"{""query_term"": ""cambio""}"
+term:ccf1340ea443,cui:C0679112,maps_to_cui,maps_to,2,casos_30_004;psicologos2_016,"{""query_term"": ""embarrassment""}"
+term:celos,cui:C0022371,maps_to_cui,maps_to,10,casos_30_026;psicologos2_019,"{""query_term"": ""jealousy""}"
+term:crianza,cui:C0085092,maps_to_cui,maps_to,9,psicologos_002;psicologos_003;psicologos_005;psicologos_009,"{""query_term"": ""parenting""}"
+term:d208c2373e7c,cui:C0016488,maps_to_cui,maps_to,1,psicologos2_010,"{""query_term"": ""food selectivity""}"
+term:d89558403765,cui:C0684274,maps_to_cui,maps_to,8,casos_30_009;psicologos_001;psicologos_005,"{""query_term"": ""self regulation""}"
+term:db8d23f40b4a,cui:C0949760,maps_to_cui,maps_to,30,casos_30_012;casos_30_017;casos_30_018;casos_30_019;casos_30_023;psicologos2_012;psicologos2_015;psicologos2_017;psicologos_001;psicologos_002;psicologos_003;psicologos_005;psicologos_009;psicologos_011;psicologos_012,"{""query_term"": ""autonomy""}"
+term:duelo,cui:C0005119,maps_to_cui,maps_to,5,casos_30_021;casos_30_024,"{""query_term"": ""bereavement""}"
+term:e6fc29906fad,cui:C0038435,maps_to_cui,maps_to,4,psicologos2_006;psicologos2_013;psicologos_001;psicologos_006,"{""query_term"": ""stress""}"
+term:encopresis,cui:C2945606,maps_to_cui,maps_to,3,psicologos2_006;psicologos2_018,"{""query_term"": ""encopresis""}"
+term:enuresis,cui:C0270328,maps_to_cui,maps_to,4,psicologos2_006,"{""query_term"": ""enuresis""}"
+term:familia,cui:C0015576,maps_to_cui,maps_to,431,casos_30_001;casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_009;casos_30_010;casos_30_011;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_024;casos_30_025;casos_30_026;casos_30_027;casos_30_028;casos_30_029;casos_30_030;psicologos2_001;psicologos2_002;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_007;psicologos2_008;psicologos2_009;psicologos2_010;psicologos2_011;psicologos2_012;psicologos2_013;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_003;psicologos_004;psicologos_005;psicologos_006;psicologos_007;psicologos_009;psicologos_010;psicologos_011;psicologos_012,"{""query_term"": ""familia""}"
+term:hiperactividad,cui:C1321018,maps_to_cui,maps_to,1,psicologos2_005,"{""query_term"": ""hyperactivity""}"
+term:identidad,cui:C0005891,maps_to_cui,maps_to,93,casos_30_003;casos_30_004;casos_30_005;casos_30_007;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_028;casos_30_029;casos_30_030;psicologos2_020;psicologos_002;psicologos_004;psicologos_007;psicologos_010;psicologos_011,"{""query_term"": ""identidad""}"
+term:independencia,cui:C0337782,maps_to_cui,maps_to,15,casos_30_011;casos_30_012;casos_30_025;psicologos_001;psicologos_002;psicologos_005,"{""query_term"": ""independencia""}"
+term:infancia,cui:C0474450,maps_to_cui,maps_to,5,casos_30_009;psicologos_011;psicologos_012,"{""query_term"": ""childhood""}"
+term:juego,cui:C0032214,maps_to_cui,maps_to,140,casos_30_001;casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_010;casos_30_011;casos_30_013;casos_30_015;casos_30_016;casos_30_017;casos_30_019;casos_30_023;casos_30_024;casos_30_025;casos_30_027;casos_30_028;casos_30_029;psicologos2_001;psicologos2_002;psicologos2_004;psicologos2_006;psicologos2_009;psicologos2_011;psicologos2_012;psicologos2_016;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_005;psicologos_006;psicologos_009;psicologos_011;psicologos_012,"{""query_term"": ""play""}"
+term:llanto,cui:C0010399,maps_to_cui,maps_to,13,casos_30_009;casos_30_011;casos_30_024;casos_30_025;psicologos2_003;psicologos2_011;psicologos2_014,"{""query_term"": ""crying""}"
+term:miedo,cui:C0015726,maps_to_cui,maps_to,167,casos_30_001;casos_30_002;casos_30_006;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_020;casos_30_021;casos_30_022;casos_30_025;casos_30_026;casos_30_027;casos_30_029;psicologos2_001;psicologos2_002;psicologos2_007;psicologos2_010;psicologos2_011;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos_001;psicologos_002;psicologos_004;psicologos_005;psicologos_007;psicologos_011;psicologos_012,"{""query_term"": ""fear""}"
+term:normas,cui:C0556368,maps_to_cui,maps_to,23,psicologos2_004;psicologos2_007;psicologos2_019;psicologos2_020;psicologos_009,"{""query_term"": ""rules""}"
+term:obsesiones,cui:C0028765,maps_to_cui,maps_to,2,psicologos2_007,"{""query_term"": ""obsession""}"
+term:pertenencia,cui:C0554997,maps_to_cui,maps_to,37,casos_30_013;casos_30_015;casos_30_017;casos_30_018;casos_30_021;casos_30_026;psicologos_002;psicologos_003;psicologos_007;psicologos_010;psicologos_011,"{""query_term"": ""pertenencia""}"
+term:rabia,cui:C0002957,maps_to_cui,maps_to,11,casos_30_001;casos_30_003;psicologos2_019;psicologos2_020;psicologos_006;psicologos_009,"{""query_term"": ""anger""}"
+term:rabietas,cui:C0233558,maps_to_cui,maps_to,14,psicologos2_001;psicologos2_003;psicologos2_008;psicologos2_019;psicologos_009,"{""query_term"": ""temper tantrum""}"
+term:ritual,cui:C2945764,maps_to_cui,maps_to,50,casos_30_009;casos_30_011;casos_30_012;casos_30_015;casos_30_017;casos_30_018;casos_30_020;casos_30_022;casos_30_023;casos_30_030;psicologos2_017;psicologos_005;psicologos_010,"{""query_term"": ""ritual""}"
+term:rutina,cui:C0205547,maps_to_cui,maps_to,73,casos_30_011;casos_30_014;casos_30_015;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_025;psicologos2_001;psicologos2_004;psicologos2_007;psicologos2_010;psicologos2_011;psicologos2_012;psicologos2_014;psicologos2_017;psicologos2_018;psicologos2_019;psicologos_001;psicologos_002;psicologos_005;psicologos_007;psicologos_009;psicologos_010;psicologos_011;psicologos_012,"{""query_term"": ""rutina""}"
+term:sensibilidad,cui:C0312418,maps_to_cui,maps_to,31,casos_30_003;casos_30_009;casos_30_010;casos_30_012;casos_30_013;casos_30_014;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_024;casos_30_028;casos_30_029;psicologos_005;psicologos_009,"{""query_term"": ""sensibilidad""}"
+term:tic,cui:C0751901,maps_to_cui,maps_to,18,psicologos2_013,"{""query_term"": ""tic""}"
+term:tics,cui:C0232199,maps_to_cui,maps_to,2,psicologos2_013,"{""query_term"": ""tic disorder""}"
+term:tristeza,cui:C3536794,maps_to_cui,maps_to,22,casos_30_001;casos_30_003;casos_30_010;casos_30_015;casos_30_021;psicologos2_003;psicologos2_008;psicologos_003,"{""query_term"": ""sadness""}"
+term:vinculo,cui:C0185023,maps_to_cui,maps_to,2,psicologos_001;psicologos_010,"{""query_term"": ""attachment""}"
+case:casos_30_001:07dbdf591c,term:036a3c00971f,mentions_term,mentions,13,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:36a2baf40df6,mentions_term,mentions,27,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:c0a6a9ac69c8,mentions_term,mentions,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:familia,mentions_term,mentions,4,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:juego,mentions_term,mentions,23,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:miedo,mentions_term,mentions,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:rabia,mentions_term,mentions,1,casos_30_001,{}
+case:casos_30_001:07dbdf591c,term:tristeza,mentions_term,mentions,1,casos_30_001,{}
+case:casos_30_002:bd891e405f,term:0b923fbbce86,mentions_term,mentions,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:42ebb3d2f151,mentions_term,mentions,17,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:991fb6c59dcf,mentions_term,mentions,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:9c1f4e8af0ba,mentions_term,mentions,1,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:ansiedad,mentions_term,mentions,1,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:cambio,mentions_term,mentions,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:familia,mentions_term,mentions,7,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:juego,mentions_term,mentions,2,casos_30_002,{}
+case:casos_30_002:bd891e405f,term:miedo,mentions_term,mentions,2,casos_30_002,{}
+case:casos_30_003:6c3598f88a,term:036a3c00971f,mentions_term,mentions,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:0b923fbbce86,mentions_term,mentions,1,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:36a2baf40df6,mentions_term,mentions,24,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:9c1f4e8af0ba,mentions_term,mentions,6,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:cambio,mentions_term,mentions,3,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:familia,mentions_term,mentions,10,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:identidad,mentions_term,mentions,5,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:juego,mentions_term,mentions,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:rabia,mentions_term,mentions,1,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:sensibilidad,mentions_term,mentions,2,casos_30_003,{}
+case:casos_30_003:6c3598f88a,term:tristeza,mentions_term,mentions,3,casos_30_003,{}
+case:casos_30_004:03c1158c90,term:0b923fbbce86,mentions_term,mentions,2,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:42ebb3d2f151,mentions_term,mentions,18,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:991fb6c59dcf,mentions_term,mentions,13,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:9c1f4e8af0ba,mentions_term,mentions,1,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:ansiedad,mentions_term,mentions,3,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:cambio,mentions_term,mentions,4,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:ccf1340ea443,mentions_term,mentions,1,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:familia,mentions_term,mentions,6,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:identidad,mentions_term,mentions,3,casos_30_004,{}
+case:casos_30_004:03c1158c90,term:juego,mentions_term,mentions,10,casos_30_004,{}
+case:casos_30_005:dd374e733f,term:36a2baf40df6,mentions_term,mentions,28,casos_30_005,{}
+case:casos_30_005:dd374e733f,term:9c1f4e8af0ba,mentions_term,mentions,3,casos_30_005,{}
+case:casos_30_005:dd374e733f,term:cambio,mentions_term,mentions,3,casos_30_005,{}
+case:casos_30_005:dd374e733f,term:familia,mentions_term,mentions,5,casos_30_005,{}
+case:casos_30_005:dd374e733f,term:identidad,mentions_term,mentions,2,casos_30_005,{}
+case:casos_30_005:dd374e733f,term:juego,mentions_term,mentions,10,casos_30_005,{}
+case:casos_30_006:9f4d144701,term:036a3c00971f,mentions_term,mentions,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:0b923fbbce86,mentions_term,mentions,2,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:42ebb3d2f151,mentions_term,mentions,20,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:9c1f4e8af0ba,mentions_term,mentions,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:angustia,mentions_term,mentions,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:cambio,mentions_term,mentions,1,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:familia,mentions_term,mentions,6,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:juego,mentions_term,mentions,3,casos_30_006,{}
+case:casos_30_006:9f4d144701,term:miedo,mentions_term,mentions,3,casos_30_006,{}
+case:casos_30_007:bee87b60f8,term:0b923fbbce86,mentions_term,mentions,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:36a2baf40df6,mentions_term,mentions,18,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:5c1700df885a,mentions_term,mentions,1,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:920cb267f81b,mentions_term,mentions,3,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:9c1f4e8af0ba,mentions_term,mentions,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:cambio,mentions_term,mentions,2,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:familia,mentions_term,mentions,5,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:identidad,mentions_term,mentions,1,casos_30_007,{}
+case:casos_30_007:bee87b60f8,term:juego,mentions_term,mentions,4,casos_30_007,{}
+case:casos_30_009:4179a85f94,term:36a2baf40df6,mentions_term,mentions,30,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:991fb6c59dcf,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:angustia,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:c0a6a9ac69c8,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:cambio,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:d89558403765,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:familia,mentions_term,mentions,4,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:infancia,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:llanto,mentions_term,mentions,3,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:ritual,mentions_term,mentions,6,casos_30_009,{}
+case:casos_30_009:4179a85f94,term:sensibilidad,mentions_term,mentions,1,casos_30_009,{}
+case:casos_30_010:d03f8b91e3,term:036a3c00971f,mentions_term,mentions,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:42ebb3d2f151,mentions_term,mentions,20,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:920cb267f81b,mentions_term,mentions,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:c0a6a9ac69c8,mentions_term,mentions,2,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:cambio,mentions_term,mentions,5,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:familia,mentions_term,mentions,5,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:juego,mentions_term,mentions,4,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:sensibilidad,mentions_term,mentions,1,casos_30_010,{}
+case:casos_30_010:d03f8b91e3,term:tristeza,mentions_term,mentions,9,casos_30_010,{}
+case:casos_30_011:b6283ff83f,term:0f65a52e00ee,mentions_term,mentions,6,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:36a2baf40df6,mentions_term,mentions,35,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:9c1f4e8af0ba,mentions_term,mentions,6,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:ansiedad,mentions_term,mentions,11,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:apego,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:c0a6a9ac69c8,mentions_term,mentions,2,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:cambio,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:familia,mentions_term,mentions,10,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:independencia,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:juego,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:llanto,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:ritual,mentions_term,mentions,13,casos_30_011,{}
+case:casos_30_011:b6283ff83f,term:rutina,mentions_term,mentions,1,casos_30_011,{}
+case:casos_30_012:2f089e7f3a,term:036a3c00971f,mentions_term,mentions,2,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:36a2baf40df6,mentions_term,mentions,23,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:db8d23f40b4a,mentions_term,mentions,1,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:familia,mentions_term,mentions,8,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:identidad,mentions_term,mentions,4,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:independencia,mentions_term,mentions,1,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:miedo,mentions_term,mentions,10,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:ritual,mentions_term,mentions,5,casos_30_012,{}
+case:casos_30_012:2f089e7f3a,term:sensibilidad,mentions_term,mentions,1,casos_30_012,{}
+case:casos_30_013:047fc019c1,term:415520c3cb3e,mentions_term,mentions,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:42ebb3d2f151,mentions_term,mentions,23,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:991fb6c59dcf,mentions_term,mentions,2,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:9c1f4e8af0ba,mentions_term,mentions,4,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:angustia,mentions_term,mentions,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:familia,mentions_term,mentions,8,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:identidad,mentions_term,mentions,5,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:juego,mentions_term,mentions,3,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:miedo,mentions_term,mentions,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:pertenencia,mentions_term,mentions,1,casos_30_013,{}
+case:casos_30_013:047fc019c1,term:sensibilidad,mentions_term,mentions,1,casos_30_013,{}
+case:casos_30_014:a872f738c9,term:0b923fbbce86,mentions_term,mentions,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:2aaa35b12507,mentions_term,mentions,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:36a2baf40df6,mentions_term,mentions,19,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:c139a9ce958a,mentions_term,mentions,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:familia,mentions_term,mentions,11,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:identidad,mentions_term,mentions,2,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:miedo,mentions_term,mentions,27,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:rutina,mentions_term,mentions,1,casos_30_014,{}
+case:casos_30_014:a872f738c9,term:sensibilidad,mentions_term,mentions,1,casos_30_014,{}
+case:casos_30_015:b0e4ec4c70,term:42ebb3d2f151,mentions_term,mentions,14,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:81863f59d948,mentions_term,mentions,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:991fb6c59dcf,mentions_term,mentions,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:baed9fb2b002,mentions_term,mentions,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:c0a6a9ac69c8,mentions_term,mentions,7,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:cambio,mentions_term,mentions,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:familia,mentions_term,mentions,8,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:identidad,mentions_term,mentions,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:juego,mentions_term,mentions,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:miedo,mentions_term,mentions,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:pertenencia,mentions_term,mentions,1,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:ritual,mentions_term,mentions,3,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:rutina,mentions_term,mentions,2,casos_30_015,{}
+case:casos_30_015:b0e4ec4c70,term:tristeza,mentions_term,mentions,2,casos_30_015,{}
+case:casos_30_016:5295e88e1a,term:0b923fbbce86,mentions_term,mentions,2,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:36a2baf40df6,mentions_term,mentions,17,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:c139a9ce958a,mentions_term,mentions,1,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:familia,mentions_term,mentions,8,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:identidad,mentions_term,mentions,3,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:juego,mentions_term,mentions,1,casos_30_016,{}
+case:casos_30_016:5295e88e1a,term:miedo,mentions_term,mentions,2,casos_30_016,{}
+case:casos_30_017:cf6d47ac83,term:0b923fbbce86,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:42ebb3d2f151,mentions_term,mentions,19,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:9c1f4e8af0ba,mentions_term,mentions,8,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:cambio,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:db8d23f40b4a,mentions_term,mentions,3,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:familia,mentions_term,mentions,5,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:identidad,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:juego,mentions_term,mentions,2,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:miedo,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:pertenencia,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:ritual,mentions_term,mentions,1,casos_30_017,{}
+case:casos_30_017:cf6d47ac83,term:sensibilidad,mentions_term,mentions,3,casos_30_017,{}
+case:casos_30_018:84ec839954,term:0b923fbbce86,mentions_term,mentions,1,casos_30_018,{}
+case:casos_30_018:84ec839954,term:36a2baf40df6,mentions_term,mentions,22,casos_30_018,{}
+case:casos_30_018:84ec839954,term:cambio,mentions_term,mentions,1,casos_30_018,{}
+case:casos_30_018:84ec839954,term:db8d23f40b4a,mentions_term,mentions,2,casos_30_018,{}
+case:casos_30_018:84ec839954,term:familia,mentions_term,mentions,9,casos_30_018,{}
+case:casos_30_018:84ec839954,term:identidad,mentions_term,mentions,6,casos_30_018,{}
+case:casos_30_018:84ec839954,term:pertenencia,mentions_term,mentions,5,casos_30_018,{}
+case:casos_30_018:84ec839954,term:ritual,mentions_term,mentions,6,casos_30_018,{}
+case:casos_30_018:84ec839954,term:sensibilidad,mentions_term,mentions,3,casos_30_018,{}
+case:casos_30_019:a7d4e569bb,term:0b923fbbce86,mentions_term,mentions,2,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:42ebb3d2f151,mentions_term,mentions,18,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:9c1f4e8af0ba,mentions_term,mentions,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:db8d23f40b4a,mentions_term,mentions,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:familia,mentions_term,mentions,5,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:identidad,mentions_term,mentions,7,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:juego,mentions_term,mentions,1,casos_30_019,{}
+case:casos_30_019:a7d4e569bb,term:sensibilidad,mentions_term,mentions,4,casos_30_019,{}
+case:casos_30_020:9b0950a075,term:0f65a52e00ee,mentions_term,mentions,3,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:42ebb3d2f151,mentions_term,mentions,18,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:9c1f4e8af0ba,mentions_term,mentions,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:ansiedad,mentions_term,mentions,6,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:c139a9ce958a,mentions_term,mentions,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:familia,mentions_term,mentions,7,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:identidad,mentions_term,mentions,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:miedo,mentions_term,mentions,8,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:ritual,mentions_term,mentions,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:rutina,mentions_term,mentions,1,casos_30_020,{}
+case:casos_30_020:9b0950a075,term:sensibilidad,mentions_term,mentions,2,casos_30_020,{}
+case:casos_30_021:213452f206,term:0b923fbbce86,mentions_term,mentions,1,casos_30_021,{}
+case:casos_30_021:213452f206,term:36a2baf40df6,mentions_term,mentions,16,casos_30_021,{}
+case:casos_30_021:213452f206,term:920cb267f81b,mentions_term,mentions,2,casos_30_021,{}
+case:casos_30_021:213452f206,term:ansiedad,mentions_term,mentions,4,casos_30_021,{}
+case:casos_30_021:213452f206,term:c0a6a9ac69c8,mentions_term,mentions,2,casos_30_021,{}
+case:casos_30_021:213452f206,term:cambio,mentions_term,mentions,5,casos_30_021,{}
+case:casos_30_021:213452f206,term:duelo,mentions_term,mentions,3,casos_30_021,{}
+case:casos_30_021:213452f206,term:familia,mentions_term,mentions,6,casos_30_021,{}
+case:casos_30_021:213452f206,term:miedo,mentions_term,mentions,2,casos_30_021,{}
+case:casos_30_021:213452f206,term:pertenencia,mentions_term,mentions,2,casos_30_021,{}
+case:casos_30_021:213452f206,term:rutina,mentions_term,mentions,2,casos_30_021,{}
+case:casos_30_021:213452f206,term:tristeza,mentions_term,mentions,4,casos_30_021,{}
+case:casos_30_022:806d308336,term:0f65a52e00ee,mentions_term,mentions,1,casos_30_022,{}
+case:casos_30_022:806d308336,term:42ebb3d2f151,mentions_term,mentions,7,casos_30_022,{}
+case:casos_30_022:806d308336,term:ansiedad,mentions_term,mentions,11,casos_30_022,{}
+case:casos_30_022:806d308336,term:c139a9ce958a,mentions_term,mentions,1,casos_30_022,{}
+case:casos_30_022:806d308336,term:familia,mentions_term,mentions,5,casos_30_022,{}
+case:casos_30_022:806d308336,term:miedo,mentions_term,mentions,2,casos_30_022,{}
+case:casos_30_022:806d308336,term:ritual,mentions_term,mentions,1,casos_30_022,{}
+case:casos_30_022:806d308336,term:rutina,mentions_term,mentions,1,casos_30_022,{}
+case:casos_30_023:d091254094,term:0b923fbbce86,mentions_term,mentions,2,casos_30_023,{}
+case:casos_30_023:d091254094,term:0f65a52e00ee,mentions_term,mentions,1,casos_30_023,{}
+case:casos_30_023:d091254094,term:42ebb3d2f151,mentions_term,mentions,18,casos_30_023,{}
+case:casos_30_023:d091254094,term:991fb6c59dcf,mentions_term,mentions,1,casos_30_023,{}
+case:casos_30_023:d091254094,term:9c1f4e8af0ba,mentions_term,mentions,9,casos_30_023,{}
+case:casos_30_023:d091254094,term:ansiedad,mentions_term,mentions,4,casos_30_023,{}
+case:casos_30_023:d091254094,term:b05f8bb9b144,mentions_term,mentions,4,casos_30_023,{}
+case:casos_30_023:d091254094,term:c139a9ce958a,mentions_term,mentions,1,casos_30_023,{}
+case:casos_30_023:d091254094,term:db8d23f40b4a,mentions_term,mentions,2,casos_30_023,{}
+case:casos_30_023:d091254094,term:familia,mentions_term,mentions,7,casos_30_023,{}
+case:casos_30_023:d091254094,term:juego,mentions_term,mentions,1,casos_30_023,{}
+case:casos_30_023:d091254094,term:ritual,mentions_term,mentions,6,casos_30_023,{}
+case:casos_30_023:d091254094,term:rutina,mentions_term,mentions,8,casos_30_023,{}
+case:casos_30_024:bfcd53767b,term:0b923fbbce86,mentions_term,mentions,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:42ebb3d2f151,mentions_term,mentions,26,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:9c1f4e8af0ba,mentions_term,mentions,2,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:ansiedad,mentions_term,mentions,4,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:c0a6a9ac69c8,mentions_term,mentions,3,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:c139a9ce958a,mentions_term,mentions,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:cambio,mentions_term,mentions,12,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:duelo,mentions_term,mentions,2,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:familia,mentions_term,mentions,6,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:juego,mentions_term,mentions,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:llanto,mentions_term,mentions,1,casos_30_024,{}
+case:casos_30_024:bfcd53767b,term:sensibilidad,mentions_term,mentions,1,casos_30_024,{}
+case:casos_30_025:933b9f8f8e,term:36a2baf40df6,mentions_term,mentions,10,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:991fb6c59dcf,mentions_term,mentions,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:ansiedad,mentions_term,mentions,2,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:cambio,mentions_term,mentions,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:familia,mentions_term,mentions,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:independencia,mentions_term,mentions,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:juego,mentions_term,mentions,7,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:llanto,mentions_term,mentions,1,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:miedo,mentions_term,mentions,5,casos_30_025,{}
+case:casos_30_025:933b9f8f8e,term:rutina,mentions_term,mentions,1,casos_30_025,{}
+case:casos_30_026:9bb3e96c03,term:0b923fbbce86,mentions_term,mentions,2,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:42ebb3d2f151,mentions_term,mentions,18,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:ansiedad,mentions_term,mentions,4,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:celos,mentions_term,mentions,5,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:familia,mentions_term,mentions,11,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:miedo,mentions_term,mentions,4,casos_30_026,{}
+case:casos_30_026:9bb3e96c03,term:pertenencia,mentions_term,mentions,1,casos_30_026,{}
+case:casos_30_027:85fb681d92,term:36a2baf40df6,mentions_term,mentions,16,casos_30_027,{}
+case:casos_30_027:85fb681d92,term:ansiedad,mentions_term,mentions,3,casos_30_027,{}
+case:casos_30_027:85fb681d92,term:familia,mentions_term,mentions,4,casos_30_027,{}
+case:casos_30_027:85fb681d92,term:juego,mentions_term,mentions,10,casos_30_027,{}
+case:casos_30_027:85fb681d92,term:miedo,mentions_term,mentions,11,casos_30_027,{}
+case:casos_30_028:bde9acf454,term:036a3c00971f,mentions_term,mentions,2,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:36a2baf40df6,mentions_term,mentions,20,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:cambio,mentions_term,mentions,1,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:familia,mentions_term,mentions,6,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:identidad,mentions_term,mentions,8,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:juego,mentions_term,mentions,10,casos_30_028,{}
+case:casos_30_028:bde9acf454,term:sensibilidad,mentions_term,mentions,1,casos_30_028,{}
+case:casos_30_029:131d91dbad,term:42ebb3d2f151,mentions_term,mentions,13,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:cambio,mentions_term,mentions,1,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:familia,mentions_term,mentions,8,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:identidad,mentions_term,mentions,4,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:juego,mentions_term,mentions,3,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:miedo,mentions_term,mentions,1,casos_30_029,{}
+case:casos_30_029:131d91dbad,term:sensibilidad,mentions_term,mentions,2,casos_30_029,{}
+case:casos_30_030:136f1c18f0,term:036a3c00971f,mentions_term,mentions,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:0b923fbbce86,mentions_term,mentions,2,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:2aaa35b12507,mentions_term,mentions,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:36a2baf40df6,mentions_term,mentions,12,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:9c1f4e8af0ba,mentions_term,mentions,1,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:familia,mentions_term,mentions,5,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:identidad,mentions_term,mentions,7,casos_30_030,{}
+case:casos_30_030:136f1c18f0,term:ritual,mentions_term,mentions,2,casos_30_030,{}
+case:psicologos2_001:9b8caae2e8,term:36a2baf40df6,mentions_term,mentions,12,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,term:familia,mentions_term,mentions,5,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,term:juego,mentions_term,mentions,2,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,term:miedo,mentions_term,mentions,9,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,term:rabietas,mentions_term,mentions,1,psicologos2_001,{}
+case:psicologos2_001:9b8caae2e8,term:rutina,mentions_term,mentions,2,psicologos2_001,{}
+case:psicologos2_002:88b16b0b7c,term:36a2baf40df6,mentions_term,mentions,18,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,term:familia,mentions_term,mentions,5,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,term:juego,mentions_term,mentions,2,psicologos2_002,{}
+case:psicologos2_002:88b16b0b7c,term:miedo,mentions_term,mentions,8,psicologos2_002,{}
+case:psicologos2_003:a76d95970b,term:036a3c00971f,mentions_term,mentions,4,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:0b923fbbce86,mentions_term,mentions,9,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:36a2baf40df6,mentions_term,mentions,12,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:familia,mentions_term,mentions,2,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:llanto,mentions_term,mentions,3,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:rabietas,mentions_term,mentions,4,psicologos2_003,{}
+case:psicologos2_003:a76d95970b,term:tristeza,mentions_term,mentions,1,psicologos2_003,{}
+case:psicologos2_004:6bbadc8324,term:036a3c00971f,mentions_term,mentions,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:0b923fbbce86,mentions_term,mentions,4,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:36a2baf40df6,mentions_term,mentions,18,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:agresividad,mentions_term,mentions,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:familia,mentions_term,mentions,2,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:juego,mentions_term,mentions,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:normas,mentions_term,mentions,1,psicologos2_004,{}
+case:psicologos2_004:6bbadc8324,term:rutina,mentions_term,mentions,1,psicologos2_004,{}
+case:psicologos2_005:f27bc08745,term:036a3c00971f,mentions_term,mentions,2,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,term:0b923fbbce86,mentions_term,mentions,8,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,term:36a2baf40df6,mentions_term,mentions,12,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,term:415520c3cb3e,mentions_term,mentions,3,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,term:familia,mentions_term,mentions,4,psicologos2_005,{}
+case:psicologos2_005:f27bc08745,term:hiperactividad,mentions_term,mentions,1,psicologos2_005,{}
+case:psicologos2_006:bfd76b343e,term:036a3c00971f,mentions_term,mentions,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:36a2baf40df6,mentions_term,mentions,16,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:991fb6c59dcf,mentions_term,mentions,2,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:b05f8bb9b144,mentions_term,mentions,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:e6fc29906fad,mentions_term,mentions,1,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:encopresis,mentions_term,mentions,2,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:enuresis,mentions_term,mentions,4,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:familia,mentions_term,mentions,2,psicologos2_006,{}
+case:psicologos2_006:bfd76b343e,term:juego,mentions_term,mentions,1,psicologos2_006,{}
+case:psicologos2_007:f1b64c8835,term:36a2baf40df6,mentions_term,mentions,10,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:ansiedad,mentions_term,mentions,6,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:familia,mentions_term,mentions,4,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:miedo,mentions_term,mentions,2,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:normas,mentions_term,mentions,1,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:obsesiones,mentions_term,mentions,2,psicologos2_007,{}
+case:psicologos2_007:f1b64c8835,term:rutina,mentions_term,mentions,1,psicologos2_007,{}
+case:psicologos2_008:19258cd007,term:0b923fbbce86,mentions_term,mentions,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:392a637dc8ac,mentions_term,mentions,5,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:42ebb3d2f151,mentions_term,mentions,11,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:7e1ff539d2e3,mentions_term,mentions,2,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:920cb267f81b,mentions_term,mentions,2,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:b05f8bb9b144,mentions_term,mentions,3,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:baed9fb2b002,mentions_term,mentions,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:cambio,mentions_term,mentions,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:familia,mentions_term,mentions,5,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:rabietas,mentions_term,mentions,1,psicologos2_008,{}
+case:psicologos2_008:19258cd007,term:tristeza,mentions_term,mentions,1,psicologos2_008,{}
+case:psicologos2_009:f011750c9c,term:36a2baf40df6,mentions_term,mentions,15,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:415520c3cb3e,mentions_term,mentions,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:920cb267f81b,mentions_term,mentions,1,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:991fb6c59dcf,mentions_term,mentions,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:cambio,mentions_term,mentions,2,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:familia,mentions_term,mentions,6,psicologos2_009,{}
+case:psicologos2_009:f011750c9c,term:juego,mentions_term,mentions,10,psicologos2_009,{}
+case:psicologos2_010:a4092a295c,term:0b923fbbce86,mentions_term,mentions,3,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:42ebb3d2f151,mentions_term,mentions,10,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:ansiedad,mentions_term,mentions,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:cambio,mentions_term,mentions,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:d208c2373e7c,mentions_term,mentions,1,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:familia,mentions_term,mentions,8,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:miedo,mentions_term,mentions,2,psicologos2_010,{}
+case:psicologos2_010:a4092a295c,term:rutina,mentions_term,mentions,1,psicologos2_010,{}
+case:psicologos2_011:09e90495c4,term:36a2baf40df6,mentions_term,mentions,17,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:b05f8bb9b144,mentions_term,mentions,6,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:c0a6a9ac69c8,mentions_term,mentions,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:cambio,mentions_term,mentions,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:familia,mentions_term,mentions,7,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:juego,mentions_term,mentions,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:llanto,mentions_term,mentions,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:miedo,mentions_term,mentions,1,psicologos2_011,{}
+case:psicologos2_011:09e90495c4,term:rutina,mentions_term,mentions,9,psicologos2_011,{}
+case:psicologos2_012:4f4e30e80a,term:0b923fbbce86,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:36a2baf40df6,mentions_term,mentions,15,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:991fb6c59dcf,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:ansiedad,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:baed9fb2b002,mentions_term,mentions,2,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:db8d23f40b4a,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:familia,mentions_term,mentions,4,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:juego,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_012:4f4e30e80a,term:rutina,mentions_term,mentions,1,psicologos2_012,{}
+case:psicologos2_013:35ac48cef7,term:0b923fbbce86,mentions_term,mentions,3,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:36a2baf40df6,mentions_term,mentions,16,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:991fb6c59dcf,mentions_term,mentions,3,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:b05f8bb9b144,mentions_term,mentions,2,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:e6fc29906fad,mentions_term,mentions,1,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:familia,mentions_term,mentions,9,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:tic,mentions_term,mentions,18,psicologos2_013,{}
+case:psicologos2_013:35ac48cef7,term:tics,mentions_term,mentions,2,psicologos2_013,{}
+case:psicologos2_014:5474aeac4c,term:0f65a52e00ee,mentions_term,mentions,9,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:36a2baf40df6,mentions_term,mentions,16,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:ansiedad,mentions_term,mentions,5,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:cambio,mentions_term,mentions,3,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:familia,mentions_term,mentions,9,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:llanto,mentions_term,mentions,3,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:miedo,mentions_term,mentions,6,psicologos2_014,{}
+case:psicologos2_014:5474aeac4c,term:rutina,mentions_term,mentions,4,psicologos2_014,{}
+case:psicologos2_015:fb0723f0fc,term:42ebb3d2f151,mentions_term,mentions,14,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,term:ansiedad,mentions_term,mentions,2,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,term:b05f8bb9b144,mentions_term,mentions,3,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,term:db8d23f40b4a,mentions_term,mentions,2,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,term:familia,mentions_term,mentions,8,psicologos2_015,{}
+case:psicologos2_015:fb0723f0fc,term:miedo,mentions_term,mentions,15,psicologos2_015,{}
+case:psicologos2_016:930151cb1f,term:36a2baf40df6,mentions_term,mentions,3,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:991fb6c59dcf,mentions_term,mentions,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:angustia,mentions_term,mentions,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:cambio,mentions_term,mentions,2,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:ccf1340ea443,mentions_term,mentions,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:familia,mentions_term,mentions,5,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:juego,mentions_term,mentions,1,psicologos2_016,{}
+case:psicologos2_016:930151cb1f,term:miedo,mentions_term,mentions,14,psicologos2_016,{}
+case:psicologos2_017:835ad728c8,term:42ebb3d2f151,mentions_term,mentions,8,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:920cb267f81b,mentions_term,mentions,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:991fb6c59dcf,mentions_term,mentions,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:ansiedad,mentions_term,mentions,10,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:baed9fb2b002,mentions_term,mentions,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:db8d23f40b4a,mentions_term,mentions,1,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:familia,mentions_term,mentions,11,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:miedo,mentions_term,mentions,4,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:ritual,mentions_term,mentions,3,psicologos2_017,{}
+case:psicologos2_017:835ad728c8,term:rutina,mentions_term,mentions,2,psicologos2_017,{}
+case:psicologos2_018:491c0cb0d2,term:0b923fbbce86,mentions_term,mentions,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:36a2baf40df6,mentions_term,mentions,18,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:7e1ff539d2e3,mentions_term,mentions,3,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:920cb267f81b,mentions_term,mentions,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:991fb6c59dcf,mentions_term,mentions,7,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:ansiedad,mentions_term,mentions,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:cambio,mentions_term,mentions,2,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:encopresis,mentions_term,mentions,1,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:familia,mentions_term,mentions,10,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:juego,mentions_term,mentions,3,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:miedo,mentions_term,mentions,2,psicologos2_018,{}
+case:psicologos2_018:491c0cb0d2,term:rutina,mentions_term,mentions,9,psicologos2_018,{}
+case:psicologos2_019:2071713e02,term:0b923fbbce86,mentions_term,mentions,14,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:42ebb3d2f151,mentions_term,mentions,22,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:7e1ff539d2e3,mentions_term,mentions,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:991fb6c59dcf,mentions_term,mentions,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:9c1f4e8af0ba,mentions_term,mentions,2,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:cambio,mentions_term,mentions,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:celos,mentions_term,mentions,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:familia,mentions_term,mentions,9,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:juego,mentions_term,mentions,1,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:normas,mentions_term,mentions,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:rabia,mentions_term,mentions,2,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:rabietas,mentions_term,mentions,5,psicologos2_019,{}
+case:psicologos2_019:2071713e02,term:rutina,mentions_term,mentions,2,psicologos2_019,{}
+case:psicologos2_020:abddd739b8,term:036a3c00971f,mentions_term,mentions,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:0b923fbbce86,mentions_term,mentions,4,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:36a2baf40df6,mentions_term,mentions,14,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:9c1f4e8af0ba,mentions_term,mentions,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:familia,mentions_term,mentions,8,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:identidad,mentions_term,mentions,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:juego,mentions_term,mentions,1,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:normas,mentions_term,mentions,13,psicologos2_020,{}
+case:psicologos2_020:abddd739b8,term:rabia,mentions_term,mentions,2,psicologos2_020,{}
+case:psicologos_001:d77a31b374,term:0b923fbbce86,mentions_term,mentions,8,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:0f65a52e00ee,mentions_term,mentions,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:2aaa35b12507,mentions_term,mentions,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:36a2baf40df6,mentions_term,mentions,54,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:5c1700df885a,mentions_term,mentions,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:7e1ff539d2e3,mentions_term,mentions,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:81863f59d948,mentions_term,mentions,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:9c1f4e8af0ba,mentions_term,mentions,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:ansiedad,mentions_term,mentions,5,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:apego,mentions_term,mentions,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:b05f8bb9b144,mentions_term,mentions,2,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:c0a6a9ac69c8,mentions_term,mentions,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:cambio,mentions_term,mentions,2,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:d89558403765,mentions_term,mentions,4,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:db8d23f40b4a,mentions_term,mentions,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:e6fc29906fad,mentions_term,mentions,1,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:familia,mentions_term,mentions,20,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:independencia,mentions_term,mentions,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:juego,mentions_term,mentions,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:miedo,mentions_term,mentions,3,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:rutina,mentions_term,mentions,6,psicologos_001,{}
+case:psicologos_001:d77a31b374,term:vinculo,mentions_term,mentions,1,psicologos_001,{}
+case:psicologos_002:962cd80b1d,term:2aaa35b12507,mentions_term,mentions,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:8e8cc16090d7,mentions_term,mentions,5,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:9c1f4e8af0ba,mentions_term,mentions,9,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:apego,mentions_term,mentions,4,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:crianza,mentions_term,mentions,2,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:db8d23f40b4a,mentions_term,mentions,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:familia,mentions_term,mentions,7,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:identidad,mentions_term,mentions,3,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:independencia,mentions_term,mentions,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:juego,mentions_term,mentions,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:miedo,mentions_term,mentions,1,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:pertenencia,mentions_term,mentions,3,psicologos_002,{}
+case:psicologos_002:962cd80b1d,term:rutina,mentions_term,mentions,2,psicologos_002,{}
+case:psicologos_003:0b9f339781,term:0f65a52e00ee,mentions_term,mentions,2,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:36a2baf40df6,mentions_term,mentions,11,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:5c1700df885a,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:920cb267f81b,mentions_term,mentions,2,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:9c1f4e8af0ba,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:angustia,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:apego,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:c139a9ce958a,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:cambio,mentions_term,mentions,6,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:crianza,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:db8d23f40b4a,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:familia,mentions_term,mentions,7,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:pertenencia,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_003:0b9f339781,term:tristeza,mentions_term,mentions,1,psicologos_003,{}
+case:psicologos_004:c23bf8b8e8,term:9c1f4e8af0ba,mentions_term,mentions,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,term:ansiedad,mentions_term,mentions,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,term:cambio,mentions_term,mentions,1,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,term:familia,mentions_term,mentions,2,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,term:identidad,mentions_term,mentions,3,psicologos_004,{}
+case:psicologos_004:c23bf8b8e8,term:miedo,mentions_term,mentions,1,psicologos_004,{}
+case:psicologos_005:b040931865,term:036a3c00971f,mentions_term,mentions,10,psicologos_005,{}
+case:psicologos_005:b040931865,term:0f65a52e00ee,mentions_term,mentions,2,psicologos_005,{}
+case:psicologos_005:b040931865,term:36a2baf40df6,mentions_term,mentions,22,psicologos_005,{}
+case:psicologos_005:b040931865,term:5c1700df885a,mentions_term,mentions,11,psicologos_005,{}
+case:psicologos_005:b040931865,term:8e8cc16090d7,mentions_term,mentions,3,psicologos_005,{}
+case:psicologos_005:b040931865,term:9c1f4e8af0ba,mentions_term,mentions,3,psicologos_005,{}
+case:psicologos_005:b040931865,term:ansiedad,mentions_term,mentions,13,psicologos_005,{}
+case:psicologos_005:b040931865,term:apego,mentions_term,mentions,1,psicologos_005,{}
+case:psicologos_005:b040931865,term:c139a9ce958a,mentions_term,mentions,3,psicologos_005,{}
+case:psicologos_005:b040931865,term:crianza,mentions_term,mentions,4,psicologos_005,{}
+case:psicologos_005:b040931865,term:d89558403765,mentions_term,mentions,3,psicologos_005,{}
+case:psicologos_005:b040931865,term:db8d23f40b4a,mentions_term,mentions,4,psicologos_005,{}
+case:psicologos_005:b040931865,term:familia,mentions_term,mentions,9,psicologos_005,{}
+case:psicologos_005:b040931865,term:independencia,mentions_term,mentions,5,psicologos_005,{}
+case:psicologos_005:b040931865,term:juego,mentions_term,mentions,1,psicologos_005,{}
+case:psicologos_005:b040931865,term:miedo,mentions_term,mentions,10,psicologos_005,{}
+case:psicologos_005:b040931865,term:ritual,mentions_term,mentions,1,psicologos_005,{}
+case:psicologos_005:b040931865,term:rutina,mentions_term,mentions,6,psicologos_005,{}
+case:psicologos_005:b040931865,term:sensibilidad,mentions_term,mentions,6,psicologos_005,{}
+case:psicologos_006:8792c4a801,term:036a3c00971f,mentions_term,mentions,2,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:42ebb3d2f151,mentions_term,mentions,3,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:5c1700df885a,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:7e1ff539d2e3,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:9c1f4e8af0ba,mentions_term,mentions,2,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:b05f8bb9b144,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:cambio,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:e6fc29906fad,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:familia,mentions_term,mentions,6,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:juego,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_006:8792c4a801,term:rabia,mentions_term,mentions,1,psicologos_006,{}
+case:psicologos_007:638e4d9202,term:42ebb3d2f151,mentions_term,mentions,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:angustia,mentions_term,mentions,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:familia,mentions_term,mentions,7,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:identidad,mentions_term,mentions,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:miedo,mentions_term,mentions,1,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:pertenencia,mentions_term,mentions,2,psicologos_007,{}
+case:psicologos_007:638e4d9202,term:rutina,mentions_term,mentions,1,psicologos_007,{}
+case:psicologos_009:35b52af61a,term:036a3c00971f,mentions_term,mentions,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:0f65a52e00ee,mentions_term,mentions,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:36a2baf40df6,mentions_term,mentions,15,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:5c1700df885a,mentions_term,mentions,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:9c1f4e8af0ba,mentions_term,mentions,1,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:c139a9ce958a,mentions_term,mentions,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:cambio,mentions_term,mentions,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:crianza,mentions_term,mentions,2,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:db8d23f40b4a,mentions_term,mentions,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:familia,mentions_term,mentions,7,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:juego,mentions_term,mentions,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:normas,mentions_term,mentions,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:rabia,mentions_term,mentions,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:rabietas,mentions_term,mentions,3,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:rutina,mentions_term,mentions,4,psicologos_009,{}
+case:psicologos_009:35b52af61a,term:sensibilidad,mentions_term,mentions,2,psicologos_009,{}
+case:psicologos_010:9fb8234b0a,term:0b923fbbce86,mentions_term,mentions,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:2aaa35b12507,mentions_term,mentions,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:8e8cc16090d7,mentions_term,mentions,3,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:familia,mentions_term,mentions,9,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:identidad,mentions_term,mentions,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:pertenencia,mentions_term,mentions,2,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:ritual,mentions_term,mentions,2,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:rutina,mentions_term,mentions,1,psicologos_010,{}
+case:psicologos_010:9fb8234b0a,term:vinculo,mentions_term,mentions,1,psicologos_010,{}
+case:psicologos_011:eb9a9debe3,term:0b923fbbce86,mentions_term,mentions,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:2aaa35b12507,mentions_term,mentions,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:42ebb3d2f151,mentions_term,mentions,8,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:5c1700df885a,mentions_term,mentions,4,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:9c1f4e8af0ba,mentions_term,mentions,11,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:ansiedad,mentions_term,mentions,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:apego,mentions_term,mentions,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:c139a9ce958a,mentions_term,mentions,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:cambio,mentions_term,mentions,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:db8d23f40b4a,mentions_term,mentions,1,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:familia,mentions_term,mentions,32,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:identidad,mentions_term,mentions,24,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:infancia,mentions_term,mentions,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:juego,mentions_term,mentions,3,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:miedo,mentions_term,mentions,2,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:pertenencia,mentions_term,mentions,18,psicologos_011,{}
+case:psicologos_011:eb9a9debe3,term:rutina,mentions_term,mentions,1,psicologos_011,{}
+case:psicologos_012:6b711178c5,term:0f65a52e00ee,mentions_term,mentions,3,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:36a2baf40df6,mentions_term,mentions,7,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:81863f59d948,mentions_term,mentions,2,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:ansiedad,mentions_term,mentions,4,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:apego,mentions_term,mentions,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:db8d23f40b4a,mentions_term,mentions,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:familia,mentions_term,mentions,8,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:infancia,mentions_term,mentions,1,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:juego,mentions_term,mentions,5,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:miedo,mentions_term,mentions,3,psicologos_012,{}
+case:psicologos_012:6b711178c5,term:rutina,mentions_term,mentions,3,psicologos_012,{}
+umls_relation:associated_with,umls_relation:conceptually_related_to,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+umls_relation:associated_with,umls_relation:functionally_related_to,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+umls_relation:conceptually_related_to,umls_relation:degree_of,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+umls_relation:conceptually_related_to,umls_relation:derivative_of,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+umls_relation:conceptually_related_to,umls_relation:diagnoses,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+umls_relation:functionally_related_to,umls_relation:manifestation_of,semantic_relation_parent_of,parent_of,1,,"{""relation_source"": ""UMLS Semantic Network""}"
+cui:C0001807,mie:regulacion_emocional,supports_mie_category,supports,1,psicologos2_004,{}
+cui:C0002957,mie:regulacion_emocional,supports_mie_category,supports,11,casos_30_001;casos_30_003;psicologos2_019;psicologos2_020;psicologos_006;psicologos_009,{}
+cui:C0004268,mie:desarrollo_y_autonomia,supports_mie_category,supports,84,casos_30_002;casos_30_003;casos_30_004;casos_30_006;casos_30_007;casos_30_014;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_021;casos_30_023;casos_30_024;casos_30_026;casos_30_030;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_008;psicologos2_010;psicologos2_012;psicologos2_013;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_010;psicologos_011,{}
+cui:C0005119,mie:transiciones_y_rutinas,supports_mie_category,supports,5,casos_30_021;casos_30_024,{}
+cui:C0005891,mie:desarrollo_y_autonomia,supports_mie_category,supports,93,casos_30_003;casos_30_004;casos_30_005;casos_30_007;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_028;casos_30_029;casos_30_030;psicologos2_020;psicologos_002;psicologos_004;psicologos_007;psicologos_010;psicologos_011,{}
+cui:C0008059,mie:vinculo_y_apoyo,supports_mie_category,supports,975,casos_30_001;casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_009;casos_30_010;casos_30_011;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_024;casos_30_025;casos_30_026;casos_30_027;casos_30_028;casos_30_029;casos_30_030;psicologos2_001;psicologos2_002;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_007;psicologos2_008;psicologos2_009;psicologos2_010;psicologos2_011;psicologos2_012;psicologos2_013;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_003;psicologos_005;psicologos_006;psicologos_007;psicologos_009;psicologos_010;psicologos_011;psicologos_012,{}
+cui:C0010399,mie:regulacion_emocional,supports_mie_category,supports,13,casos_30_009;casos_30_011;casos_30_024;casos_30_025;psicologos2_003;psicologos2_011;psicologos2_014,{}
+cui:C0015576,mie:vinculo_y_apoyo,supports_mie_category,supports,431,casos_30_001;casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_009;casos_30_010;casos_30_011;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_024;casos_30_025;casos_30_026;casos_30_027;casos_30_028;casos_30_029;casos_30_030;psicologos2_001;psicologos2_002;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_007;psicologos2_008;psicologos2_009;psicologos2_010;psicologos2_011;psicologos2_012;psicologos2_013;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_003;psicologos_004;psicologos_005;psicologos_006;psicologos_007;psicologos_009;psicologos_010;psicologos_011;psicologos_012,{}
+cui:C0015726,mie:regulacion_emocional,supports_mie_category,supports,167,casos_30_001;casos_30_002;casos_30_006;casos_30_012;casos_30_013;casos_30_014;casos_30_015;casos_30_016;casos_30_017;casos_30_020;casos_30_021;casos_30_022;casos_30_025;casos_30_026;casos_30_027;casos_30_029;psicologos2_001;psicologos2_002;psicologos2_007;psicologos2_010;psicologos2_011;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos_001;psicologos_002;psicologos_004;psicologos_005;psicologos_007;psicologos_011;psicologos_012,{}
+cui:C0016488,mie:transiciones_y_rutinas,supports_mie_category,supports,1,psicologos2_010,{}
+cui:C0016770,mie:regulacion_emocional,supports_mie_category,supports,45,casos_30_001;casos_30_003;casos_30_006;casos_30_010;casos_30_012;casos_30_028;casos_30_030;psicologos2_003;psicologos2_004;psicologos2_005;psicologos2_006;psicologos2_020;psicologos_005;psicologos_006;psicologos_009,{}
+cui:C0022371,mie:regulacion_emocional,supports_mie_category,supports,10,casos_30_026;psicologos2_019,{}
+cui:C0026516,mie:regulacion_emocional,supports_mie_category,supports,5,psicologos2_008,{}
+cui:C0028765,mie:regulacion_emocional,supports_mie_category,supports,2,psicologos2_007,{}
+cui:C0032214,mie:recursos_simbolicos,supports_mie_category,supports,140,casos_30_001;casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_010;casos_30_011;casos_30_013;casos_30_015;casos_30_016;casos_30_017;casos_30_019;casos_30_023;casos_30_024;casos_30_025;casos_30_027;casos_30_028;casos_30_029;psicologos2_001;psicologos2_002;psicologos2_004;psicologos2_006;psicologos2_009;psicologos2_011;psicologos2_012;psicologos2_016;psicologos2_018;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_005;psicologos_006;psicologos_009;psicologos_011;psicologos_012,{}
+cui:C0036938,mie:regulacion_emocional,supports_mie_category,supports,45,casos_30_002;casos_30_004;casos_30_009;casos_30_013;casos_30_015;casos_30_023;casos_30_025;psicologos2_006;psicologos2_009;psicologos2_012;psicologos2_013;psicologos2_016;psicologos2_017;psicologos2_018;psicologos2_019,{}
+cui:C0037316,mie:transiciones_y_rutinas,supports_mie_category,supports,22,casos_30_023;psicologos2_006;psicologos2_008;psicologos2_011;psicologos2_013;psicologos2_015;psicologos_001;psicologos_006,{}
+cui:C0037400,mie:transiciones_y_rutinas,supports_mie_category,supports,77,casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_009;casos_30_010;casos_30_011;casos_30_015;casos_30_017;casos_30_018;casos_30_021;casos_30_024;casos_30_025;casos_30_028;casos_30_029;psicologos2_008;psicologos2_009;psicologos2_010;psicologos2_011;psicologos2_014;psicologos2_016;psicologos2_018;psicologos2_019;psicologos_001;psicologos_003;psicologos_004;psicologos_006;psicologos_009;psicologos_011,{}
+cui:C0037438,mie:vinculo_y_apoyo,supports_mie_category,supports,8,casos_30_015;psicologos_001;psicologos_012,{}
+cui:C0038435,mie:regulacion_emocional,supports_mie_category,supports,4,psicologos2_006;psicologos2_013;psicologos_001;psicologos_006,{}
+cui:C0085092,mie:vinculo_y_apoyo,supports_mie_category,supports,9,psicologos_002;psicologos_003;psicologos_005;psicologos_009,{}
+cui:C0185023,mie:vinculo_y_apoyo,supports_mie_category,supports,85,casos_30_002;casos_30_003;casos_30_004;casos_30_005;casos_30_006;casos_30_007;casos_30_011;casos_30_013;casos_30_017;casos_30_019;casos_30_020;casos_30_023;casos_30_024;casos_30_030;psicologos2_019;psicologos2_020;psicologos_001;psicologos_002;psicologos_003;psicologos_004;psicologos_005;psicologos_006;psicologos_009;psicologos_010;psicologos_011,{}
+cui:C0204695,mie:transiciones_y_rutinas,supports_mie_category,supports,8,psicologos2_008;psicologos2_018;psicologos2_019;psicologos_001;psicologos_006,{}
+cui:C0205547,mie:transiciones_y_rutinas,supports_mie_category,supports,73,casos_30_011;casos_30_014;casos_30_015;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_025;psicologos2_001;psicologos2_004;psicologos2_007;psicologos2_010;psicologos2_011;psicologos2_012;psicologos2_014;psicologos2_017;psicologos2_018;psicologos2_019;psicologos_001;psicologos_002;psicologos_005;psicologos_007;psicologos_009;psicologos_010;psicologos_011;psicologos_012,{}
+cui:C0231397,mie:regulacion_emocional,supports_mie_category,supports,109,casos_30_002;casos_30_004;casos_30_006;casos_30_009;casos_30_011;casos_30_013;casos_30_020;casos_30_021;casos_30_022;casos_30_023;casos_30_024;casos_30_025;casos_30_026;casos_30_027;psicologos2_007;psicologos2_010;psicologos2_012;psicologos2_014;psicologos2_015;psicologos2_016;psicologos2_017;psicologos2_018;psicologos_001;psicologos_003;psicologos_004;psicologos_005;psicologos_007;psicologos_011;psicologos_012,{}
+cui:C0232199,mie:transiciones_y_rutinas,supports_mie_category,supports,2,psicologos2_013,{}
+cui:C0233558,mie:regulacion_emocional,supports_mie_category,supports,14,psicologos2_001;psicologos2_003;psicologos2_008;psicologos2_019;psicologos_009,{}
+cui:C0270328,mie:transiciones_y_rutinas,supports_mie_category,supports,4,psicologos2_006,{}
+cui:C0312418,mie:regulacion_emocional,supports_mie_category,supports,31,casos_30_003;casos_30_009;casos_30_010;casos_30_012;casos_30_013;casos_30_014;casos_30_017;casos_30_018;casos_30_019;casos_30_020;casos_30_024;casos_30_028;casos_30_029;psicologos_005;psicologos_009,{}
+cui:C0337782,mie:desarrollo_y_autonomia,supports_mie_category,supports,15,casos_30_011;casos_30_012;casos_30_025;psicologos_001;psicologos_002;psicologos_005,{}
+cui:C0474450,mie:vinculo_y_apoyo,supports_mie_category,supports,5,casos_30_009;psicologos_011;psicologos_012,{}
+cui:C0554997,mie:desarrollo_y_autonomia,supports_mie_category,supports,37,casos_30_013;casos_30_015;casos_30_017;casos_30_018;casos_30_021;casos_30_026;psicologos_002;psicologos_003;psicologos_007;psicologos_010;psicologos_011,{}
+cui:C0556368,mie:vinculo_y_apoyo,supports_mie_category,supports,23,psicologos2_004;psicologos2_007;psicologos2_019;psicologos2_020;psicologos_009,{}
+cui:C0582766,mie:vinculo_y_apoyo,supports_mie_category,supports,14,casos_30_011;psicologos_001;psicologos_002;psicologos_003;psicologos_005;psicologos_011;psicologos_012,{}
+cui:C0600015,mie:regulacion_emocional,supports_mie_category,supports,23,casos_30_007;psicologos_001;psicologos_003;psicologos_005;psicologos_006;psicologos_009;psicologos_011,{}
+cui:C0679005,mie:desarrollo_y_autonomia,supports_mie_category,supports,6,casos_30_013;psicologos2_005;psicologos2_009,{}
+cui:C0679112,mie:regulacion_emocional,supports_mie_category,supports,2,casos_30_004;psicologos2_016,{}
+cui:C0684274,mie:regulacion_emocional,supports_mie_category,supports,8,casos_30_009;psicologos_001;psicologos_005,{}
+cui:C0751901,mie:transiciones_y_rutinas,supports_mie_category,supports,18,psicologos2_013,{}
+cui:C0949760,mie:desarrollo_y_autonomia,supports_mie_category,supports,30,casos_30_012;casos_30_017;casos_30_018;casos_30_019;casos_30_023;psicologos2_012;psicologos2_015;psicologos2_017;psicologos_001;psicologos_002;psicologos_003;psicologos_005;psicologos_009;psicologos_011;psicologos_012,{}
+cui:C1262477,mie:transiciones_y_rutinas,supports_mie_category,supports,13,casos_30_007;casos_30_010;casos_30_021;psicologos2_008;psicologos2_009;psicologos2_017;psicologos2_018;psicologos_003,{}
+cui:C1277340,mie:desarrollo_y_autonomia,supports_mie_category,supports,5,casos_30_015;psicologos2_008;psicologos2_012;psicologos2_017,{}
+cui:C1321018,mie:desarrollo_y_autonomia,supports_mie_category,supports,1,psicologos2_005,{}
+cui:C2370884,mie:regulacion_emocional,supports_mie_category,supports,14,casos_30_014;casos_30_016;casos_30_020;casos_30_022;casos_30_023;casos_30_024;psicologos_003;psicologos_005;psicologos_009;psicologos_011,{}
+cui:C2945606,mie:transiciones_y_rutinas,supports_mie_category,supports,3,psicologos2_006;psicologos2_018,{}
+cui:C2945764,mie:transiciones_y_rutinas,supports_mie_category,supports,50,casos_30_009;casos_30_011;casos_30_012;casos_30_015;casos_30_017;casos_30_018;casos_30_020;casos_30_022;casos_30_023;casos_30_030;psicologos2_017;psicologos_005;psicologos_010,{}
+cui:C3164968,mie:desarrollo_y_autonomia,supports_mie_category,supports,8,casos_30_014;casos_30_030;psicologos_001;psicologos_002;psicologos_010;psicologos_011,{}
+cui:C3536794,mie:regulacion_emocional,supports_mie_category,supports,22,casos_30_001;casos_30_003;casos_30_010;casos_30_015;casos_30_021;psicologos2_003;psicologos2_008;psicologos_003,{}
+cui:C4019079,mie:transiciones_y_rutinas,supports_mie_category,supports,23,casos_30_001;casos_30_009;casos_30_010;casos_30_011;casos_30_015;casos_30_021;casos_30_024;psicologos2_011;psicologos_001,{}
+cui:C4305298,mie:transiciones_y_rutinas,supports_mie_category,supports,32,casos_30_011;casos_30_020;casos_30_022;casos_30_023;psicologos2_014;psicologos_001;psicologos_003;psicologos_005;psicologos_009;psicologos_012,{}
+cui:C0001807,umls_related:b4d16da72046,umls_api_relation,isa,1,C0001807,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67515452""}"
+cui:C0001807,umls_related:cfa7db144865,umls_api_relation,isa,1,C0001807,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20130094""}"
+cui:C0002957,umls_related:b0f1e3c1f95f,umls_api_relation,isa,1,C0002957,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20170243""}"
+cui:C0002957,umls_related:ba1601ab9524,umls_api_relation,isa,1,C0002957,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142686118""}"
+cui:C0002957,umls_related:ed93919f6ffa,umls_api_relation,isa,1,C0002957,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139809966""}"
+cui:C0002957,umls_related:f8552bf7c399,umls_api_relation,isa,1,C0002957,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66904694""}"
+cui:C0004268,umls_related:2d4a31d1d069,umls_api_relation,isa,1,C0004268,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R186946499""}"
+cui:C0004268,umls_related:46aa097cc3f3,umls_api_relation,isa,1,C0004268,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R182752518""}"
+cui:C0004268,umls_related:772e34d06505,umls_api_relation,isa,1,C0004268,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67280533""}"
+cui:C0004268,umls_related:d4497c841733,umls_api_relation,isa,1,C0004268,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20208938""}"
+cui:C0005891,umls_related:05b1bb181ba6,umls_api_relation,isa,1,C0005891,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67061773""}"
+cui:C0005891,umls_related:71793eb09cbd,umls_api_relation,isa,1,C0005891,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19917956""}"
+cui:C0008059,umls_related:635b44f3fce7,umls_api_relation,isa,2,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67056086""}"
+cui:C0008059,umls_related:6b1d7ff7657a,umls_api_relation,isa,2,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R31864560""}"
+cui:C0008059,umls_related:81a4dfc17a1e,umls_api_relation,isa,1,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140090787""}"
+cui:C0008059,umls_related:91a0406caac9,umls_api_relation,isa,1,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66815831""}"
+cui:C0008059,umls_related:9c35ac147077,umls_api_relation,isa,1,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R49775359""}"
+cui:C0008059,umls_related:f59d86d5552e,umls_api_relation,isa,1,C0008059,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19858866""}"
+cui:C0010399,umls_related:21995772d7da,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20130161""}"
+cui:C0010399,umls_related:3f6c4aa7bd59,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R162578706""}"
+cui:C0010399,umls_related:4cc767ef860b,umls_api_relation,isa,2,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R186981123""}"
+cui:C0010399,umls_related:55f4ef1a9cab,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67165453""}"
+cui:C0010399,umls_related:59e2f0ef5e57,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R164539893""}"
+cui:C0010399,umls_related:6a6f7996db9c,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67516325""}"
+cui:C0010399,umls_related:a0c48a9137a8,umls_api_relation,isa,1,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20055602""}"
+cui:C0010399,umls_related:baaec6ddab95,umls_api_relation,isa,2,C0010399,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R98314212""}"
+cui:C0015576,umls_related:259580fb7e52,umls_api_relation,isa,1,C0015576,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20264023""}"
+cui:C0015576,umls_related:8305e6af510d,umls_api_relation,isa,1,C0015576,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67058159""}"
+cui:C0015726,umls_related:6f0b6098f8a4,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142440726""}"
+cui:C0015726,umls_related:a2b09ea98be6,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142584771""}"
+cui:C0015726,umls_related:a639c496bfc8,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138878172""}"
+cui:C0015726,umls_related:b0f1e3c1f95f,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R42001790""}"
+cui:C0015726,umls_related:e6107828dd30,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20105332""}"
+cui:C0015726,umls_related:f1e9e7ef80fd,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138474964""}"
+cui:C0015726,umls_related:f8552bf7c399,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67492974""}"
+cui:C0015726,umls_related:f9eeb42813f2,umls_api_relation,isa,1,C0015726,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139132872""}"
+cui:C0022371,umls_related:a639c496bfc8,umls_api_relation,isa,1,C0022371,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67393300""}"
+cui:C0022371,umls_related:e6107828dd30,umls_api_relation,isa,1,C0022371,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20105323""}"
+cui:C0026516,umls_related:031690ed9482,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67393605""}"
+cui:C0026516,umls_related:772e34d06505,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66943517""}"
+cui:C0026516,umls_related:cd1d81d8e859,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R206933507""}"
+cui:C0026516,umls_related:d4497c841733,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20208941""}"
+cui:C0026516,umls_related:e91a7068d21b,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R206225401""}"
+cui:C0026516,umls_related:f26dc3e6446e,umls_api_relation,isa,1,C0026516,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20010568""}"
+cui:C0028765,umls_related:e43d725a9642,umls_api_relation,isa,1,C0028765,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67049145""}"
+cui:C0028765,umls_related:f897868ae659,umls_api_relation,isa,1,C0028765,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20261823""}"
+cui:C0037316,umls_related:22b143adf6cb,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20065843""}"
+cui:C0037316,umls_related:4a3acf9a84ce,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R175221086""}"
+cui:C0037316,umls_related:559505d6d551,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R193186238""}"
+cui:C0037316,umls_related:b4a33da79ae8,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66916255""}"
+cui:C0037316,umls_related:b5daffd62a24,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R194662638""}"
+cui:C0037316,umls_related:de991ff26852,umls_api_relation,isa,1,C0037316,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R174216106""}"
+cui:C0037438,umls_related:d172bac97a47,umls_api_relation,isa,1,C0037438,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R148300296""}"
+cui:C0038435,umls_related:20cc242bd564,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20008915""}"
+cui:C0038435,umls_related:3bce4f005dcb,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138518039""}"
+cui:C0038435,umls_related:49a4aa8daefc,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19831635""}"
+cui:C0038435,umls_related:54eb71130bec,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66797187""}"
+cui:C0038435,umls_related:632d3a894d31,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67365389""}"
+cui:C0038435,umls_related:679428b15b89,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R112354147""}"
+cui:C0038435,umls_related:8b7a32a31292,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20062318""}"
+cui:C0038435,umls_related:a639c496bfc8,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66827358""}"
+cui:C0038435,umls_related:d5ed5cb3c64f,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R111548759""}"
+cui:C0038435,umls_related:e6107828dd30,umls_api_relation,isa,1,C0038435,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R59189094""}"
+cui:C0085092,umls_related:47bcaf9abcbf,umls_api_relation,isa,1,C0085092,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20004294""}"
+cui:C0085092,umls_related:ae34ce4a9e59,umls_api_relation,isa,1,C0085092,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67398852""}"
+cui:C0085092,umls_related:afa5bed5ea39,umls_api_relation,isa,1,C0085092,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20041340""}"
+cui:C0085092,umls_related:b989f8866e14,umls_api_relation,isa,1,C0085092,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66723740""}"
+cui:C0185023,umls_related:016fc0ffdf7f,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66836333""}"
+cui:C0185023,umls_related:07e0ffe1d731,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66722548""}"
+cui:C0185023,umls_related:2425de1539a5,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R213005695""}"
+cui:C0185023,umls_related:60933dfd1ae4,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19906804""}"
+cui:C0185023,umls_related:79d2bbd0e423,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142318760""}"
+cui:C0185023,umls_related:b1bc4c420bef,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R217202274""}"
+cui:C0185023,umls_related:ce44b8055cc3,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138636505""}"
+cui:C0185023,umls_related:ceea69b1b4b2,umls_api_relation,isa,1,C0185023,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19986335""}"
+cui:C0204695,umls_related:25a8fac1b39f,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67389319""}"
+cui:C0204695,umls_related:3c8ff9ffb208,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138679238""}"
+cui:C0204695,umls_related:7d75f46ec338,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20004559""}"
+cui:C0204695,umls_related:bb09293dbed7,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R49777937""}"
+cui:C0204695,umls_related:c0868e45e068,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140010583""}"
+cui:C0204695,umls_related:cb735c2f16ca,umls_api_relation,isa,1,C0204695,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20134309""}"
+cui:C0205547,umls_related:08fcb54b8841,umls_api_relation,isa,1,C0205547,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138720658""}"
+cui:C0205547,umls_related:2fac27696cf3,umls_api_relation,isa,1,C0205547,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19961133""}"
+cui:C0205547,umls_related:96c6163568ca,umls_api_relation,isa,1,C0205547,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142598802""}"
+cui:C0205547,umls_related:e4ed1a1cb91d,umls_api_relation,isa,1,C0205547,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66706594""}"
+cui:C0231397,umls_related:0d8f68eb2a52,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66694442""}"
+cui:C0231397,umls_related:688b2c596615,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R42026236""}"
+cui:C0231397,umls_related:6f0b6098f8a4,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20225786""}"
+cui:C0231397,umls_related:a2b09ea98be6,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19992519""}"
+cui:C0231397,umls_related:f1e9e7ef80fd,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140088443""}"
+cui:C0231397,umls_related:f9eeb42813f2,umls_api_relation,isa,1,C0231397,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139685811""}"
+cui:C0232199,umls_related:17df09eb494d,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R148652117""}"
+cui:C0232199,umls_related:675339a2fb07,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142355527""}"
+cui:C0232199,umls_related:b75104e1c7bc,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R146795428""}"
+cui:C0232199,umls_related:bc356b598fba,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138921776""}"
+cui:C0232199,umls_related:cab8ea7a41d9,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66900896""}"
+cui:C0232199,umls_related:f4697aa6660d,umls_api_relation,isa,1,C0232199,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20046758""}"
+cui:C0233558,umls_related:04f5cfd5adeb,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67266192""}"
+cui:C0233558,umls_related:0c7c61a627ff,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142129386""}"
+cui:C0233558,umls_related:331a71a07ac9,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66691673""}"
+cui:C0233558,umls_related:c2cf48f7f2f8,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19860091""}"
+cui:C0233558,umls_related:d4efee424df4,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139368842""}"
+cui:C0233558,umls_related:d594f673c25a,umls_api_relation,isa,1,C0233558,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19971337""}"
+cui:C0270328,umls_related:2ba0056a1a17,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R133936682""}"
+cui:C0270328,umls_related:32de78d0ea52,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R42010703""}"
+cui:C0270328,umls_related:3a22f8f47110,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67042857""}"
+cui:C0270328,umls_related:79984ca9c851,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R31861046""}"
+cui:C0270328,umls_related:7bfe9a368a3d,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138520066""}"
+cui:C0270328,umls_related:7dd93b8b1219,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67486523""}"
+cui:C0270328,umls_related:8720aac735ec,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19866201""}"
+cui:C0270328,umls_related:a6dd7089cd17,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142370179""}"
+cui:C0270328,umls_related:d0032ddded0c,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140487057""}"
+cui:C0270328,umls_related:f0b3e8a37ab5,umls_api_relation,isa,1,C0270328,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R134823588""}"
+cui:C0312418,umls_related:b0f1e3c1f95f,umls_api_relation,isa,1,C0312418,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20170215""}"
+cui:C0312418,umls_related:f8552bf7c399,umls_api_relation,isa,1,C0312418,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67261626""}"
+cui:C0337782,umls_related:00446b468171,umls_api_relation,isa,1,C0337782,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66817758""}"
+cui:C0337782,umls_related:e3da2e5271fc,umls_api_relation,isa,1,C0337782,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20104676""}"
+cui:C0474450,umls_related:cd2d6fa4e10a,umls_api_relation,isa,1,C0474450,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20254157""}"
+cui:C0474450,umls_related:d70835720a33,umls_api_relation,isa,1,C0474450,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67275322""}"
+cui:C0554997,umls_related:8af3dcb5c1d7,umls_api_relation,isa,1,C0554997,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20054505""}"
+cui:C0554997,umls_related:a206f8a7bb00,umls_api_relation,isa,1,C0554997,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67172535""}"
+cui:C0556368,umls_related:674833fcc6c7,umls_api_relation,isa,1,C0556368,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20002643""}"
+cui:C0556368,umls_related:d367e00d352a,umls_api_relation,isa,1,C0556368,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66914492""}"
+cui:C0582766,umls_related:16f7d43c0682,umls_api_relation,isa,1,C0582766,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R225659106""}"
+cui:C0582766,umls_related:7089464a47c0,umls_api_relation,isa,1,C0582766,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R223569887""}"
+cui:C0582766,umls_related:9a6c242c1b00,umls_api_relation,isa,1,C0582766,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66828869""}"
+cui:C0582766,umls_related:b597dfd3cf75,umls_api_relation,isa,1,C0582766,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20208780""}"
+cui:C0600015,umls_related:669603959494,umls_api_relation,isa,1,C0600015,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142164403""}"
+cui:C0600015,umls_related:6bbf1920867d,umls_api_relation,isa,1,C0600015,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66721394""}"
+cui:C0600015,umls_related:791d4035138e,umls_api_relation,isa,1,C0600015,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19906763""}"
+cui:C0600015,umls_related:fff49206b994,umls_api_relation,isa,1,C0600015,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139571414""}"
+cui:C0684274,umls_related:6a320b114a87,umls_api_relation,isa,1,C0684274,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67395293""}"
+cui:C0684274,umls_related:d193d905043f,umls_api_relation,isa,1,C0684274,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19824670""}"
+cui:C1262477,umls_related:0e1121735dd7,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140449821""}"
+cui:C1262477,umls_related:109382b6f07d,umls_api_relation,isa,1,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R140093787""}"
+cui:C1262477,umls_related:23def00c7431,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20260797""}"
+cui:C1262477,umls_related:34756ca561f2,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142112165""}"
+cui:C1262477,umls_related:35a7495682f3,umls_api_relation,isa,1,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142373264""}"
+cui:C1262477,umls_related:3a49596966e2,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20260812""}"
+cui:C1262477,umls_related:4d3806d275a9,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R139531029""}"
+cui:C1262477,umls_related:a53ade7ac1eb,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R225674199""}"
+cui:C1262477,umls_related:a974b6389c02,umls_api_relation,isa,1,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138152687""}"
+cui:C1262477,umls_related:b29b64126ffd,umls_api_relation,isa,1,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142022758""}"
+cui:C1262477,umls_related:b5d0256000be,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142584570""}"
+cui:C1262477,umls_related:e8f78eee133e,umls_api_relation,isa,2,C1262477,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66816535""}"
+cui:C1277340,umls_related:d7e4e8a922fe,umls_api_relation,isa,1,C1277340,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67276446""}"
+cui:C1277340,umls_related:dd1bc4750a60,umls_api_relation,isa,1,C1277340,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19888795""}"
+cui:C1321018,umls_related:5ad8f7a517e0,umls_api_relation,isa,1,C1321018,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66693064""}"
+cui:C1321018,umls_related:63d25391108e,umls_api_relation,isa,1,C1321018,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66822250""}"
+cui:C1321018,umls_related:8781b62f807c,umls_api_relation,isa,1,C1321018,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19948160""}"
+cui:C1321018,umls_related:dcc87c61c969,umls_api_relation,isa,1,C1321018,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20266954""}"
+cui:C2945606,umls_related:04c248f3cf6f,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R207554974""}"
+cui:C2945606,umls_related:0aec18773da9,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R208143411""}"
+cui:C2945606,umls_related:16b3fccb7c8c,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67390121""}"
+cui:C2945606,umls_related:308bbf2c90db,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R217542282""}"
+cui:C2945606,umls_related:340f1c1cf309,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R142202274""}"
+cui:C2945606,umls_related:3c316b7ef3f8,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R207551456""}"
+cui:C2945606,umls_related:4149c8af2fd1,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R218363148""}"
+cui:C2945606,umls_related:433e603cc903,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R54868174""}"
+cui:C2945606,umls_related:5703cc971fbf,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R207537502""}"
+cui:C2945606,umls_related:5ec01c705cba,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138569037""}"
+cui:C2945606,umls_related:6b7d782f6d20,umls_api_relation,isa,2,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19976891""}"
+cui:C2945606,umls_related:713cf049e08e,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R207556162""}"
+cui:C2945606,umls_related:72738f9e9e06,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R208149320""}"
+cui:C2945606,umls_related:994551c3974b,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R208135239""}"
+cui:C2945606,umls_related:a5c187cfc178,umls_api_relation,isa,2,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R138434310""}"
+cui:C2945606,umls_related:b823f11308ef,umls_api_relation,isa,2,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R20105073""}"
+cui:C2945606,umls_related:b85f763c2e84,umls_api_relation,isa,2,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R66837138""}"
+cui:C2945606,umls_related:c8f564e1e1e6,umls_api_relation,isa,1,C2945606,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R208145779""}"
+cui:C2945764,umls_related:2cb00eebd5d7,umls_api_relation,isa,1,C2945764,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R19918285""}"
+cui:C2945764,umls_related:d96a5007cf5d,umls_api_relation,isa,1,C2945764,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R67392812""}"
+cui:C3164968,umls_related:5b7234f453ba,umls_api_relation,isa,1,C3164968,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R130616883""}"
+cui:C3164968,umls_related:968f19de91c8,umls_api_relation,isa,1,C3164968,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R126623058""}"
+cui:C4305298,umls_related:13d591f6b711,umls_api_relation,isa,1,C4305298,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R225594489""}"
+cui:C4305298,umls_related:153fa636ce65,umls_api_relation,isa,1,C4305298,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R229025403""}"
+cui:C4305298,umls_related:7db7bec36dc5,umls_api_relation,isa,1,C4305298,"{""relationLabel"": ""CHD"", ""rootSource"": ""SNOMEDCT_US"", ""ui"": ""R171238591""}"
+cui:C4305298,umls_related:a2d095b9dcc3,umls_api_relation,isa,1,C4305298,"{""relationLabel"": ""CHD"", ""rootSource"": ""SCTSPA"", ""ui"": ""R172222941""}"

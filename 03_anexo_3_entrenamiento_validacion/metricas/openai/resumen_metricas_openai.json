@@ -1,0 +1,252 @@
+{
+  "created_at": "2026-07-20T20:39:39.530548+00:00",
+  "raw_dir": "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw",
+  "jobs": [
+    {
+      "label": "final-eval",
+      "job_id": "ftjob-Fuim0igR71pYNWF78LBgJo0o",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-final-eval-v4:E3lWJdMF",
+      "trained_tokens": 3366220,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/final-eval/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 720,
+        "final_train_loss": 0.07396,
+        "final_valid_loss": null,
+        "final_full_valid_loss": null,
+        "best_valid_loss": null,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.9873,
+        "final_valid_accuracy": null,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": null,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "kfold-a",
+      "job_id": "ftjob-VPykogl85LSqdMQIHVVOPzEz",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-a-v4:E3lXX2wj",
+      "trained_tokens": 2686265,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/kfold-a/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 575,
+        "final_train_loss": 0.06796,
+        "final_valid_loss": 2.72401,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.17317,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.99072,
+        "final_valid_accuracy": 0.55078,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.7168,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "kfold-b",
+      "job_id": "ftjob-qrvzpKFQnhk71XWuPA1aqnJm",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-b-v4:E3lpek1q",
+      "trained_tokens": 2652345,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/kfold-b/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 575,
+        "final_train_loss": 0.06604,
+        "final_valid_loss": 2.25026,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.18185,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.99023,
+        "final_valid_accuracy": 0.66016,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.7041,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "kfold-c",
+      "job_id": "ftjob-NRtb5VMytOpwKcDd59wqFy7w",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-c-v4:E3lanYVX",
+      "trained_tokens": 2687570,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/kfold-c/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 575,
+        "final_train_loss": 0.07275,
+        "final_valid_loss": 2.69764,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.02756,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.98926,
+        "final_valid_accuracy": 0.64014,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.80225,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "kfold-d",
+      "job_id": "ftjob-fKMqgZ0PimzJF7kdZEqBZiss",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-d-v4:E3m0uMoS",
+      "trained_tokens": 2699240,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/kfold-d/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 575,
+        "final_train_loss": 0.07856,
+        "final_valid_loss": 2.39627,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.01795,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.98682,
+        "final_valid_accuracy": 0.65527,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.80127,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "kfold-e",
+      "job_id": "ftjob-mrrS3f2L4aJxymZqgG6pufzb",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-kfold-e-v4:E3mHhE5M",
+      "trained_tokens": 2739460,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/kfold-e/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 580,
+        "final_train_loss": 0.06295,
+        "final_valid_loss": 2.14547,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.14721,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.98926,
+        "final_valid_accuracy": 0.68359,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.71191,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "v2",
+      "job_id": "ftjob-rWh9NgUuyjAdLccGmTr8uNFd",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-trl6-v2:DujLM7Uk",
+      "trained_tokens": 3150845,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 1.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/v2/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 675,
+        "final_train_loss": 0.0348,
+        "final_valid_loss": 2.69178,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.18385,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.99414,
+        "final_valid_accuracy": 0.66064,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.69531,
+        "best_full_valid_accuracy": null
+      }
+    },
+    {
+      "label": "v3",
+      "job_id": "ftjob-U0P71CN80wZS0LnfT363AwpT",
+      "status": "succeeded",
+      "base_model": "gpt-4o-mini-2024-07-18",
+      "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:rasti:rasti-mie-umls-trl6-v3:E3cefV3n",
+      "trained_tokens": 2957525,
+      "hyperparameters": {
+        "n_epochs": 5,
+        "batch_size": 1,
+        "learning_rate_multiplier": 0.8
+      },
+      "csv_files": [
+        "08_evidencia_corfo/json/09_openai_finetuning_metrics/raw/v3/step_metrics.csv"
+      ],
+      "metrics": {
+        "final_step": 630,
+        "final_train_loss": 0.06688,
+        "final_valid_loss": 2.46103,
+        "final_full_valid_loss": null,
+        "best_valid_loss": 1.1991,
+        "best_full_valid_loss": null,
+        "final_train_accuracy": 0.99023,
+        "final_valid_accuracy": 0.65576,
+        "final_full_valid_accuracy": null,
+        "best_valid_accuracy": 0.69287,
+        "best_full_valid_accuracy": null
+      }
+    }
+  ],
+  "figures": [
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_final-eval_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_kfold-a_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_kfold-b_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_kfold-c_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_kfold-d_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_kfold-e_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_v2_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/curva_v3_loss_accuracy.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/figura_01_loss_validacion_por_entrenamiento.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/figura_02_accuracy_validacion_por_entrenamiento.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/figura_03_kfold_loss_validacion.png",
+    "08_evidencia_corfo/graficos/09_openai_finetuning_metrics/figura_04_kfold_mejor_loss_validacion.png"
+  ]
+}

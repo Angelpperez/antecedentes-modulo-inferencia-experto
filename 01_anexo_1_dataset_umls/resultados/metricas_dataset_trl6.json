@@ -1,0 +1,276 @@
+{
+  "created_at": "2026-06-25T14:50:46.459383+00:00",
+  "dataset_files": [
+    "05_dataset_jsonl_openai/01_base_real/casos30_tool_calls.jsonl",
+    "05_dataset_jsonl_openai/01_base_real/psicologos_tool_calls.jsonl",
+    "05_dataset_jsonl_openai/01_base_real/psicologos2_tool_calls.jsonl"
+  ],
+  "dataset_metrics": {
+    "examples_total": 66,
+    "parse_errors": 0,
+    "by_dataset_file": {
+      "05_dataset_jsonl_openai/01_base_real/casos30_tool_calls.jsonl": 29,
+      "05_dataset_jsonl_openai/01_base_real/psicologos_tool_calls.jsonl": 17,
+      "05_dataset_jsonl_openai/01_base_real/psicologos2_tool_calls.jsonl": 20
+    },
+    "unique_case_ids": 60,
+    "tool_name_valid_rate": 1.0,
+    "six_strategies_rate": 1.0,
+    "most_relevant_rate": 1.0,
+    "application_order_rate": 1.0,
+    "traceability_rate": 1.0,
+    "user_words": {
+      "min": 184,
+      "mean": 603.4545454545455,
+      "median": 700.5,
+      "max": 952
+    },
+    "user_characters": {
+      "min": 1006,
+      "mean": 3616.712121212121,
+      "median": 4196.5,
+      "max": 5754
+    },
+    "strategy_words": {
+      "mean": 158.61363636363637,
+      "median": 169.0,
+      "total": 62811
+    }
+  },
+  "parse_errors": [],
+  "term_metrics": {
+    "examples_processed": 46,
+    "examples_with_terms": 46,
+    "term_coverage_rate": 1.0,
+    "unique_terms_detected": 42,
+    "total_term_occurrences": 2088,
+    "terms_per_example": {
+      "mean": 10.630434782608695,
+      "median": 10.0,
+      "min": 5,
+      "max": 23
+    },
+    "categories_per_example": {
+      "mean": 4.217391304347826,
+      "median": 4.0,
+      "min": 2,
+      "max": 5
+    },
+    "category_occurrences": {
+      "vinculo_y_apoyo": 1228,
+      "recursos_simbolicos": 118,
+      "regulacion_emocional": 343,
+      "transiciones_y_rutinas": 221,
+      "desarrollo_y_autonomia": 178
+    },
+    "category_entropy": 1.758471331304522,
+    "top_terms": [
+      [
+        "niño",
+        441
+      ],
+      [
+        "familia",
+        308
+      ],
+      [
+        "niña",
+        262
+      ],
+      [
+        "juego",
+        118
+      ],
+      [
+        "miedo",
+        104
+      ],
+      [
+        "identidad",
+        92
+      ],
+      [
+        "vínculo",
+        83
+      ],
+      [
+        "niños",
+        82
+      ],
+      [
+        "ansiedad",
+        79
+      ],
+      [
+        "cambio",
+        61
+      ],
+      [
+        "ritual",
+        47
+      ],
+      [
+        "rutina",
+        42
+      ],
+      [
+        "frustración",
+        37
+      ],
+      [
+        "pertenencia",
+        37
+      ],
+      [
+        "sensibilidad",
+        31
+      ],
+      [
+        "autonomía",
+        26
+      ],
+      [
+        "separación",
+        25
+      ],
+      [
+        "contención",
+        23
+      ],
+      [
+        "transición",
+        22
+      ],
+      [
+        "tristeza",
+        20
+      ]
+    ]
+  },
+  "umls_metrics": {
+    "status": "completo",
+    "terms_total": 711,
+    "mapped_terms": 704,
+    "mapping_coverage_rate": 0.9901547116736991,
+    "raw_candidates_total": 4423,
+    "raw_candidate_occurrences_total": 82130,
+    "selected_candidates_total": 2029,
+    "term_catalog_terms": 60,
+    "unique_cuis": 137,
+    "top_cuis": [
+      [
+        "C0008059",
+        118
+      ],
+      [
+        "C6022365",
+        118
+      ],
+      [
+        "C0337541",
+        118
+      ],
+      [
+        "C0015576",
+        66
+      ],
+      [
+        "C0015618",
+        66
+      ],
+      [
+        "C0015341",
+        66
+      ],
+      [
+        "C0032214",
+        42
+      ],
+      [
+        "C0032216",
+        42
+      ],
+      [
+        "C0600138",
+        42
+      ],
+      [
+        "C0231397",
+        42
+      ],
+      [
+        "C0231402",
+        42
+      ],
+      [
+        "C0582763",
+        41
+      ],
+      [
+        "C0015726",
+        35
+      ],
+      [
+        "C0455738",
+        35
+      ],
+      [
+        "C0395004",
+        35
+      ],
+      [
+        "C0037400",
+        33
+      ],
+      [
+        "C0429199",
+        33
+      ],
+      [
+        "C0086739",
+        33
+      ],
+      [
+        "C0185023",
+        32
+      ],
+      [
+        "C0562561",
+        32
+      ]
+    ],
+    "semantic_types": {
+      "Age Group": 118,
+      "Social Behavior": 177,
+      "Family Group": 250,
+      "Daily or Recreational Activity": 42,
+      "Therapeutic or Preventive Procedure": 198,
+      "Finding": 556,
+      "Mental Process": 287,
+      "Health Care Activity": 95,
+      "Qualitative Concept": 85,
+      "Individual Behavior": 70,
+      "Idea or Concept": 110,
+      "Sign or Symptom": 23,
+      "Behavior": 13,
+      "Mental or Behavioral Dysfunction": 5
+    },
+    "blocked_semantic_types_present": {},
+    "blocked_type_clear": true,
+    "pathology_semantic_total": 5,
+    "process_finding_semantic_total": 866,
+    "pathology_to_process_finding_ratio": 0.005773672055427252,
+    "clinical_anchor_count": 5,
+    "clinical_anchor_violations": [],
+    "clinical_anchor_valid": true,
+    "audit_discarded_total": 9624,
+    "audit_by_rule": {
+      "rerank_not_selected": 3007,
+      "rerank_pathology_deprioritized": 1262,
+      "source_filter": 3530,
+      "source_or_semantic_query_filter": 1495,
+      "semantic_blocklist": 327,
+      "sin_candidato": 3
+    }
+  }
+}

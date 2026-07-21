@@ -1,0 +1,635 @@
+{
+  "created_at": "2026-07-20T09:55:14.007061+00:00",
+  "purpose": "Paquete K-Fold v3 para CORFO: 5 folds por source_case_id sobre desarrollo 144, retencion externa separada y datasets finales.",
+  "seed": 20260314,
+  "source_files": {
+    "development_144": "05_dataset_jsonl_openai/07_openai_ready_train_full/train.jsonl",
+    "retencion_12": "05_dataset_jsonl_openai/08_corfo_final_finetune/retencion_externa_reservada.jsonl",
+    "metadata": "03_mapeo_umls_cuis_sinonimos/05_base_operativa_rasti/knowledge_base_examples_156.jsonl"
+  },
+  "outputs": {
+    "folds_dir": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds",
+    "train_full_development_144": "05_dataset_jsonl_openai/09_corfo_kfold_v3/final/train_full_development_144.jsonl",
+    "train_full_156_post_retencion_eval": "05_dataset_jsonl_openai/09_corfo_kfold_v3/final/train_full_156_post_retencion_eval.jsonl",
+    "retencion_externa_reservada": "05_dataset_jsonl_openai/09_corfo_kfold_v3/retencion/retencion_externa_reservada.jsonl"
+  },
+  "scope": {
+    "development": {
+      "rows": 144,
+      "source_case_ids": 50,
+      "profiles": {
+        "mie_balanceado": 45,
+        "real_enriquecido": 54,
+        "umls_sinonimos_controlados": 45
+      },
+      "source_prefixes": {
+        "casos": 64,
+        "psicologos": 35,
+        "psicologos2": 45
+      },
+      "case_ids": [
+        "casos_30_001",
+        "casos_30_002",
+        "casos_30_003",
+        "casos_30_004",
+        "casos_30_005",
+        "casos_30_006",
+        "casos_30_007",
+        "casos_30_010",
+        "casos_30_012",
+        "casos_30_013",
+        "casos_30_014",
+        "casos_30_016",
+        "casos_30_017",
+        "casos_30_018",
+        "casos_30_019",
+        "casos_30_020",
+        "casos_30_021",
+        "casos_30_024",
+        "casos_30_025",
+        "casos_30_026",
+        "casos_30_027",
+        "casos_30_028",
+        "casos_30_029",
+        "casos_30_030",
+        "psicologos2_001",
+        "psicologos2_002",
+        "psicologos2_003",
+        "psicologos2_004",
+        "psicologos2_005",
+        "psicologos2_006",
+        "psicologos2_007",
+        "psicologos2_008",
+        "psicologos2_010",
+        "psicologos2_012",
+        "psicologos2_013",
+        "psicologos2_014",
+        "psicologos2_016",
+        "psicologos2_017",
+        "psicologos2_018",
+        "psicologos2_019",
+        "psicologos2_020",
+        "psicologos_001",
+        "psicologos_002",
+        "psicologos_003",
+        "psicologos_004",
+        "psicologos_005",
+        "psicologos_006",
+        "psicologos_007",
+        "psicologos_010",
+        "psicologos_012"
+      ]
+    },
+    "retencion": {
+      "rows": 12,
+      "source_case_ids": 10,
+      "profiles": {
+        "real_enriquecido": 12
+      },
+      "source_prefixes": {
+        "casos": 5,
+        "psicologos": 4,
+        "psicologos2": 3
+      },
+      "case_ids": [
+        "casos_30_009",
+        "casos_30_011",
+        "casos_30_015",
+        "casos_30_022",
+        "casos_30_023",
+        "psicologos2_009",
+        "psicologos2_011",
+        "psicologos2_015",
+        "psicologos_009",
+        "psicologos_011"
+      ]
+    },
+    "development_retencion_group_overlap": []
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_01/train.jsonl",
+        "rows": 115,
+        "bytes": 2445876,
+        "sha256": "7463EE0E6E3A0F30F2DE9D2387BF38AC50DBCAD53A3ECE09752811BF3D2FC98E"
+      },
+      "validation_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_01/validation.jsonl",
+        "rows": 29,
+        "bytes": 614838,
+        "sha256": "F7AB2D7704CB9AFB7561D21FEAE16F07B9C8BF907499BE8B70F51FF041C8E8FC"
+      },
+      "train": {
+        "rows": 115,
+        "source_case_ids": 42,
+        "profiles": {
+          "mie_balanceado": 36,
+          "real_enriquecido": 43,
+          "umls_sinonimos_controlados": 36
+        },
+        "source_prefixes": {
+          "casos": 51,
+          "psicologos": 22,
+          "psicologos2": 42
+        },
+        "case_ids": [
+          "casos_30_001",
+          "casos_30_002",
+          "casos_30_003",
+          "casos_30_004",
+          "casos_30_005",
+          "casos_30_007",
+          "casos_30_010",
+          "casos_30_012",
+          "casos_30_013",
+          "casos_30_014",
+          "casos_30_017",
+          "casos_30_018",
+          "casos_30_019",
+          "casos_30_020",
+          "casos_30_021",
+          "casos_30_026",
+          "casos_30_027",
+          "casos_30_028",
+          "casos_30_029",
+          "psicologos2_001",
+          "psicologos2_002",
+          "psicologos2_003",
+          "psicologos2_004",
+          "psicologos2_005",
+          "psicologos2_007",
+          "psicologos2_008",
+          "psicologos2_010",
+          "psicologos2_012",
+          "psicologos2_013",
+          "psicologos2_014",
+          "psicologos2_016",
+          "psicologos2_017",
+          "psicologos2_018",
+          "psicologos2_019",
+          "psicologos2_020",
+          "psicologos_002",
+          "psicologos_003",
+          "psicologos_004",
+          "psicologos_005",
+          "psicologos_006",
+          "psicologos_007",
+          "psicologos_010"
+        ]
+      },
+      "validation": {
+        "rows": 29,
+        "source_case_ids": 8,
+        "profiles": {
+          "mie_balanceado": 9,
+          "real_enriquecido": 11,
+          "umls_sinonimos_controlados": 9
+        },
+        "source_prefixes": {
+          "casos": 13,
+          "psicologos": 13,
+          "psicologos2": 3
+        },
+        "case_ids": [
+          "casos_30_006",
+          "casos_30_016",
+          "casos_30_024",
+          "casos_30_025",
+          "casos_30_030",
+          "psicologos2_006",
+          "psicologos_001",
+          "psicologos_012"
+        ]
+      },
+      "group_overlap": [],
+      "leakage": false
+    },
+    {
+      "fold": 2,
+      "train_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_02/train.jsonl",
+        "rows": 115,
+        "bytes": 2411051,
+        "sha256": "A16288F5A0F9C95863AE2CC89C32504790CBCA0DBE482C96B205FA670DF5FB55"
+      },
+      "validation_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_02/validation.jsonl",
+        "rows": 29,
+        "bytes": 649663,
+        "sha256": "3173B5ED49917A2E840D65C9B4E84281A7EF7BF814E320A53DE05C685832603A"
+      },
+      "train": {
+        "rows": 115,
+        "source_case_ids": 40,
+        "profiles": {
+          "mie_balanceado": 36,
+          "real_enriquecido": 43,
+          "umls_sinonimos_controlados": 36
+        },
+        "source_prefixes": {
+          "casos": 51,
+          "psicologos": 28,
+          "psicologos2": 36
+        },
+        "case_ids": [
+          "casos_30_001",
+          "casos_30_002",
+          "casos_30_003",
+          "casos_30_004",
+          "casos_30_006",
+          "casos_30_007",
+          "casos_30_010",
+          "casos_30_012",
+          "casos_30_013",
+          "casos_30_016",
+          "casos_30_017",
+          "casos_30_018",
+          "casos_30_020",
+          "casos_30_024",
+          "casos_30_025",
+          "casos_30_026",
+          "casos_30_027",
+          "casos_30_028",
+          "casos_30_030",
+          "psicologos2_001",
+          "psicologos2_002",
+          "psicologos2_003",
+          "psicologos2_004",
+          "psicologos2_006",
+          "psicologos2_007",
+          "psicologos2_008",
+          "psicologos2_010",
+          "psicologos2_012",
+          "psicologos2_014",
+          "psicologos2_016",
+          "psicologos2_017",
+          "psicologos2_019",
+          "psicologos2_020",
+          "psicologos_001",
+          "psicologos_002",
+          "psicologos_003",
+          "psicologos_006",
+          "psicologos_007",
+          "psicologos_010",
+          "psicologos_012"
+        ]
+      },
+      "validation": {
+        "rows": 29,
+        "source_case_ids": 10,
+        "profiles": {
+          "mie_balanceado": 9,
+          "real_enriquecido": 11,
+          "umls_sinonimos_controlados": 9
+        },
+        "source_prefixes": {
+          "casos": 13,
+          "psicologos": 7,
+          "psicologos2": 9
+        },
+        "case_ids": [
+          "casos_30_005",
+          "casos_30_014",
+          "casos_30_019",
+          "casos_30_021",
+          "casos_30_029",
+          "psicologos2_005",
+          "psicologos2_013",
+          "psicologos2_018",
+          "psicologos_004",
+          "psicologos_005"
+        ]
+      },
+      "group_overlap": [],
+      "leakage": false
+    },
+    {
+      "fold": 3,
+      "train_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_03/train.jsonl",
+        "rows": 115,
+        "bytes": 2445615,
+        "sha256": "18E6157037822C17B351A3C625C09FF3AE1242DC350EC401E6C406492B28EDFB"
+      },
+      "validation_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_03/validation.jsonl",
+        "rows": 29,
+        "bytes": 615099,
+        "sha256": "EC5A34D18E0EEB6919C6A0B35D52A807063A48042A5EA04D19E4F7CF76995898"
+      },
+      "train": {
+        "rows": 115,
+        "source_case_ids": 39,
+        "profiles": {
+          "mie_balanceado": 36,
+          "real_enriquecido": 43,
+          "umls_sinonimos_controlados": 36
+        },
+        "source_prefixes": {
+          "casos": 51,
+          "psicologos": 29,
+          "psicologos2": 35
+        },
+        "case_ids": [
+          "casos_30_001",
+          "casos_30_002",
+          "casos_30_004",
+          "casos_30_005",
+          "casos_30_006",
+          "casos_30_007",
+          "casos_30_010",
+          "casos_30_014",
+          "casos_30_016",
+          "casos_30_017",
+          "casos_30_018",
+          "casos_30_019",
+          "casos_30_021",
+          "casos_30_024",
+          "casos_30_025",
+          "casos_30_026",
+          "casos_30_027",
+          "casos_30_029",
+          "casos_30_030",
+          "psicologos2_001",
+          "psicologos2_002",
+          "psicologos2_004",
+          "psicologos2_005",
+          "psicologos2_006",
+          "psicologos2_007",
+          "psicologos2_008",
+          "psicologos2_012",
+          "psicologos2_013",
+          "psicologos2_014",
+          "psicologos2_016",
+          "psicologos2_018",
+          "psicologos2_020",
+          "psicologos_001",
+          "psicologos_002",
+          "psicologos_004",
+          "psicologos_005",
+          "psicologos_006",
+          "psicologos_007",
+          "psicologos_012"
+        ]
+      },
+      "validation": {
+        "rows": 29,
+        "source_case_ids": 11,
+        "profiles": {
+          "mie_balanceado": 9,
+          "real_enriquecido": 11,
+          "umls_sinonimos_controlados": 9
+        },
+        "source_prefixes": {
+          "casos": 13,
+          "psicologos": 6,
+          "psicologos2": 10
+        },
+        "case_ids": [
+          "casos_30_003",
+          "casos_30_012",
+          "casos_30_013",
+          "casos_30_020",
+          "casos_30_028",
+          "psicologos2_003",
+          "psicologos2_010",
+          "psicologos2_017",
+          "psicologos2_019",
+          "psicologos_003",
+          "psicologos_010"
+        ]
+      },
+      "group_overlap": [],
+      "leakage": false
+    },
+    {
+      "fold": 4,
+      "train_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_04/train.jsonl",
+        "rows": 115,
+        "bytes": 2448656,
+        "sha256": "98EF655933CAF87F82A190A8C0C6D1E2854B92E46BF9E44BFDC467A9AB4BC37D"
+      },
+      "validation_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_04/validation.jsonl",
+        "rows": 29,
+        "bytes": 612058,
+        "sha256": "ED76211EDA3576EA7C314523D38A441FD96EE1C70076DE00034692CC79E22836"
+      },
+      "train": {
+        "rows": 115,
+        "source_case_ids": 39,
+        "profiles": {
+          "mie_balanceado": 36,
+          "real_enriquecido": 43,
+          "umls_sinonimos_controlados": 36
+        },
+        "source_prefixes": {
+          "casos": 51,
+          "psicologos": 29,
+          "psicologos2": 35
+        },
+        "case_ids": [
+          "casos_30_001",
+          "casos_30_003",
+          "casos_30_005",
+          "casos_30_006",
+          "casos_30_007",
+          "casos_30_012",
+          "casos_30_013",
+          "casos_30_014",
+          "casos_30_016",
+          "casos_30_017",
+          "casos_30_019",
+          "casos_30_020",
+          "casos_30_021",
+          "casos_30_024",
+          "casos_30_025",
+          "casos_30_026",
+          "casos_30_028",
+          "casos_30_029",
+          "casos_30_030",
+          "psicologos2_001",
+          "psicologos2_003",
+          "psicologos2_004",
+          "psicologos2_005",
+          "psicologos2_006",
+          "psicologos2_007",
+          "psicologos2_010",
+          "psicologos2_013",
+          "psicologos2_014",
+          "psicologos2_017",
+          "psicologos2_018",
+          "psicologos2_019",
+          "psicologos2_020",
+          "psicologos_001",
+          "psicologos_003",
+          "psicologos_004",
+          "psicologos_005",
+          "psicologos_006",
+          "psicologos_010",
+          "psicologos_012"
+        ]
+      },
+      "validation": {
+        "rows": 29,
+        "source_case_ids": 11,
+        "profiles": {
+          "mie_balanceado": 9,
+          "real_enriquecido": 11,
+          "umls_sinonimos_controlados": 9
+        },
+        "source_prefixes": {
+          "casos": 13,
+          "psicologos": 6,
+          "psicologos2": 10
+        },
+        "case_ids": [
+          "casos_30_002",
+          "casos_30_004",
+          "casos_30_010",
+          "casos_30_018",
+          "casos_30_027",
+          "psicologos2_002",
+          "psicologos2_008",
+          "psicologos2_012",
+          "psicologos2_016",
+          "psicologos_002",
+          "psicologos_007"
+        ]
+      },
+      "group_overlap": [],
+      "leakage": false
+    },
+    {
+      "fold": 5,
+      "train_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_05/train.jsonl",
+        "rows": 116,
+        "bytes": 2491658,
+        "sha256": "C1F282C33FAA447A87AD78B1263AD893BEDE49756FBE5A5AFC562888924100A0"
+      },
+      "validation_file": {
+        "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/folds/fold_05/validation.jsonl",
+        "rows": 28,
+        "bytes": 569056,
+        "sha256": "D433861187494A9AEF764ECD9AE9D8D3527F15F17CD655BD0D33E86F380BC337"
+      },
+      "train": {
+        "rows": 116,
+        "source_case_ids": 40,
+        "profiles": {
+          "mie_balanceado": 36,
+          "real_enriquecido": 44,
+          "umls_sinonimos_controlados": 36
+        },
+        "source_prefixes": {
+          "casos": 52,
+          "psicologos": 32,
+          "psicologos2": 32
+        },
+        "case_ids": [
+          "casos_30_002",
+          "casos_30_003",
+          "casos_30_004",
+          "casos_30_005",
+          "casos_30_006",
+          "casos_30_010",
+          "casos_30_012",
+          "casos_30_013",
+          "casos_30_014",
+          "casos_30_016",
+          "casos_30_018",
+          "casos_30_019",
+          "casos_30_020",
+          "casos_30_021",
+          "casos_30_024",
+          "casos_30_025",
+          "casos_30_027",
+          "casos_30_028",
+          "casos_30_029",
+          "casos_30_030",
+          "psicologos2_002",
+          "psicologos2_003",
+          "psicologos2_005",
+          "psicologos2_006",
+          "psicologos2_008",
+          "psicologos2_010",
+          "psicologos2_012",
+          "psicologos2_013",
+          "psicologos2_016",
+          "psicologos2_017",
+          "psicologos2_018",
+          "psicologos2_019",
+          "psicologos_001",
+          "psicologos_002",
+          "psicologos_003",
+          "psicologos_004",
+          "psicologos_005",
+          "psicologos_007",
+          "psicologos_010",
+          "psicologos_012"
+        ]
+      },
+      "validation": {
+        "rows": 28,
+        "source_case_ids": 10,
+        "profiles": {
+          "mie_balanceado": 9,
+          "real_enriquecido": 10,
+          "umls_sinonimos_controlados": 9
+        },
+        "source_prefixes": {
+          "casos": 12,
+          "psicologos": 3,
+          "psicologos2": 13
+        },
+        "case_ids": [
+          "casos_30_001",
+          "casos_30_007",
+          "casos_30_017",
+          "casos_30_026",
+          "psicologos2_001",
+          "psicologos2_004",
+          "psicologos2_007",
+          "psicologos2_014",
+          "psicologos2_020",
+          "psicologos_006"
+        ]
+      },
+      "group_overlap": [],
+      "leakage": false
+    }
+  ],
+  "final_files": {
+    "train_full_development_144": {
+      "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/final/train_full_development_144.jsonl",
+      "rows": 144,
+      "bytes": 3060714,
+      "sha256": "4105F2A934CD6D439D66C29E97E3DDBE722D216DFF93C4D03AC0BA4B34ECE5E5"
+    },
+    "train_full_156_post_retencion_eval": {
+      "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/final/train_full_156_post_retencion_eval.jsonl",
+      "rows": 156,
+      "bytes": 3341092,
+      "sha256": "D1C9212B7CC231A8A90BC937288302636EE193BC05682DA211AC36FF6C4A4141"
+    },
+    "retencion_externa_reservada": {
+      "path": "05_dataset_jsonl_openai/09_corfo_kfold_v3/retencion/retencion_externa_reservada.jsonl",
+      "rows": 12,
+      "bytes": 280378,
+      "sha256": "EF54CB13CCD7885029A156DDC3009E89083BB2ADDFD5078A7AF3D4C491CF8868"
+    }
+  },
+  "recommended_kfold_hyperparameters": {
+    "base_model": "gpt-4o-mini-2024-07-18",
+    "method": "supervised",
+    "n_epochs": 5,
+    "batch_size": 1,
+    "learning_rate_multiplier": 0.8,
+    "seed": 20260314,
+    "rationale": "Misma configuracion general de v3 para validar por folds la mejora respecto de v2; menor LR multiplier que v2 reduce sobreajuste relativo."
+  }
+}

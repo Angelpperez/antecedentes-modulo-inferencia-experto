@@ -1,0 +1,217 @@
+{
+  "generado_en": "2026-07-21T19:34:58.676230+00:00",
+  "fuentes": {
+    "manifiesto": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_manifest.json",
+    "catalogo": "03_mapeo_umls_cuis_sinonimos/02_api_saneado/umls_api_term_catalog.json"
+  },
+  "fuentes_umls_permitidas": [
+    "SNOMEDCT_US",
+    "SCTSPA",
+    "MSH",
+    "MSHSPA",
+    "MEDLINEPLUS"
+  ],
+  "fuentes_umls_excluidas": [
+    "NCBI",
+    "NCBI_TAXONOMY",
+    "CHV"
+  ],
+  "tipos_semanticos_permitidos": [
+    "Age Group",
+    "Behavior",
+    "Daily or Recreational Activity",
+    "Disease or Syndrome",
+    "Family Group",
+    "Finding",
+    "Health Care Activity",
+    "Idea or Concept",
+    "Individual Behavior",
+    "Mental Process",
+    "Mental or Behavioral Dysfunction",
+    "Qualitative Concept",
+    "Sign or Symptom",
+    "Social Behavior",
+    "Therapeutic or Preventive Procedure"
+  ],
+  "tipos_semanticos_bloqueados": [
+    "Amphibian",
+    "Animal",
+    "Bacterium",
+    "Bird",
+    "Fish",
+    "Fungus",
+    "Human-caused Phenomenon or Process",
+    "Mammal",
+    "Natural Phenomenon or Process",
+    "Organic Chemical",
+    "Pharmacologic Substance",
+    "Plant",
+    "Reptile",
+    "Virus"
+  ],
+  "regla_antipatologizacion": "Si existe candidato de proceso/hallazgo, se descartan candidatos patológicos para ese término. Si no existe, los CUIs patológicos retenidos quedan marcados como clinical_anchor_only.",
+  "nota_puntaje": "La búsqueda REST de UMLS no expone un score numérico estable; se conserva match_score si viene en la respuesta y match_rank como criterio auditable.",
+  "resumen_catalogo": {
+    "terminos_unicos": 60,
+    "candidatos_crudos_promedio_por_termino": 73.71666666666667,
+    "candidatos_seleccionados_promedio_por_termino": 2.566666666666667,
+    "candidatos_descartados_promedio_por_termino": 160.4,
+    "terminos_sin_cui_aceptado_en_catalogo": [
+      {
+        "termino": "conducta desafiante",
+        "consulta_umls": "oppositional behavior",
+        "candidatos_crudos": 0,
+        "candidatos_seleccionados": 0,
+        "candidatos_descartados": 4,
+        "sin_cui_aceptado": true
+      },
+      {
+        "termino": "hábitos de estudio",
+        "consulta_umls": "study habits",
+        "candidatos_crudos": 0,
+        "candidatos_seleccionados": 0,
+        "candidatos_descartados": 5,
+        "sin_cui_aceptado": true
+      },
+      {
+        "termino": "validación emocional",
+        "consulta_umls": "emotional validation",
+        "candidatos_crudos": 0,
+        "candidatos_seleccionados": 0,
+        "candidatos_descartados": 1,
+        "sin_cui_aceptado": true
+      }
+    ],
+    "terminos_con_mas_candidatos_crudos": [
+      {
+        "termino": "alimentación",
+        "consulta_umls": "feeding",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 324,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "cambio",
+        "consulta_umls": "cambio",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 295,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "familia",
+        "consulta_umls": "familia",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 392,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "infancia",
+        "consulta_umls": "childhood",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 353,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "miedo",
+        "consulta_umls": "fear",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 295,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "niña",
+        "consulta_umls": "child",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 323,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "niñas",
+        "consulta_umls": "child",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 323,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "niño",
+        "consulta_umls": "child",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 323,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "niños",
+        "consulta_umls": "child",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 323,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "pérdida",
+        "consulta_umls": "loss",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 314,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "sueño",
+        "consulta_umls": "sleep",
+        "candidatos_crudos": 200,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 329,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "prematurez",
+        "consulta_umls": "prematurity",
+        "candidatos_crudos": 188,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 306,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "crianza",
+        "consulta_umls": "parenting",
+        "candidatos_crudos": 179,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 308,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "estrés",
+        "consulta_umls": "stress",
+        "candidatos_crudos": 176,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 319,
+        "sin_cui_aceptado": false
+      },
+      {
+        "termino": "estado de ánimo",
+        "consulta_umls": "mood",
+        "candidatos_crudos": 171,
+        "candidatos_seleccionados": 3,
+        "candidatos_descartados": 296,
+        "sin_cui_aceptado": false
+      }
+    ],
+    "reglas_descartes_en_catalogo": {
+      "source_filter": 3530,
+      "source_or_semantic_query_filter": 1495,
+      "rerank_pathology_deprioritized": 1262,
+      "rerank_not_selected": 3007,
+      "semantic_blocklist": 327,
+      "sin_candidato": 3
+    }
+  },
+  "lectura_para_informe": "El saneamiento UMLS restringió las búsquedas a fuentes y tipos semánticos compatibles con el dominio psicoeducativo infantil. Luego se seleccionaron hasta tres candidatos por término, priorizando procesos, hallazgos y conceptos de apoyo antes que anclas patologizantes."
+}
