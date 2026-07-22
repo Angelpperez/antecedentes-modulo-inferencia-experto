@@ -18,37 +18,37 @@ Anexo 1,1.3,01_anexo_1_dataset_umls/resultados/politica_saneamiento_umls.json,js
 Anexo 1,1.8,01_anexo_1_dataset_umls/resultados/metricas_dataset_trl6.json,json,Metricas de composicion y calidad del dataset base.
 Anexo 1,1.6,01_anexo_1_dataset_umls/resultados/metricas_aumento_controlado.json,json,Metricas de aumento controlado y balance de perfiles.
 Anexo 1,1.8,01_anexo_1_dataset_umls/scripts/validar_anexo_1_dataset_umls.py,python,"Script de validacion de conteos, grafo y cobertura UMLS del Anexo 1."
-Anexo 3,"3.3, 3.4",03_anexo_3_entrenamiento_validacion/datos/manifest_particiones_groupkfold.json,json,"Manifest de particiones GroupKFold, desarrollo y retencion externa."
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_a_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold A.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_a_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold A.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_b_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold B.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_b_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold B.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_c_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold C.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_c_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold C.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_d_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold D.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_d_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold D.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_e_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold E.
-Anexo 3,3.4,03_anexo_3_entrenamiento_validacion/datos/kfold/fold_e_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold E.
-Anexo 3,"3.5, 3.7",03_anexo_3_entrenamiento_validacion/datos/final/dataset_entrenamiento_desarrollo_144_saneado.jsonl,jsonl,Dataset final de desarrollo usado para entrenar el modelo de evaluacion.
-Anexo 3,3.7,03_anexo_3_entrenamiento_validacion/datos/final/dataset_completo_posterior_156_saneado.jsonl,jsonl,Dataset completo consolidado posterior a la evaluacion de retencion.
-Anexo 3,3.7,03_anexo_3_entrenamiento_validacion/datos/retencion/conjunto_retencion_externa_12_saneado.jsonl,jsonl,Conjunto externo reservado para evaluacion comparativa.
-Anexo 3,"3.5, 3.6",03_anexo_3_entrenamiento_validacion/metricas/openai/jobs_entrenamiento_openai.json,json,Identificadores de entrenamiento y modelos finales.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/resumen_metricas_openai.json,json,Resumen de metricas descargadas desde OpenAI.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_v2.csv,csv,Metricas por paso del entrenamiento v2.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_v3.csv,csv,Metricas por paso del entrenamiento v3.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_final_eval.csv,csv,Metricas por paso del entrenamiento final_eval.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_a.csv,csv,Metricas por paso del entrenamiento kfold_a.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_b.csv,csv,Metricas por paso del entrenamiento kfold_b.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_c.csv,csv,Metricas por paso del entrenamiento kfold_c.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_d.csv,csv,Metricas por paso del entrenamiento kfold_d.
-Anexo 3,"3.6, 3.7",03_anexo_3_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_e.csv,csv,Metricas por paso del entrenamiento kfold_e.
-Anexo 3,3.7,03_anexo_3_entrenamiento_validacion/metricas/evaluacion/metricas_comparativas_retencion.json,json,"Metricas F1, ROUGE, DCS e inferencia estadistica sobre retencion externa."
-Anexo 3,"3.4, 3.6, 3.7",03_anexo_3_entrenamiento_validacion/scripts/validar_anexo_3_entrenamiento.py,python,"Script de validacion de particiones, metricas OpenAI y evaluacion externa."
-Anexo 4,4.3,04_anexo_4_operacion_resultados/datos/tiempos_redaccion_vs_generacion.csv,csv,Datos agregados de tiempos de redaccion manual y generacion automatizada.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/votos_preferencia_ciega_anonimizados.csv,csv,Votos anonimizados de la comparacion ciega humano contra modelo.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/rubrica_preferencia_ciega_anonimizada.csv,csv,Puntajes anonimizados de rubrica por alternativa evaluada.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_preferencia_modelo_vs_estrategia_real.csv,csv,Resumen de preferencia entre modelo y estrategia real.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_resultado_por_tipo_modelo.csv,csv,Resultado separado por tipo de modelo comparado contra estrategia real.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_rubrica_preferencia_ciega.csv,csv,Promedios y dispersion de la rubrica por tipo de respuesta.
-Anexo 4,4.5,04_anexo_4_operacion_resultados/datos/resumen_diseno_votacion_ciega.csv,csv,Conteos de diseno de la votacion ciega anonimizados.
-Anexo 4,"4.3, 4.5",04_anexo_4_operacion_resultados/scripts/validar_anexo_4_operacion.py,python,Script de validacion de tiempos y preferencia ciega.
+Anexo 2,"2.3, 2.4",02_anexo_2_entrenamiento_validacion/datos/manifest_particiones_groupkfold.json,json,"Manifest de particiones GroupKFold, desarrollo y retencion externa."
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_a_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold A.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_a_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold A.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_b_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold B.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_b_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold B.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_c_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold C.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_c_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold C.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_d_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold D.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_d_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold D.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_e_train_saneado.jsonl,jsonl,Conjunto de entrenamiento del fold E.
+Anexo 2,2.4,02_anexo_2_entrenamiento_validacion/datos/kfold/fold_e_validation_saneado.jsonl,jsonl,Conjunto de validacion del fold E.
+Anexo 2,"2.5, 2.7",02_anexo_2_entrenamiento_validacion/datos/final/dataset_entrenamiento_desarrollo_144_saneado.jsonl,jsonl,Dataset final de desarrollo usado para entrenar el modelo de evaluacion.
+Anexo 2,2.7,02_anexo_2_entrenamiento_validacion/datos/final/dataset_completo_posterior_156_saneado.jsonl,jsonl,Dataset completo consolidado posterior a la evaluacion de retencion.
+Anexo 2,2.7,02_anexo_2_entrenamiento_validacion/datos/retencion/conjunto_retencion_externa_12_saneado.jsonl,jsonl,Conjunto externo reservado para evaluacion comparativa.
+Anexo 2,"2.5, 2.6",02_anexo_2_entrenamiento_validacion/metricas/openai/jobs_entrenamiento_openai.json,json,Identificadores de entrenamiento y modelos finales.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/resumen_metricas_openai.json,json,Resumen de metricas descargadas desde OpenAI.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_v2.csv,csv,Metricas por paso del entrenamiento v2.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_v3.csv,csv,Metricas por paso del entrenamiento v3.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_final_eval.csv,csv,Metricas por paso del entrenamiento final_eval.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_a.csv,csv,Metricas por paso del entrenamiento kfold_a.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_b.csv,csv,Metricas por paso del entrenamiento kfold_b.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_c.csv,csv,Metricas por paso del entrenamiento kfold_c.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_d.csv,csv,Metricas por paso del entrenamiento kfold_d.
+Anexo 2,"2.6, 2.7",02_anexo_2_entrenamiento_validacion/metricas/openai/metricas_pasos_kfold_e.csv,csv,Metricas por paso del entrenamiento kfold_e.
+Anexo 2,2.7,02_anexo_2_entrenamiento_validacion/metricas/evaluacion/metricas_comparativas_retencion.json,json,"Metricas F1, ROUGE, DCS e inferencia estadistica sobre retencion externa."
+Anexo 2,"2.4, 2.6, 2.7",02_anexo_2_entrenamiento_validacion/scripts/validar_anexo_2_entrenamiento.py,python,"Script de validacion de particiones, metricas OpenAI y evaluacion externa."
+Anexo 3,3.3,03_anexo_3_operacion_resultados/datos/tiempos_redaccion_vs_generacion.csv,csv,Datos agregados de tiempos de redaccion manual y generacion automatizada.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/votos_preferencia_ciega_anonimizados.csv,csv,Votos anonimizados de la comparacion ciega humano contra modelo.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/rubrica_preferencia_ciega_anonimizada.csv,csv,Puntajes anonimizados de rubrica por alternativa evaluada.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/resumen_preferencia_modelo_vs_estrategia_real.csv,csv,Resumen de preferencia entre modelo y estrategia real.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/resumen_resultado_por_tipo_modelo.csv,csv,Resultado separado por tipo de modelo comparado contra estrategia real.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/resumen_rubrica_preferencia_ciega.csv,csv,Promedios y dispersion de la rubrica por tipo de respuesta.
+Anexo 3,3.5,03_anexo_3_operacion_resultados/datos/resumen_diseno_votacion_ciega.csv,csv,Conteos de diseno de la votacion ciega anonimizados.
+Anexo 3,"3.3, 3.5",03_anexo_3_operacion_resultados/scripts/validar_anexo_3_operacion.py,python,Script de validacion de tiempos y preferencia ciega.

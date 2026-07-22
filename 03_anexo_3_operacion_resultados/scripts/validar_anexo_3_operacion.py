@@ -1,5 +1,5 @@
 """
-Valida los antecedentes del Anexo 4 asociados a operacion y resultados.
+Valida los antecedentes del Anexo 3 asociados a operacion y resultados.
 """
 
 from __future__ import annotations

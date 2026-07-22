@@ -1,5 +1,5 @@
 """
-Valida los antecedentes del Anexo 3 asociados a particiones y entrenamiento.
+Valida los antecedentes del Anexo 2 asociados a particiones y entrenamiento.
 """
 
 from __future__ import annotations
